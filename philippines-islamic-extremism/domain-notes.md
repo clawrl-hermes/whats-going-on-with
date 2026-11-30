@@ -31,7 +31,7 @@
 - **Abu Sayyaf (ASG/ISEAP):** based in Sulu and Basilan, responsible for the 2004 Superferry bombing. Degraded by the 2019 all-out war but regrouping in Basilan in 2026 after the province was declared ASG-free in 2025. An October 2026 clash killed 10 soldiers and an auxiliary, the group's deadliest engagement in years, though it remains geographically confined.
 - **Dawlah Islamiyah (DI):** fragmented into the Maute and Hassan groups in Lanao del Sur and Maguindanao. Leadership has been repeatedly decapitated, but remnants retain bomb-making capability and recruit children and marginalised youth. ACLED notes a shift from improvised bombs to grenades over 2026, a sign that manufacturing capacity is constrained.
 - **BIFF:** the Bangsamoro Islamic Freedom Fighters operate in the SPMS Box marshes of Maguindanao. The Salahuddin faction is being rebuilt through family networks.
-- **Private armed groups and rido:** the most lethal violence is now clan feuding and election intimidation. CCAA recorded 611 incidents and 235 deaths in BARMM from January to late July 2026.
+- **Private armed groups and rido:** the most lethal violence is now clan feuding and election intimidation. CCAA recorded 611 incidents and 235 deaths in BARMM from January to late July 2026, and ACLED counted 47 political-violence events in Maguindanao del Sur between January and 30 October, the highest in the region.
 - **Youth extremism:** the PNP handled 74 nihilistic violent extremism cases and rescued 42 minors in 2026, a shift toward leaderless online radicalisation without a clear ideological programme.
 
 ## Election Violence and the 2026 Vote
@@ -46,7 +46,7 @@
 ## Security Forces and Policing
 
 - The military remains the dominant security actor in BARMM. The police are under-resourced, politicised and slow to respond; courts are distant and backlogged.
-- The 2020 Anti-Terrorism Act expanded surveillance and detention powers but has been criticised for its reach.
+- The 2020 Anti-Terrorism Act expanded surveillance and detention powers but has been criticised for its reach. It is now being used against a sitting BARMM mayor: an Iligan court issued warrants in October 2026 for Nabalawag mayor Datu Rhenz Tukuran and eight others over the 2025 sniper attack on the Datu Piang vice mayor, a case that reads as rido rather than jihadist organising.
 - Crisis Group recommends police professionalisation, community policing, recruitment of former MILF and MNLF fighters, gun control and judicial reform.
 - Martial law-era and Duterte-era practices persist in intelligence and policing, and the drug trade has flourished since 2022.
 
@@ -54,7 +54,7 @@
 
 - The South China Sea is a separate but connected arena. Philippine security attention and US, Japanese and Australian engagement are increasingly absorbed by maritime confrontation with China.
 - The Philippines and Vietnam elevated ties to an Enhanced Strategic Partnership in June 2026, the first for both countries.
-- The Philippines chairs ASEAN in 2026 and is pushing a Code of Conduct with China, though analysts consider a binding outcome unlikely this year.
+- The Philippines chaired ASEAN in 2026 and pushed a Code of Conduct with China; the chairship ended in November without a binding code, at about 80 per cent agreed, and the file passes to Singapore's 2027 chair.
 - China's pressure at sea affects the resources and political capital available for Mindanao, and any major maritime crisis would compete with the peace process for national attention.
 
 ## Trackable Indicators
@@ -71,6 +71,8 @@
 | Policing reform | Police capacity, ex-rebel recruitment and gun control | Crisis Group/official |
 | South China Sea | Code of Conduct talks and maritime incidents | Official/media |
 | Youth radicalisation | NVE cases, school and online recruitment | PNP/academic |
+| Parliamentary rules and opposition rights | Standing Orders, committee allocations, the 25 per cent Opposition floor, sectoral committee bids | Official/media |
+| ATA prosecutions of political violence | Warrants and charges against officials, mayors and clan members under the Anti-Terrorism Act | Courts/media |
 | Sulu and MNLF | Sulu's post-exit status and MNLF electoral role | Official/media |
 
 ## High-Signal Source Types
@@ -91,7 +93,8 @@
 - South China Sea pieces often touch the Philippines only tangentially; check for direct BARMM or Mindanao relevance.
 - RSIS CTTA and Crisis Group reports are comprehensive; treat each as one source.
 - The Macacua ambush was covered by Inquirer, SunStar, PNA and Facebook; pick one primary and add only unique angles.
-- Official seat counts differ from early Rappler projections; the Comelec proclamation is authoritative.
+- Official seat counts differ from early Rappler projections; the Comelec proclamation is authoritative. Seat totals also have two bases: the proclamation gives the UBJP 24 party seats and the BGC 8, while the 30 and 15 figures include district and sectoral allies. State the basis when citing a seat count.
+- The 49th ASEAN Summit dates conflict across sources: The Diplomat gives 16-18 November, while CNA and the DFA briefing put it at 15-17 November. Prefer 15-17 and avoid day-level dates in static pages.
 - The chief minister vote produced several conflicting tallies in early wire copy (51-27 with one absent and one abstaining is the figure consistent with the parliamentary record).
 - ACLED's October 2026 "ASG clash that killed 10 soldiers and an auxiliary" is a separate engagement from the October 5 and 8 Basilan ambushes (one soldier killed); do not merge the casualty counts.
 

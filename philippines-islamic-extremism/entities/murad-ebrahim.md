@@ -14,11 +14,12 @@ Murad led the MILF through its transition from insurgency to government and beca
 - **2019:** Became interim chief minister of the Bangsamoro Transition Authority.
 - **2025:** Was sidelined when Marcos appointed Macacua as interim chief minister without consulting the Central Committee.
 - **September 2026:** Led the UBJP into the first parliamentary election; it won 30 seats, one fewer than Macacua's BFP.
-- **October 2026:** Lost the chief minister vote 27 to 51, then met Marcos in November and agreed to an exit agreement before 2028 and the final decommissioning phase by 2027.
+- **October 2026:** Lost the chief minister vote 27 to 51.
+- **November 2026:** Met Marcos in Malacañang and agreed to an exit agreement before 2028 and the final decommissioning phase by 2027; the new Standing Orders recognised his bloc as the statutory Opposition.
 
 ## Current Position
 
-Murad retains the MILF chairmanship and the loyalty of the Central Committee and much of the armed wing, but he no longer controls the regional government. His leverage is now negative: he can block, delay or legitimise the new government's peace-process decisions, and his cooperation is necessary for decommissioning to resume. The November meeting with Marcos restored a working channel that had been closed for months.
+Murad retains the MILF chairmanship and the loyalty of the Central Committee and much of the armed wing, but he no longer controls the regional government. The Standing Orders adopted on 24 November give his 27-vote bloc statutory Opposition status and 25 per cent of committee seats, so his leverage now runs through a defined minority role as well as through his ability to withhold cooperation on decommissioning. The November meeting with Marcos restored a working channel that had been closed for months.
 
 ## Constraints
 

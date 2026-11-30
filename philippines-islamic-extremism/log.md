@@ -137,3 +137,9 @@
 - Updated sources.md (98 → 102), index.md source count (98 → 102)
 - Updated current-situation.md: yes (the Murad-bloc watch row was closed by the 24 November Standing Orders and replaced with the 9-10 December sessions)
 - Static content flags: timeline has no November entry for the Standing Orders or the formal Opposition; murad-ebrahim and macacua entity pages do not record the Opposition's statutory status or the 25 per cent committee rule; domain-notes has no trackable indicator for parliamentary rules or opposition rights
+
+## 2026-11-29 - Static Content Review
+- Reviewed: current-situation.md, timeline/philippines-islamic-extremism-timeline.md, entities/murad-ebrahim.md, entities/abdulraof-macacua.md, domain-notes.md
+- Basis: updates 2026-11-07 to 2026-11-28
+- Reason: monthly cycle (first static review; no prior review entry)
+- Deferred: concepts/bangsamoro-peace-process.md, concepts/spoiler-dynamics.md, concepts/china-influence.md, entities/milf.md, overview.md
