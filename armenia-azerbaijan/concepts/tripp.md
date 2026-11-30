@@ -18,12 +18,14 @@ A multimodal corridor through Armenia's Syunik province connecting mainland Azer
 - **Armenia:** transit revenue and a route out of isolation, at the cost of control over the route.
 - **Azerbaijan:** overland access to Nakhchivan without transiting Iran.
 - **United States:** a permanent presence on Russia's and Iran's periphery, anchored by a 74% stake in the operating company.
-- **Russia and Iran:** both treat the corridor as a threat; Moscow has warned against foreign military presence in the zone.
+- **Russia and Iran:** both treat the corridor as a threat; Moscow has warned against foreign military presence in the zone, and Tehran says it has Armenian assurances that the route will not change borders or host US troops.
 
 ## Current Status
-Armenia's parliament ratified the framework agreement 63-32 on 28 October 2026, with only the ruling Civil Contract faction in favour. On 6 November the US, Armenian and Azerbaijani governments created technical planning groups on transport and electricity transmission. Pashinyan said on 3 November that Armenia will commission design work itself rather than wait for the company's charter and shareholders' agreement. Construction is targeted for early 2027, with rail feasibility studies due by end-2026.
+Ratification completed on 10 November, when President Khachaturyan signed the law that passed 63-32 on 28 October with only the ruling faction in favour. On 23 November Trump and Pashinyan announced the practical phase, with preparatory works under way at Meghri in Syunik and the TRIPP Development Company launched as the project vehicle. The rail route is fixed and construction is due to begin in 2027, once the design study reports early next year; Yerevan commissioned that design work itself rather than wait for the company's charter. The technical planning groups on transport and electricity created on 6 November remain the only formal trilateral structure.
 
 ## Open Issues
-- The company charter and shareholders' agreement remain unsigned.
+- The company's charter, shareholders' agreement and the subsidiaries for the rail, road and power components are still being assembled.
+- Baku says it must have a voice in the design parameters, because the line's entry and exit points sit on the shared border; Yerevan has not accepted that.
 - Transit arrangements for Armenian citizens travelling through Nakhchivan are unagreed.
+- Iranian tolerance is conditional: Tehran supports reopened links but says it will keep monitoring US involvement near its border.
 - The opposition argues that delivering the Nakhchivan link before a peace treaty removes Baku's incentive to sign one.

@@ -16,7 +16,7 @@ Constitutional amendment (remove territorial claims)
 - Azerbaijan's primary blocker is Armenia's constitution, not the peace treaty text itself
 - Turkey explicitly links its border opening to the Armenia-Azerbaijan peace deal (not independent of it)
 - The sequence means even if Armenia amends its constitution, the peace treaty must be signed before borders open
-- Pashinyan has pledged constitutional changes, but a referendum is expected only after the June 2026 elections
+- Pashinyan has pledged constitutional changes, and the referendum is now expected in 2027, after the Reform Council approves the text by 30 December 2026
 
 ## Trackable Indicators
 
@@ -32,19 +32,20 @@ Constitutional amendment (remove territorial claims)
 | Border delimitation field work | Northern tripoint section in Q4 2026; specific settlements addressed | Official/OSINT |
 | Pashinyan-Aliyev next contact | Follow-up to the Bishkek and UNGA meetings | Official/diplomatic |
 | Western Azerbaijan institutionalization | WAC working group on "Albanian Christian heritage"; Interpol listings | Advocacy/academic |
-| Armenian constitutional referendum mechanics | Publication of the draft, two-thirds vote in parliament, CEC scheduling; any snap election call | Official/legal |
-| CSTO Collective Security Council decisions | Moscow session 11 November 2026 on suspending Armenia's voting rights | Official |
+| Armenian constitutional referendum mechanics | Reform Council approval (30 December deadline), the three-fifths vote to call the referendum, CEC scheduling; any snap election call | Official/legal |
+| CSTO Collective Security Council decisions | Article 25 penalty applied 11 November 2026; whether Armenia contests or exits | Official |
 | TRIPP technical planning groups | Joint outputs on transport and electricity; design contracts; TDC charter and shareholder agreement | Official/industry |
 
 ## Domestic Constraints (Armenia)
 
-- Pashinyan's Civil Contract won 49.81% of parliamentary seats (June 7, 2026 election) — majority but short of the 2/3 supermajority needed for constitutional reform
+- Pashinyan's Civil Contract won 49.81% of the vote in the June 7, 2026 election and holds 64 of 105 seats — a majority, but short of the two-thirds needed to amend the constitution directly
 - Opposition: Strong Armenia (Samvel Karapetyan) 23.29%, Armenia alliance (Kocharyan) 9.9%, Prosperous Armenia 4%. Total opposition + pro-Russian bloc ~37%
-- Karapetyan is under house arrest in Russia; called elections "shameful." Turnout: 58%
+- Karapetyan called the 2026 elections "shameful." Turnout: 58%
 - Pashinyan's narrower mandate makes a constitutional referendum harder, but Carnegie analysts argue this makes a visible "peace dividend" more urgent, not a reason to delay
-- The constitutional draft was finalized in August 2026 and is under review within the ruling party, but has not been published — constraining informed public debate
-- Constitutional referendum expected later in 2026 or 2027; Pashinyan has framed it as the start of Armenia's "Fourth Republic" and has not ruled out a repeat referendum if the first fails
-- A draft constitution is expected to be published by end-2026; after publication the path runs through a two-thirds parliamentary vote (which Civil Contract lacks) and then the referendum itself — so Pashinyan has floated snap elections as a route to the missing seats
+- The Justice Ministry published an 89-article draft on 23 November 2026, cutting the text from 220 articles, dropping the preamble reference to the Declaration of Independence and its reunification clause, describing Armenia as "secular" for the first time, writing a one-year-in-two residency rule for diaspora voters, and lowering the threshold for calling a referendum from two-thirds to three-fifths
+- That threshold change is the mechanical key: 63 votes of 105 are enough to call the referendum, and Civil Contract's 64 can supply them without the opposition, so the snap-election route Pashinyan had floated is no longer needed to reach the ballot
+- The Constitutional Reform Council must approve the final text by 30 December 2026 (more than 90% had been discussed by 10 November); the parliamentary vote and a referendum follow, expected in 2027
+- Pashinyan has staked his premiership on the result: he will resign if voters reject the draft and will not seek the premiership again if they approve
 - As of November 2026 every major opposition leader is in pretrial detention: Samvel Karapetyan (detained over ֏65bn alleged damage at Electric Networks of Armenia), Robert Kocharyan, and Gagik Tsarukyan. Opposition parties responded by forming a "pan-national consolidation" against the draft constitution
 - All Constitutional Court judges have now been appointed under Pashinyan, including its new president Vladimir Vardanyan (6 November 2026), a Civil Contract MP until 2026 — relevant because the court reviews the amendments
 
@@ -73,16 +74,16 @@ Post-election, Aliyev has added several new demands beyond constitutional change
 - **Yeraskh junction:** Under Russian concession management. Pashinyan announced Armenia will repair it anyway.
 - **Azerbaijan rail transit to Armenia:** Opened October 2025. By May 2026: 100K tons of grain, 8.5K tons diesel, ~4K tons gasoline transited.
 - **TRIPP corridor:** US-Armenia agreement signed May 2026. DFC implementation structure: TDC US (wholly DFC-owned Delaware corp) and TDC (bi-national JV in Armenia, 74% DFC / 26% Armenia). Multimodal scope includes rail, road, oil/gas pipeline, electricity, fiberoptic. World Bank projections: ~$100M/year transport savings, 0.5-1.0% GDP growth, ~3% export growth, thousands of jobs. No DFC funding committed yet — sub-project equity capped at 40%. Construction is now targeted for 2027 (Bayramov, September 15, 2026), and Yerevan has ruled out any foreign military or security role on Armenian soil.
-- **Ratified 28 October 2026** by 63 votes to 32, only the ruling faction in favour. The Armenian section is 42–43 km. Two trilateral technical planning groups (transport, electricity) were launched by joint US-Armenia-Azerbaijan statement on 6 November 2026. Domestic criticism centres on sequencing: Azerbaijan gets its Nakhchivan link before the peace treaty is signed.
+- **Ratified 28 October 2026** by 63 votes to 32, only the ruling faction in favour, and signed by the president on 10 November. The Armenian section is 42–43 km. Two trilateral technical planning groups (transport, electricity) were launched by joint US-Armenia-Azerbaijan statement on 6 November 2026. The practical phase was announced on 23 November, with site preparation at Meghri and the TRIPP Development Company launched; construction starts in 2027 after the design study reports. Bayramov demands a Baku voice in the design parameters because the line's entry and exit points sit on the shared border. Domestic criticism centres on sequencing: Azerbaijan gets its Nakhchivan link before the peace treaty is signed.
 - **Russian railway concession:** South Caucasus Railway (Russian Railways subsidiary) holds a 30-year concession from 2008, running to 2038. Freight traffic has halved. Pashinyan says Armenia will repair the Gyumri-Akhurik and Yeraskh sections itself; in October 2026 the two sides agreed a three-month joint working group on Russian investment, with Moscow still refusing either to invest or to transfer the concession.
 
 ## Russia's Economic Leverage
 
 - **Energy:** Russia supplied ~82% of Armenia's gas in 2025. Gazprom Armenia suspended supplies for ten days in September 2026 — a shift from trade restrictions to energy pressure.
 - **Trade:** Russia banned Armenian fish and seafood imports in June 2026 and water and soft drinks in August 2026.
-- **Political:** Moscow set a December 2026 deadline for an EU/EAEU referendum and outlined a procedure to suspend Armenia's CSTO voting rights; Medvedev warned in October 2026 that Armenia could become "a new Ukraine."
+- **Political:** Moscow set a December 2026 deadline for an EU/EAEU referendum and in November applied the CSTO suspension outlined over unpaid dues; Medvedev warned in October 2026 that Armenia could become "a new Ukraine."
 - **Armenian response:** Pashinyan says relations with Russia "can no longer be the same"; the 2026-2031 government programme dropped the description of Russia as a "strategic alliance" for the first time since 2018, and a comprehensive review now covers transport, energy, CSTO membership and the 102nd military base.
-- **CSTO rupture, November 2026:** Mirzoyan ruled out any return to the CSTO (28 Oct); Pashinyan declared Armenia's CSTO interests "exhausted" (5 Nov) while confirming Armenia stays in the EAEU. A Moscow Collective Security Council session on 11 November was to consider suspending Armenia's voting rights and barring Armenian nominees from posts, over unpaid dues — note the distinction: suspension of rights is not expulsion, which Russia says is Yerevan's own call.
+- **CSTO rupture, November 2026:** Mirzoyan ruled out any return to the CSTO (28 Oct); Pashinyan declared Armenia's CSTO interests "exhausted" (5 Nov) while confirming Armenia stays in the EAEU. A Moscow Collective Security Council session on 11 November stripped Armenia of its voting rights and its right to appoint senior officials under Article 25, over unpaid dues — note the distinction: suspension of rights is not expulsion, which Russia says is Yerevan's own call. Peskov then named the price for three December visits: an EU-versus-EAEU choice and the future of the Gyumri base. FSB border troops still patrol sections of the Turkish and Iranian frontiers under the 1992 agreement; Pashinyan said on 26 November that Armenia will take full responsibility for its borders "in the coming years", without a timeline.
 - **EU trajectory:** Pashinyan now names 2027 or 2028 for a formal EU membership application, while insisting no referendum is possible yet because there is no concrete offer to vote on.
 
 ## Military Doctrine Shift

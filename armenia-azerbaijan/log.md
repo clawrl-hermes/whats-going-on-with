@@ -157,3 +157,9 @@
 - Updated sources.md (241 → 252), index.md source count (241 → 252)
 - Updated current-situation.md: yes (draft publication row passed and removed, OSCE chairmanship decision added)
 - Static content flags: current-situation prose (draft published 23 November, so the Reform Council deadline framing is stale; draft cuts the referendum-calling threshold to three-fifths), domain-notes.md (constitutional draft now 89 articles and public; TRIPP construction began 23 November; Russian border guards slated to leave), concepts/the-constitutional-question (89-article draft, 3/5 threshold, secular clause, diaspora voting), concepts/tripp (practical phase launched and TRIPP Development Company created; 49-year term with a 50-year extension), timeline (23 November TRIPP launch and draft publication missing), entities/pashinyan (border-guard withdrawal statement of 26 November), entities/putin (Peskov's 3 December agenda)
+
+## 2026-11-29 - Static Content Review
+- Reviewed: current-situation.md, concepts/the-constitutional-question.md, concepts/tripp.md, entities/nikol-pashinyan.md, entities/vladimir-putin.md, timeline/armenia-azerbaijan-timeline.md, domain-notes.md
+- Basis: updates 2026-11-07 to 2026-11-28 (first static review; no prior entry)
+- Reason: structural event: draft constitution published 23 November and accepted by Baku as free of territorial claims
+- Deferred: none

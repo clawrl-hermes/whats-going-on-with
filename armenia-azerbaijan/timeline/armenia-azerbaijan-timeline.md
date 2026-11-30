@@ -51,5 +51,8 @@
 - **October:**
   - Armenia's parliament ratifies the TRIPP framework agreement.
 - **November:**
+  - The CSTO suspends Armenia's voting rights and its right to appoint senior officials.
   - The US, Armenia and Azerbaijan launch two trilateral technical planning groups on transport and electricity transmission for TRIPP.
-  - Armenian opposition parties form a "pan-national consolidation" against the draft constitution
+  - Armenian opposition parties form a "pan-national consolidation" against the draft constitution.
+  - Armenia publishes a draft constitution that drops the Karabakh claim and lowers the referendum threshold to three-fifths.
+  - TRIPP enters its practical phase at Meghri, with the TRIPP Development Company launched.
