@@ -31,17 +31,19 @@ Step 1: Establish the basis.
   - Find the last review: `grep -n "Static Content Review" /root/wiki/{slug}/log.md`. If none, use the topic's `started` date from `overview.md`.
   - Read the `updates/` files written since that date (normally four to six).
   - Read the weekly flags. Extract every `- Static content flags:` line from the weekly entries in `log.md` since the last review. These are the weekly monitor's own findings about static pages; treat them as a checklist. A flag is a lead, not an instruction: verify it against `sources.md` before acting, then record its disposition in the report.
+  - Read the Deferred list from the previous review's log entry. Those pages were left undone for a reason; re-triage them first this cycle and clear them before adding new deferrals.
   - Read `current-situation.md` and the current `timeline/`.
   - Run `git log --stat --since=<last review>` in /root/wiki and note what changed in `sources.md`. Read the new rows only — you do not need the whole table.
 
 Step 2: Triage every static page. Mark each: no change / wording / structural.
   - Structural means the page's argument, section order or actor set is now wrong.
   - Wording means a fact, date, title or number is stale but the structure holds.
-  - Cap the work at five pages this cycle. If more than five need structural change, do the five a reader would consult first and list the rest under "Deferred".
+  - Cap the work at five pages this cycle. Exception: a single structural event may justify up to eight pages when splitting the edit would leave the affected pages contradicting each other. Name the event and the extra pages in the report. Beyond that, do the pages a reader would consult first and list the rest under "Deferred".
+  - Count every static page before you triage: overview, current-situation, the timeline, all entities, all concepts, domain-notes and the index catalog. The report's denominator is that total, not the number of pages you happened to open.
 
 Step 3: Apply the substance rules. The actor-first test decides every edit: does this change how the actor affects the topic?
   - **Entities:** opening paragraph, `Key Actions` (only actions that moved the process), `Current Position`, `Constraints`. Update `Current Position` only if the actor's stance or leverage changed. Do not turn `Key Actions` into a news log. Keep 230-350 words.
-  - **Concepts:** update `Current Status` / `Open Issues`. Add a section only for a genuinely new mechanism. Keep 240-420 words.
+  - **Concepts:** update `Current Status` / `Open Issues`. Add a section only for a genuinely new mechanism. Keep 240-450 words.
   - **Current situation:** describe the standing state, not the week. Rewrite the 3-5 sentences only if the balance of leverage, the binding constraint or the direction of travel changed. Keep the open question unless the central tension moved; it should normally survive several reviews. Rebuild the watch table for the next four weeks.
   - **Timeline:** add only defining events, under the correct month parent, as a two-space-indented sub-bullet. No day labels, no commentary, no event that is merely news. If a month has nothing defining, leave it out. Keep 40-100 lines.
   - **Overview:** change only if the topic's central question changed. `tagline`, `region` and `started` require the user's approval — propose them in the report instead of editing.
@@ -70,7 +72,7 @@ Step 6: Commit and log.
     git push
   - Append to `log.md`:
     ## YYYY-MM-DD - Static Content Review
-    - Reviewed: <pages changed>
+    - Changed: <pages (triaged N of M)>
     - Basis: updates <first> to <last>
     - Reason: <monthly cycle | structural event: what happened>
     - Deferred: <pages, or none>
@@ -78,7 +80,7 @@ Step 6: Commit and log.
 Step 7: Report in this shape:
 
 # {Topic Name} — Static Content Review
-**Date:** {date} | **Basis:** updates {first}–{last} | **Changed:** {n} of {reviewed}
+**Date:** {date} | **Basis:** updates {first}–{last} | **Changed:** {n} of {N static pages}
 
 | Page | Change | Why |
 |---|---|---|
@@ -86,7 +88,7 @@ Step 7: Report in this shape:
 
 Then:
 - **Weekly flags** — one line per flag from the weekly log since the last review: page, acted / deferred / rejected, and why. Write "None" if there were no flags. Do not repeat flags you acted on in the table above.
-- **Deferred** — pages that need work but exceeded the cap (or "None").
+- **Deferred** — pages that need work but exceeded the cap (or "None"). Only defer a page you have read in full and can name the specific stale claim; do not defer on the strength of its title or a weekly flag alone.
 - **Unconfirmed** — claims left alone pending a second source (or "None").
 - **Gaps for the weekly monitor** — facts the static pages need but `sources.md` does not contain (or "None").
 - **For approval** — overview tagline/region changes, page retirements, or anything that changes the topic's framing (or "None").

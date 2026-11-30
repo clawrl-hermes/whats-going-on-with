@@ -224,7 +224,7 @@ Follow `references/monthly-static-review-prompt.md` and `references/content-upda
 
 - **Owns:** `overview.md`, `timeline/`, `entities/`, `concepts/`, `current-situation.md`, `domain-notes.md`, `index.md` catalog.
 - **Basis:** the updates written since the last `Static Content Review` entry, the new `sources.md` rows, and the `Static content flags` lines the weekly monitor logged in that period.
-- **Cap:** five pages per cycle; list the rest as deferred.
+- **Cap:** five pages per cycle, or up to eight when a single structural event would otherwise leave the affected pages contradicting each other; list the rest as deferred.
 - **Rules:** actor-first edits; timeline gets only defining events; current-situation describes the standing state and keeps its open question unless the central tension moved; overview changes only when the central question changes; domain notes stay structural; no single-source "fixes".
 - **Close:** commit `static review: <slug> <date>`, add the log entry, and report pages changed, weekly-flag dispositions, deferred, unconfirmed, gaps and anything needing approval. A no-op makes no commit.
 

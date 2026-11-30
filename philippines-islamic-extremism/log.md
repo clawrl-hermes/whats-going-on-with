@@ -142,4 +142,5 @@
 - Reviewed: current-situation.md, timeline/philippines-islamic-extremism-timeline.md, entities/murad-ebrahim.md, entities/abdulraof-macacua.md, domain-notes.md
 - Basis: updates 2026-11-07 to 2026-11-28
 - Reason: monthly cycle (first static review; no prior review entry)
+- Correction: removed the Basilan judge assassination from the timeline; it is news, not a defining event
 - Deferred: concepts/bangsamoro-peace-process.md, concepts/spoiler-dynamics.md, concepts/china-influence.md, entities/milf.md, overview.md

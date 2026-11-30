@@ -58,6 +58,5 @@
 - **November:**
   - Macacua names a 19-member cabinet on 5 November.
   - Marcos meets Murad in Malacañang and both sides commit to an exit agreement before 2028 and the final decommissioning phase by 2027.
-  - A Basilan trial judge is assassinated in Zamboanga City.
   - The Philippines' ASEAN chairship ends without a Code of Conduct; the file passes to Singapore's 2027 chair.
   - The parliament adopts Standing Orders that create a Government of the Day and a statutory Opposition with 25 per cent of committee seats.
