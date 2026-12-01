@@ -1,6 +1,6 @@
 # Libya's Reunification Wiki Index
 
-> Content catalog. Last updated: 2026-11-24 | Total pages: 15 | Total sources: 44
+> Content catalog. Last updated: 2026-12-01 | Total pages: 15 | Total sources: 58
 
 ## Overview
 - [[overview]] -- Topic framing for the site (title, tagline, region, started)

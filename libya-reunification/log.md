@@ -22,3 +22,11 @@
 ## 2026-11-24 - Entity Expansion
 - Added entities: Turkey, Egypt, United Arab Emirates, Russia, United States
 - Added sources 37-44
+
+## 2026-12-01 - Weekly Source Update
+- New sources ingested:
+  - 4 from priority sources
+  - 10 from Tavily
+- Updated sources.md (44 → 58), index.md source count (44 → 58)
+- Updated current-situation.md: yes (removed the lapsed HCS-nomination row; added the 1 December governor vote and the year-end budget)
+- Static content flags: current-situation.md assessment still cites a 365,000 b/d oil loss that the NOC restored on 23 November; domain-notes.md Trackable Indicators carries the same figure; entities/turkey.md predates Haftar's Ankara visit and the summit postponement
