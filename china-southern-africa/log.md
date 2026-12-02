@@ -123,3 +123,11 @@
 - Updated sources.md (105 → 112), index.md source count (105 → 112)
 - Updated current-situation.md: yes (added the DRC cobalt suspension row and moved the AFC Lobito milestone from financial close to EPC conclusion)
 - Static content flags: domain-notes.md (no ARECOMS cobalt quota regime or 30 November suspension; no Zimbabwe sulphate-value export tax); drc.md (needs the cobalt suspension and the quota it reverses); zimbabwe.md (needs the 2027 budget tax basis and 15% local sourcing rule); current-situation.md prose (frames the contest only around finishing plants, not around price-defence export bans)
+
+## 2026-12-02 - Weekly Source Update
+- New sources ingested:
+  - 1 from priority sources (Ecofin Agency)
+  - 7 from Tavily
+- Updated sources.md (112 → 120), index.md source count (112 → 120)
+- Updated current-situation.md: yes (removed the passed 30 November cobalt-suspension row and the unanswered end-November Harare deadline)
+- Static content flags: domain-notes.md (Zimbabwe section omits gold, now a $600m Chinese target; corridors section omits the Trans-Kalahari/Walvis Bay route); zimbabwe.md (needs the Mines and Minerals Bill and the Chenxi/Shurugwi case)
