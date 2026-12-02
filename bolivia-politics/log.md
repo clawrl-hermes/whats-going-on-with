@@ -107,3 +107,11 @@
 - Updated sources.md (97 → 105), index.md source count (97 → 105)
 - Updated current-situation.md: yes (diesel indexed to international prices; budget now heading for default approval; committee and 30 November rows replaced)
 - Static content flags: domain-notes.md (diesel is no longer fixed at Bs17.95 but adjusts by formula, now Bs20.57; the 2026 inflation projection is 9.2% per the BCB, not near 17%); entities/rodrigo-paz (party vehicle now deregistered; approval series still ends at 32% in July); timeline (no entries for the commission deadlock resolution, the PDC deregistration or the November diesel increase)
+
+## 2026-12-02 - Weekly Source Update
+- New sources ingested:
+  - 0 from priority sources
+  - 8 from Tavily
+- Updated sources.md (105 → 113), index.md source count (105 → 113)
+- Updated current-situation.md: yes (state of exception now expires 17 December with bloc leaders refusing an extension; 26 November plenary row removed)
+- Static content flags: domain-notes.md (the state of exception runs only to 17 December and will not be extended, not to the end of the year; diesel is Bs18.86 under a 7-day formula, not fixed at Bs17.95); timeline (no entries for the December transport strike, the state-of-exception decision or the Zavaleta detention); entities/rodrigo-paz (coalition now without the PDC registration and without emergency powers, neither reflected); entities/evo-morales (still a news log; no mention of the Las Américas attempted-murder complaint or the Zavaleta case)
