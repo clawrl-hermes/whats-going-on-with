@@ -5,8 +5,11 @@
   - Rival chiefs of staff meet in Paris on military unification and border control.
   - US envoy Massad Boulos pushes a plan keeping Dbeibah as prime minister and making Saddam Haftar head of the Presidential Council.
   - Central Bank succession dispute and a sliding dinar trigger warnings of an economic crisis.
-  - Pipeline closures cut about 365,000 barrels a day of oil output.
+  - Pipeline closures briefly cut about 365,000 barrels a day before the Sharara line reopens.
   - House of Representatives proposes a joint committee with the High Council of State to draft a transition roadmap.
+  - Haftar makes his first official visit to Ankara; the Turkey maritime ratification is gazetted as law in the east the same day.
+  - Ukrainian sea drones strike Russian vessels at Benghazi; a Russian convoy bound for Libya turns back near the Strait of Sicily.
+  - Menfi postpones the Africa-Turkey summit in Tripoli that was to host both camps and Erdogan.
 - **October:**
   - House of Representatives removes speaker Aguila Saleh and elects al-Salhin Abdelnabi.
   - Eastern parliament ratifies the 2019 Turkey-Libya maritime memorandum.

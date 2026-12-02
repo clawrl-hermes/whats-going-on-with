@@ -15,7 +15,7 @@ The plan distributes the two most powerful offices between the families that cur
 
 ## Why Turkey Holds a Veto
 
-Turkey's military presence in western Libya and its new maritime memorandum with the eastern parliament give Ankara leverage over both sides. Turkish officials have told Saddam Haftar that Ankara's support depends on the deal, and the eastern parliament ratified the 2019 maritime memorandum 14 days after the speaker blocking it was removed. Turkey has committed to nothing in return, and any unified government would inherit the maritime agreement.
+Turkey's military presence in western Libya and its maritime memorandum — ratified by the eastern parliament and gazetted as law in November — give Ankara leverage over both sides. That leverage is no longer exercised on the west's behalf alone: Ankara received Haftar in November and has offered military cooperation and training to both commands, so it can support a merger without choosing a camp. Turkey has committed to nothing in return, and any unified government would inherit the maritime agreement.
 
 ## The Critique
 
@@ -23,4 +23,4 @@ Libyan and European analysts describe the plan as an elite bargain that would en
 
 ## Current Status
 
-The plan remains the most concrete route to a single executive, but it is not the only track. The UN process continues, the House has proposed its own joint committee, and the central bank crisis is setting a financial clock that may force a decision before any of these formats produces one.
+The plan remains the most concrete route to a single executive, but it is unsigned and unpublished: Saddam Haftar's 27 November statement claimed a "comprehensive framework" to unify state institutions without naming posts, partners or a timetable, and Tripoli had not responded. The Tripoli summit that would have put Erdogan and both camps in the same room was postponed on 26 November. The UN process continues, the House has proposed its own joint committee, and the central bank crisis is setting a financial clock that may force a decision before any of these formats produces one.

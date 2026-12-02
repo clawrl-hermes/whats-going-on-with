@@ -33,23 +33,24 @@
 
 - Hydrocarbons account for more than 60% of GDP and about 90% of exports and government revenue, according to the World Bank. Oil output averaged about 1.3 million barrels a day in 2025, with 1.35 million projected for 2026.
 - GDP was $48.1 billion in 2025.
-- The Central Bank of Libya holds oil revenue and sets the official exchange rate (about 6.6 dinars to the dollar). The parallel rate reached about 10.70-11 in November 2026.
+- The Central Bank of Libya holds oil revenue and sets the official exchange rate (6.48 dinars to the dollar). The parallel rate traded around 10.2-10.3 at the end of November 2026, a gap the bank's board moved to narrow on 29 November without setting a date.
 - The Libyan Investment Authority holds assets above $80 billion, much of it frozen abroad.
 - The April 2026 unified budget framework was the first shared financial arrangement in 13 years. Public debt is estimated above 300 billion dinars ($46.5 billion).
 - The Central Bank succession dispute — Fawzi Abokhzam's appointment and a US Federal Reserve pause on interactions — is the most acute financial risk.
 
 ## Security and Foreign Patrons
 
-- **Turkey:** military presence in the west, supports the GNU and the maritime memorandum; now also courted by the east. Holds a practical veto over any security arrangement.
+- **Turkey:** military presence in the west and a maritime memorandum now gazetted as law in the east; since November 2026 it engages both camps, having hosted Haftar in Ankara and offered military training to both. Holds a practical veto over any security arrangement.
 - **Egypt:** backs Haftar and the east, but runs parallel channels to Tripoli; opposes the Turkey maritime deal and hosts both camps' intelligence and military officials.
 - **UAE:** financial and military support to Haftar; backs the Boulos plan according to Libyan analysts.
-- **Russia:** Africa Corps presence in the east, logistics through Tobruk and Benghazi; shifting supply routes after Ukrainian strikes on Russian vessels.
+- **Russia:** Africa Corps presence in the east, logistics through Tobruk and Benghazi; supply routes shifting to Al-Khadim and Al-Jufra after Ukrainian strikes on Russian vessels, with fuel shipments to Libya down 91% this year.
 - **United States:** leads the Boulos track, wants a quick unified executive and has threatened sanctions against obstructors.
 - **UN:** UNSMIL under Hanna Tetteh, mandate renewed to 31 October 2027; no enforcement capacity.
 
 ## Dedup Pitfalls
 
 - The "Boulos plan," the "US initiative," the "reunification plan" and the "Dbeibah-Saddam deal" usually refer to the same proposal. Do not add each as a separate development.
+- Turkey's "One Libya Policy" is Ankara's own framing of its dual engagement, not a separate peace plan; Haftar's Ankara visit and Saddam Haftar's 27 November "comprehensive framework" statement produced no published text and are not agreements.
 - The 4+4 agreement is often described as the "Smaller Convening" agreement; they are the same 30 August text.
 - The GNU and the GNS are both called "the government" in Libyan reporting. Always specify which one.
 - Eastern and western outlets report the same cabinet meeting or decree as rival initiatives; check whether the event is a statement, a decree or an implementation measure.
@@ -59,8 +60,9 @@
 
 | Indicator | Latest | Source | Why it matters |
 |---|---|---|---|
-| Oil output | ~1.4m b/d before November; 365k b/d at risk | NOC via Rio Times, 23 Nov 2026 | Revenue is the only thing both governments share |
-| Parallel exchange rate | 10.70/USD (official 6.6) | Libya Herald, 22 Nov 2026 | Measures confidence in the Central Bank and the political process |
+| Oil output | ~1.3m b/d; 15k b/d at risk from the Hamada line | NOC via The Libya Observer, 23 Nov 2026 | Revenue is the only thing both governments share |
+| Parallel exchange rate | 10.2-10.3/USD (official 6.48) | Daily News Egypt, 30 Nov 2026 | Measures confidence in the Central Bank and the political process |
+| Foreign reserves | ~$13bn, down from $34bn (per the House speaker) | Libya Herald, 30 Nov 2026 | Sets how long the House's disbursement freeze can hold |
 | Public debt | Above 300bn dinars ($46.5bn) | Atlantic Council, 18 Nov 2026 | Constrains any unity government's budget |
 | UNSMIL mandate | Until 31 Oct 2027 | UNSCR 2835, 30 Oct 2026 | Sets the international planning horizon |
 | Election timetable | Within 24 months of 30 Aug 2026 | 4+4 agreement | The only dated commitment in the process |
@@ -86,4 +88,6 @@
 - Libya National Oil Corporation production disruption
 - UNSMIL Libya political roadmap
 - Libya Turkey maritime agreement
+- Libya Turkey Haftar Ankara visit
+- Libya foreign reserves central bank disbursements
 - Libya Russia Africa Corps Haftar
