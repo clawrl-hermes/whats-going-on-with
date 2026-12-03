@@ -134,3 +134,11 @@
 - Updated sources.md (89 -> 93), index.md source count (89 -> 93)
 - Updated current-situation.md: yes (IMF Board date confirmed for 2 December, row moved from "by end-November")
 - Static content flags: domain-notes.md Trade section has no 2025 China bilateral deficit figure and still describes FTA talks as unconcluded with no RCEP evaluation stage; timeline has no entry for the 2 December Board date or the RCEP accession committee
+
+## 2026-12-03 - Weekly Source Update
+- New sources ingested:
+  - 0 from priority sources (homepages surfaced the IMF Board decision; no additional China-specific items)
+  - 5 from Tavily
+- Updated sources.md (93 -> 98), index.md source count (93 -> 98)
+- Updated current-situation.md: yes (2 December IMF Board row removed, decision taken)
+- Static content flags: domain-notes.md Fiscal section gives public debt at 88.8% of GDP for end-June 2026 while the IMF Article IV projects 97.6% for 2026; domain-notes.md says Q2 2026 was the twelfth consecutive quarter of growth while the IMF reports eleven; domain-notes.md Trackable Indicators still treat seventh-review Board approval as pending; current-situation.md assessment describes reserves as below target without noting that about $1.4bn of the stock is a conditional China swap
