@@ -128,3 +128,11 @@
 - Updated sources.md (151 → 160), index.md source count (151 → 160)
 - Updated current-situation.md: yes (Galuzin meeting row removed as held; court row dated to 30 November; EU sanctions reference now names the 22nd package)
 - Static content flags: entities/russia.md predates the Minsk meeting and Lavrov's normalization statement; entities/european-union.md predates the Kulevi delisting proposal and Kos's Georgia-excluding transport format; domain-notes.md records Prague as the special-representative venue
+
+## 2026-12-03 - Weekly Source Update
+- New sources ingested:
+  - 6 from priority sources
+  - 4 from Tavily
+- Updated sources.md (160 → 170), index.md source count (160 → 170)
+- Updated current-situation.md: yes (court row moved to 3 December, Kulevi sanctions row dated to 14 December, OSCE chairmanship row added)
+- Static content flags: entities/russia.md predates the proposal to hold the next meeting in Moscow or Tbilisi and the gas-volume disclosure; entities/european-union.md predates the 26 November EP resolution and the summoning of the EU ambassador; domain-notes.md has no gas-import baseline (one-third Gazprom); current-situation prose says the channel is "narrow, a special representative rather than diplomatic relations" and does not reflect the venue shift
