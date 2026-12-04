@@ -1,6 +1,6 @@
 # Kazakhstan — Global Competitiveness Wiki Index
 
-> Content catalog. Last updated: 2026-11-27 | Total pages: 13 | Total sources: 157
+> Content catalog. Last updated: 2026-12-04 | Total pages: 13 | Total sources: 165
 
 ## Overview
 - [[overview]] -- Topic framing for the site (title, tagline, region, started)

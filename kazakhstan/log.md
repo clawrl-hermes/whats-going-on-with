@@ -131,3 +131,12 @@
 - Updated sources.md (147 → 157), index.md source count (147 → 157)
 - Updated current-situation.md: yes (2027 budget adopted, so row removed; G20 row dated 14–15 December)
 - Static content flags: domain-notes.md still gives 2026 nominal GDP as about $360 billion against $397.92 billion in the IMF-based ranking; domain-notes.md Russia section has no Druzhba suspension since May 2026 or the request to resume; timeline has no November entries for the budget adoption, the KTZ IPO delay or the Kazatomprom detention; index still has no entity page for Samruk-Kazyna or KTZ
+
+## 2026-12-04 - Weekly Source Update
+- New sources ingested:
+  - 6 from priority sources
+  - 2 from Tavily
+- Updated sources.md (157 → 165), index.md source count (157 → 165)
+- Updated current-situation.md: yes (inflation row removed as reported, Samruk-Kazyna appointment row removed as taken, 21 December statistics release added)
+- Static content flags: domain-notes.md still gives 2026 nominal GDP as about $360 billion against $397.92 billion in the IMF-based ranking and still describes Samruk-Kazyna without the December leadership change or the $96 billion asset figure; current-situation prose names the Samruk-Kazyna vacancy as a live question that is now resolved; timeline has no December entries for the Kassymbek appointment, the cabinet reshuffle or the Lukoil International sale; index still has no entity page for Samruk-Kazyna or KTZ
+- Static gaps: none (no Static Content Review entry exists in log.md)
