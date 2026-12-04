@@ -122,3 +122,8 @@
 - Reason: first review since the topic started (2026-06-24); monthly cycle plus structural events — PDC deregistration, loss of emergency powers, national transport strike
 - Deferred: entities/jorge-quiroga, entities/united-states, concepts/bolivia-lithium-geopolitics (China export-control date unverified), concepts/south-america-rightward-shift
 - Gaps for the weekly monitor: a source row for the China lithium export-control extension to 10 January 2027; a source row for the September Ipsos/AS-COA approval poll if the series is to be continuous
+
+## 2026-12-03 - Catch-up Static Review
+- Basis: updates 2026-07-01 to 2026-10-14 (the 13 updates the first review skipped)
+- Changed: timeline (July fuel-price shock added; October deadline outcome added; May premise and June death toll corrected); entities/rodrigo-paz (July subsidy cut added)
+- Result: no other standing page contradicted the older updates; domain-notes already carried the IMF, reserves, poverty and US security figures

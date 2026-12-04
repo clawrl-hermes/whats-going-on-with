@@ -8,14 +8,15 @@
 
 ## 2026
 - **May:**
-  - Protests spread as Indigenous, rural and transport groups block roads and demand Paz resign over the cancellation of fuel subsidies.
+  - Protests spread as Indigenous, rural and transport groups block roads and demand Paz resign over fuel shortages and the government's austerity measures.
   - Blockades paralyse La Paz, El Alto and Santa Cruz, producing food, fuel and oxygen shortages.
 - **June:**
   - The government signs an agreement with the Bolivian Workers' Confederation on 19 June, the first step toward ending the blockade.
-  - Paz declares a state of emergency on 20 June and deploys the military to clear roads; at least 17 people are killed.
+  - Paz declares a state of emergency on 20 June and deploys the military to clear roads; at least 17 people are killed, a toll later revised to 22.
   - The Legislative Assembly ratifies the emergency decree and blockades lift by 21 June.
   - Bolivia ends its 15-year dollar peg; the boliviano is devalued by about 30% to 9.73 per dollar.
 - **July:**
+  - The government cuts fuel subsidies, raising gasoline by 86% and diesel by 160%, and protests resume.
   - The IMF reaches a staff-level agreement on a $1.9 billion, three-year Extended Fund Facility on 29 July.
   - A second arrest warrant is issued for Evo Morales, on armed insurrection and terrorism charges.
 - **August:**
@@ -34,6 +35,7 @@
   - The IMF Board approves the facility on 2 October, releasing $214 million immediately.
   - Attorney General Roger Mariaca is arrested after the US revokes his visa.
   - The diesel price rise triggers the "dieselazo".
+  - Morales's 3 October deadline passes without the mass mobilisation he had threatened.
   - Chilean President José Antonio Kast makes the first Chilean state visit to Bolivia in 71 years.
   - Paz declares a nationwide El Niño emergency.
   - The 2027 budget goes to the Assembly with a 6.7%-of-GDP deficit, above the IMF ceiling, and Bs11bn for the gasoline subsidy.
