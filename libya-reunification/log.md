@@ -36,3 +36,4 @@
 - Basis: updates 2026-12-01 to 2026-12-01
 - Reason: monthly cycle; oil-loss figure restored, Turkey's dual engagement
 - Deferred: entities/khalifa-haftar, entities/russia
+- Gaps for the weekly monitor: outcome of the HCS vote on Abu Khazam; whether December salaries were paid without drawing reserves; a date for the postponed Africa-Turkey summit
