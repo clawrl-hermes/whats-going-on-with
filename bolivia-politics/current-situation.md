@@ -1,9 +1,9 @@
 ---
 title: Current Situation
-last_updated: 2026-12-02
+last_updated: 2026-12-03
 ---
 
-Paz has stabilised the economy without building the coalition needed to sustain it. The float and the IMF programme ended the immediate currency crisis, but the Assembly cannot organise itself, the fuel-subsidy phase-out is due in January, and the government is ruling by decree against the same streets that produced the blockades. The Morales case has moved from marches to criminal charges, raising the political cost of adjustment. The binding constraint is legislative: the next steps need laws the government cannot pass.
+Paz has stabilised the economy without building the coalition needed to sustain it. The IMF programme and the float ended the immediate currency crisis, and the Chamber of Deputies formed its committees in November, but the government has since lost both instruments it was governing with: the PDC was stripped of its legal registration and the state of exception lapses on 17 December. The 2027 budget is heading for approval by default, carrying a deficit above the IMF ceiling and the gasoline subsidy the programme requires to end, while a national transport strike has already forced the diesel price back down. The binding constraint is legislative: the investment bill, the IDB contracts and the subsidy phase-out all need votes the government cannot assemble.
 
 ## The Open Question
 
@@ -14,7 +14,7 @@ Can Paz convert an IMF stabilisation into durable political authority before the
 | Date | What to Watch | Why It Matters |
 |---|---|---|
 | 11 December | Bolivia–Chile working group on free transit, in La Paz | First follow-up meeting under the reactivated political consultations mechanism |
-| 17 December | Expiry of the state of exception | Assembly bloc leaders have refused another extension, ending the decree the government uses to clear blockades |
+| 17 December | Expiry of the state of exception | Bloc leaders have refused another extension, ending the decree the government uses to clear blockades |
 | By 29 December | Expiry of the 60-day window for the 2027 budget | Without a vote the budget takes effect by decree, carrying the 6.7% deficit and the Bs11bn gasoline subsidy |
 | December | Ratification of the $750 million in IDB credits | The money stays outside the Treasury until the Assembly approves the contracts |
 | December | Interpol's handling of the red-notice request for Morales | Decides whether he can leave the Chapare without immediate detention |

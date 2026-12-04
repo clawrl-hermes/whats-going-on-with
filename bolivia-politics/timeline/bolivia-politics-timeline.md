@@ -36,6 +36,16 @@
   - The diesel price rise triggers the "dieselazo".
   - Chilean President José Antonio Kast makes the first Chilean state visit to Bolivia in 71 years.
   - Paz declares a nationwide El Niño emergency.
+  - The 2027 budget goes to the Assembly with a 6.7%-of-GDP deficit, above the IMF ceiling, and Bs11bn for the gasoline subsidy.
 - **November:**
+  - Supreme Court president Romer Saucedo leaves Bolivia after prosecutors issue a drug-trafficking warrant; Rosmery Ruiz becomes interim president.
   - Paz travels to Madrid for the Ibero-American Summit to court European investment.
-
+  - An antidrug unit is ambushed in Villa Tunari; the government accuses Morales of heading a Chapare cartel.
+  - The Procuraduría asks prosecutors to add murder charges against Morales and Álvaro García Linera and to seek an Interpol red notice.
+  - The Chamber of Deputies constitutes its 12 commissions, ending a six-week deadlock.
+  - The TSE cancels the PDC's legal registration, stripping Paz's party of its electoral vehicle.
+  - The ANH raises diesel to Bs20.57 under the Decree 5716 formula; blockades spread across nine departments.
+  - A national transport strike begins on 30 November.
+- **December:**
+  - The government cuts diesel to Bs18.86 and shortens the pricing formula to a seven-day average.
+  - Vice-President Lara and bloc leaders agree to let the state of exception lapse on 17 December.

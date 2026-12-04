@@ -12,16 +12,16 @@
 ## The Paz Government
 
 - Paz is the son of former president Jaime Paz Zamora and grandson of Víctor Paz Estenssoro, with a background in the "caviar left" and US finance. CSIS described him as an "accidental president" whose intellectual style has slowed decision-making.
-- Approval fell from 65% in November 2025 to 32% in July 2026, with disapproval at 55%. CSIS and local analysts have floated the possibility that he could resign before the end of 2026.
+- Approval fell from 65% in November 2025 to 32% at Paz's first anniversary in November 2026, with disapproval at 55%. CSIS and local analysts have floated the possibility that he could resign before the end of 2026.
 - Vice-President Edmand Lara has become an internal political adversary rather than a governing partner.
 - Only 6 of the original 15 ministers remained by August 2026. The National Unity party left the coalition over Paz's reliance on decrees, and Economy Minister José Gabriel Espinoza was censured by Congress.
 - The government's external anchor is Washington: Rubio and Hegseth have publicly backed Paz, the US signed a $20 million security assistance agreement, the DEA returned to La Paz, and Bolivia joined the Shield of the Americas. The US has also imposed visa restrictions on Bolivian officials.
 
 ## The Economic Crisis
 
-- **Fuel:** Bolivia imports about 90% of its diesel and 55% of its gasoline. Fuel subsidies cost roughly $55 million a week. The diesel subsidy was ended by Supreme Decree 5716 on 19 September 2026, lifting the price 83% to Bs17.95 a litre; gasoline remained subsidised at Bs6.96 with a phase-out planned for 2027.
+- **Fuel:** Bolivia imports about 90% of its diesel and 55% of its gasoline. Fuel subsidies cost roughly $55 million a week. The diesel subsidy was ended by Supreme Decree 5716 on 19 September 2026, lifting the price 83% to Bs17.95 a litre; the price is now set by an import-parity formula, reaching Bs18.86 in December, and gasoline remains subsidised at Bs6.96 with a phase-out planned for January 2027.
 - **Currency:** The 15-year peg of 6.96 bolivianos per dollar ended in June 2026. The rate moved to 9.73, then 11.93 by late August, 12.26 by September and 11.88 in late October. The parallel rate has traded wider.
-- **Inflation:** 2025 inflation was 20.4%, the highest in 36 years. June 2026 alone ran at 5.2%, and the annual rate is projected near 17% for 2026.
+- **Inflation:** 2025 inflation was 20.4%, the highest in 36 years. June 2026 alone ran at 5.2%, and the central bank projects 9.2% for 2026, below the 10.7% the 2027 budget assumes.
 - **Reserves:** Gross reserves fell from about $15 billion to $4.5 billion, of which $3.6 billion was gold. Liquid reserves fell as low as $73 million before recovering.
 - **Growth:** The central bank projected a 3.6% contraction for 2026 and the IMF projects -3.0%, making Bolivia the only South American economy expected to shrink through 2027. ECLAC's October estimate of +0.2% is a 3.2-point outlier.
 - **Gas and exports:** Gas production fell from 60.8 million cubic metres a day in 2014 to 28.6 million by mid-2025. Argentina stopped buying, and Wood Mackenzie projects Brazilian purchases ending by 2030 without new drilling.
@@ -42,7 +42,7 @@
 ## Protest and Security
 
 - The 2026 blockade wave ran 53 days, from early May to 23 June. Official figures record 22 deaths, 88 injuries, 583 arrests at the height of the crisis, 114 criminal cases, 335 people under investigation and 26 in pretrial detention.
-- A state of exception was declared on 20 June, extended for 90 days on 17 September and later extended to the end of the year, with the armed forces authorised to clear blockades.
+- A state of exception was declared on 20 June, extended for 90 days on 17 September and due to lapse on 17 December 2026 after Vice-President Lara and the chamber bloc leaders refused a further extension, with the armed forces authorised to clear blockades.
 - The security response is closely tied to Washington: a $20 million train-and-equip agreement, the DEA's return, US-funded OAS police advisory planning (RedPolOEA), and the Shield of the Americas.
 - Protest capacity is fragmented. The COB and teachers' unions mobilise on wages and prices but refuse to align with the evista campaign, while Santa Cruz civic groups press regional demands on fuel and revenue.
 

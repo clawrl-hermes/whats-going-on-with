@@ -15,13 +15,14 @@ Paz is Bolivia's first right-of-centre president in two decades and the least id
 - **July 2026:** Reached a staff-level agreement with the IMF on a $1.9 billion, 36-month Extended Fund Facility.
 - **September 2026:** Congress approved the IMF programme; Paz signed the decree ending the diesel subsidy hours later, triggering the "dieselazo".
 - **October 2026:** Secured the IMF Board's approval and a Moody's upgrade, hosted Chile's first state visit in 71 years, and declared an El Niño emergency.
+- **November 2026:** Sent a 2027 budget with a 6.7% deficit and the gasoline subsidy intact to an Assembly that did not vote it, and lost his party's legal registration to a TSE sanction.
 
 ## Current Position
 
-Paz has stabilised the macroeconomy on paper and isolated himself politically. Reserves are recovering, the fiscal balance has improved, and the IMF programme is funded, but only six of his original fifteen ministers remain, the National Unity party has left the coalition, and Congress cannot organise its committees. He governs by decree because he cannot govern through the Assembly, and each decree produces the protest wave it is meant to pre-empt.
+Paz has stabilised the macroeconomy on paper and isolated himself politically. Reserves are recovering and the IMF programme is funded, but approval sits at 32%, the PDC has lost its legal registration, and the state of exception he used to clear roads lapses on 17 December. The Chamber of Deputies formed its committees in November, yet the budget is heading for approval by default, so the government still cannot get its investment bill or the IDB contracts through a vote. Each decree produces the protest wave it is meant to pre-empt.
 
 ## Constraints
 
 - His bloc holds 65 of 130 seats; the coalition is six centre-right groupings with no shared programme.
 - The fuel-subsidy phase-out is an IMF condition that guarantees continued social conflict.
-- His authority depends on US support and military deployment, not on domestic consensus.
+- His authority rests on US support and emergency powers that expire on 17 December, not on domestic consensus.

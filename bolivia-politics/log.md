@@ -115,3 +115,9 @@
 - Updated sources.md (105 → 113), index.md source count (105 → 113)
 - Updated current-situation.md: yes (state of exception now expires 17 December with bloc leaders refusing an extension; 26 November plenary row removed)
 - Static content flags: domain-notes.md (the state of exception runs only to 17 December and will not be extended, not to the end of the year; diesel is Bs18.86 under a 7-day formula, not fixed at Bs17.95); timeline (no entries for the December transport strike, the state-of-exception decision or the Zavaleta detention); entities/rodrigo-paz (coalition now without the PDC registration and without emergency powers, neither reflected); entities/evo-morales (still a news log; no mention of the Las Américas attempted-murder complaint or the Zavaleta case)
+
+## 2026-12-03 - Static Content Review
+- Reviewed: current-situation.md, timeline, domain-notes.md, entities/rodrigo-paz, entities/evo-morales, concepts/bolivia-post-mas-fragmentation
+- Basis: updates 2026-11-04 to 2026-12-02
+- Reason: first review since the topic started (2026-06-24); monthly cycle plus structural events — PDC deregistration, loss of emergency powers, national transport strike
+- Deferred: entities/jorge-quiroga, entities/united-states, concepts/bolivia-lithium-geopolitics (China export-control date unverified), concepts/south-america-rightward-shift

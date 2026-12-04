@@ -23,4 +23,4 @@ Because no single channel works, the government runs several at once: decrees an
 
 ## Current Status
 
-The IMF programme has given the government an economic anchor, and the opposition has failed to convert discontent into a national challenge. But the coalition is thinner than when Paz took office, the Assembly cannot organise its committees, and the 2027 budget will test whether decree government can survive a year of adjustment. The post-MAS vacuum has not been filled by a new political order; it has been filled by ad hoc crisis management.
+The IMF programme has given the government an economic anchor, and the opposition has failed to convert discontent into a national challenge. But the coalition is thinner than when Paz took office, his party has lost its legal registration, and the 2027 budget is heading for approval by default — a test of whether decree government can survive a year of adjustment. The post-MAS vacuum has not been filled by a new political order; it has been filled by ad hoc crisis management.
