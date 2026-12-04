@@ -25,10 +25,10 @@ You may not edit:
 - `articles/` — published arguments are not retrofitted; factual corrections only, and only if the user asks
 - anything requiring a fact that is not already in `sources.md`
 
-If a page needs a fact the wiki does not have, put it under "Gaps for the weekly monitor" in your report. Do not go looking for it.
+If a page needs a fact the wiki does not have, put it under "Gaps for the weekly monitor" in your report. Do not go looking for it. Before recording a gap, read the relevant `sources.md` rows: a summary may omit a figure the article itself states.
 
 Step 1: Establish the basis.
-  - Find the last review: `grep -n "Static Content Review" /root/wiki/{slug}/log.md`. If none, use the topic's `started` date from `overview.md`.
+  - Find the last review: `grep -n "Static Content Review" /root/wiki/{slug}/log.md`. If none, the basis is the topic's `started` date from `overview.md`; read every update since then, not the last four weeks, and label the report "first review".
   - Read the `updates/` files written since that date (normally four to six).
   - Read the weekly flags. Extract every `- Static content flags:` line from the weekly entries in `log.md` since the last review. These are the weekly monitor's own findings about static pages; treat them as a checklist. A flag is a lead, not an instruction: verify it against `sources.md` before acting, then record its disposition in the report.
   - Read the Deferred list from the previous review's log entry. Those pages were left undone for a reason; re-triage them first this cycle and clear them before adding new deferrals.

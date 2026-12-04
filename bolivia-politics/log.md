@@ -121,3 +121,4 @@
 - Basis: updates 2026-11-04 to 2026-12-02
 - Reason: first review since the topic started (2026-06-24); monthly cycle plus structural events — PDC deregistration, loss of emergency powers, national transport strike
 - Deferred: entities/jorge-quiroga, entities/united-states, concepts/bolivia-lithium-geopolitics (China export-control date unverified), concepts/south-america-rightward-shift
+- Gaps for the weekly monitor: a source row for the China lithium export-control extension to 10 January 2027; a source row for the September Ipsos/AS-COA approval poll if the series is to be continuous

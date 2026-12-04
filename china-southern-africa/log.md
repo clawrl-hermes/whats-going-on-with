@@ -137,3 +137,4 @@
 - Basis: updates 2026-11-04 to 2026-12-02 (first review; static pages had been maintained weekly before the policy took effect)
 - Reason: monthly cycle, plus structural event: the DRC suspended all cobalt exports and reversed its quota
 - Deferred: zambia.md (November rail reform and the Q4 2027 Lobito construction date)
+- Gaps for the weekly monitor: add the 96,600-tonne 2026 cobalt quota to row 106's summary (the article states it); the terms and end date of the DRC's four-month review; a dated vote on Zimbabwe's Mines and Minerals Bill
