@@ -76,6 +76,7 @@ Step 6: Commit and log.
     - Basis: updates <first> to <last>
     - Reason: <monthly cycle | structural event: what happened>
     - Deferred: <pages, or none>
+    - Gaps for the weekly monitor: <one clause per missing fact, or none>
 
 Step 7: Report in this shape:
 

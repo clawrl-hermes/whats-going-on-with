@@ -117,7 +117,7 @@ Everything else waits for the monthly cycle. A minister's speech or a single pol
 - **Overview framing** — tagline, region, started, and the central question are user decisions, not maintenance.
 - **A fact resting on a single unconfirmed source** — wait for the next update or a second source. Note it; do not "fix" it.
 - **A published article's argument** — corrections to facts are allowed and noted in the commit; retrofitting later analysis is not.
-- **`sources.md` rows** — the reviewer does not add or delete sources. Gaps go back to the weekly job.
+- **`sources.md` rows** — the reviewer does not add or delete sources. Gaps are recorded in the review's log entry and read by the next weekly run.
 - **Entity pages for actors with no new actions** — leave them alone even if the cycle fires.
 
 ---
