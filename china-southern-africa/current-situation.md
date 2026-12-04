@@ -1,9 +1,9 @@
 ---
 title: Current Situation
-last_updated: 2026-12-02
+last_updated: 2026-12-03
 ---
 
-China's position in Southern Africa is secure at the mine but less so at the plant. Chinese firms own over half the DRC's critical mineral projects and processing capacity is rising, yet Zimbabwe's miners want the January 2027 concentrate ban delayed because the sulphate plants are not ready. Chinese capital is following the same logic, moving from extraction into processing. The contest has shifted from who owns the ore to who finishes the plants before the bans bite.
+China's position in Southern Africa is secure at the mine and increasingly at the plant. Chinese firms hold stakes in 54% of the DRC's critical mineral projects, and Chinese investment in African processing ($7.7 billion in 2025) now exceeds investment in extraction. But the export bans meant to force beneficiation are also being used to defend prices: the DRC suspended all cobalt exports from 30 November, reversing its own quota, while Zimbabwe's miners want the January 2027 concentrate ban moved to July because only Huayou's sulphate plant is running. The binding constraint is no longer access to ore but whether plants and power arrive before the bans bite.
 
 ## The Open Question
 
@@ -13,8 +13,8 @@ Can Zimbabwe and the DRC finish enough processing capacity to enforce their expo
 
 | Date | What to Watch | Why It Matters |
 |---|---|---|
-| December | DRC strategic waiver renewals | Determine whether copper and cobalt concentrate keeps flowing despite the export ban |
-| January–February 2027 | AFC concluding EPC contracts on the 830km Zambia–Lobito line | The first hard test of whether Western corridor money turns into construction |
+| December | DRC's four-month review of the cobalt suspension | Whether the 30 November halt is lifted or extended decides if Chinese quota holders can ship |
+| December | Passage of Zimbabwe's Mines and Minerals Bill | Sets the title, equity and local-content terms Chinese operators work under |
 | December | Zimbabwe lithium sulphate export volumes | Shows whether the 208,000-tonne 2027 projection is on track |
-| January 2027 | Zimbabwe's concentrate export ban takes effect | The deadline that decides whether the beneficiation strategy is enforceable |
-| December | Passage of Zimbabwe's Mines and Minerals Bill | Sets the title, equity and local-content terms Chinese operators will work under |
+| January 2027 | Zimbabwe's concentrate ban takes effect, unless deferred to July | The deadline that decides whether the beneficiation strategy is enforceable |
+| January–February 2027 | AFC concluding EPC contracts on the Zambia–Lobito line | The first hard test of whether Western corridor money turns into construction |

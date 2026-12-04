@@ -19,7 +19,7 @@ China is the dominant external actor in Southern Africa's mineral economy. It is
 
 ## Current Position
 
-China has adapted faster than its rivals to the region's export bans. Instead of resisting beneficiation, Chinese firms built the sulphate and smelting capacity that Zimbabwe and the DRC demanded, which kept the ore flowing and the processing margin Chinese. The model is now under pressure from Western corridor finance and from governments that want ownership, not just plants.
+China has adapted faster than its rivals to the region's export bans. Instead of resisting beneficiation, Chinese firms built the sulphate and smelting capacity that Zimbabwe and the DRC demanded, which kept the processing margin Chinese. That model is now under pressure from Western corridor finance, from governments that want ownership rather than plants, and from bans used to defend prices: the DRC's November cobalt suspension freezes the quotas of the Chinese firms that hold most of them.
 
 ## Constraints
 

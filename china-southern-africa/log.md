@@ -131,3 +131,9 @@
 - Updated sources.md (112 → 120), index.md source count (112 → 120)
 - Updated current-situation.md: yes (removed the passed 30 November cobalt-suspension row and the unanswered end-November Harare deadline)
 - Static content flags: domain-notes.md (Zimbabwe section omits gold, now a $600m Chinese target; corridors section omits the Trans-Kalahari/Walvis Bay route); zimbabwe.md (needs the Mines and Minerals Bill and the Chenxi/Shurugwi case)
+
+## 2026-12-03 - Static Content Review
+- Changed: current-situation, entities/drc, entities/zimbabwe, entities/china, timeline, domain-notes (triaged 22 of 22)
+- Basis: updates 2026-11-04 to 2026-12-02 (first review; static pages had been maintained weekly before the policy took effect)
+- Reason: monthly cycle, plus structural event: the DRC suspended all cobalt exports and reversed its quota
+- Deferred: zambia.md (November rail reform and the Q4 2027 Lobito construction date)

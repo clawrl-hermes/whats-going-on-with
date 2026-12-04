@@ -12,6 +12,7 @@
 - **June:**
   - The EU announces a €12 billion investment package for South Africa, conditioned on beneficiation.
   - Kamoa-Kakula's copper smelter, Africa's largest, begins operating in the DRC.
+  - The DRC bans copper and cobalt concentrate exports, allowing only one-year strategic waivers.
   - Zimbabwe opens resource-backed infrastructure talks with China Railway.
   - The G7 adopts a critical minerals action plan.
 - **July:**
@@ -28,7 +29,6 @@
   - A CRS report finds Africa supplied 99.9% of China's cobalt imports and 86% of its natural graphite in 2025.
   - A Chinese contractor wins a $2.7 billion railway project in Tanzania.
 - **September:**
-  - The DRC bans copper and cobalt concentrate exports, allowing only one-year strategic waivers.
   - Shenghe begins a heavy-minerals separation plant at Pangani, Tanzania.
   - Sinomine secures another 300,000-tonne Zimbabwean quota, taking announced Chinese investment to $2.8 billion.
   - China NERIN wins a $498 million copper tailings contract at Chingola.
@@ -39,3 +39,6 @@
   - Botswana is elevated to a comprehensive strategic partnership during President Boko's Beijing visit.
 - **November:**
   - China's BRI spending on metals and mining reaches a record $32 billion for 2025.
+  - The DRC suspends all cobalt exports, reversing its quota system.
+  - Zimbabwe's miners ask Harare to move the January 2027 concentrate ban to July.
+  - Zimbabwe's 2027 budget shifts the lithium export tax onto sulphate value.

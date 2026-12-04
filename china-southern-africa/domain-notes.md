@@ -8,11 +8,12 @@
 - The DRC's Sicomines agreement is the template: a $3 billion copper-cobalt and infrastructure package renegotiated to $7 billion in 2024, though only about $822 million of the original infrastructure commitment had been delivered by then.
 - Resource-backed finance is spreading beyond mining. Zimbabwe has discussed China Railway financing for roads and rail on the Sicomines model, and resource-for-security arrangements have appeared in the DRC and the Sahel.
 - Chinese state bank lending is shifting away from infrastructure: projects that once took 75% of overseas lending now take less than 25%, with more capital going to fossil-fuel extraction collateralised against production.
+- Direct investment has overtaken construction as the main channel: AEI's tracker puts Chinese investment in sub-Saharan Africa at $10.4bn in 2025 against $7.3bn of construction, down from a 2015 construction peak of $20.9bn, with metals taking 75% of investment in 2023–25. Rhodium figures put manufacturing and processing at about $7.7bn in 2025, above the $4.8bn for extraction.
 
 ## Mineral Dependence and Ownership
 
 - **DRC:** the centre of the strategy. It produced about 3.2 million tonnes of copper and 230,000 tonnes of cobalt in 2025, with 80 million tonnes of copper reserves. Chinese firms hold stakes in 54% of critical mining projects and control roughly 80% of cobalt output. CMOC produced 741,100 tonnes of copper and 117,549 tonnes of cobalt; Zijin holds 39.6% of Kamoa-Kakula.
-- **Zimbabwe:** Africa's largest lithium reserves plus platinum, gold and chrome. Chinese firms have invested about $2 billion in lithium since 2021, led by Huayou, Sinomine, Chengxin, Sichuan Yahua and Tsingshan.
+- **Zimbabwe:** Africa's largest lithium reserves plus platinum, gold and chrome. Chinese firms have invested about $2 billion in lithium since 2021, led by Huayou, Sinomine, Chengxin, Sichuan Yahua and Tsingshan. Gold is the newer target: China Railway Resources Group agreed in November 2026 to explore $600 million across four mines, with national output at a record 46.7 tonnes in 2025.
 - **Zambia:** the Copperbelt's copper and cobalt, with Chinese contractors and lenders embedded through EPC contracts and equity. Jiangxi Copper holds 18.5% of First Quantum; CNMC is expanding Luanshya.
 - **South Africa:** Africa's most industrialised economy and China's largest African trading partner. Two-way trade was $53.7 billion in 2025 and $37.8 billion through July 2026, dominated by gold, PGMs, chrome, manganese and iron ore.
 - **Namibia:** uranium from CGN's Husab mine, plus lithium, rare earths and copper. Chinalco is moving into copper-cobalt at Opuwo.
@@ -24,16 +25,19 @@
 ## The Beneficiation Shift
 
 - Roughly 13 African countries have introduced export restrictions on unprocessed minerals. Zimbabwe banned raw lithium in 2024 and added 13 minerals, including cobalt, PGMs and rare earths, for a 2027 ban. The DRC banned copper and cobalt concentrate exports in June 2026, allowing only one-year strategic waivers. Namibia prohibits exports of unprocessed lithium, cobalt, graphite, manganese and rare earths.
+- The DRC's cobalt regime has cycled through instruments: a raw-export ban in February 2025, a quota for 2026, and a suspension of all cobalt exports from 30 November 2026, when ARECOMS cited a price decline since June and rising inventories. Chinese operators hold the largest quotas, so the suspension freezes their volumes first.
+- The instrument is moving from bans to tax design. Zimbabwe's 2027 budget taxes lithium concentrate on the gross value of the sulphate it could yield, keeps sulphate exports zero-rated and makes transport costs non-deductible, while requiring miners to source 15% of inputs locally.
 - The policy is producing measurable results. Zimbabwe's lithium export earnings reached $2.16 billion in the nine months to September 2026, nearly four times 2025, and its first lithium sulphate left Arcadia in April 2026.
 - Chinese firms are building the processing capacity: African mineral processing facilities rose 28% from 79 to 101 in the year to mid-2026, with Chinese groups involved in 15 and the DRC growing from 14 to 29.
 - China's chokehold is strongest midstream: it processes about 90% of battery-grade graphite, around 70% of lithium and 90% of rare earths accessible to African mines.
 
 ## Corridors and Logistics
 
-- **Lobito Corridor:** a 1,600km rail route from the Copperbelt to Angola's Atlantic port. The AFC named Webuild, Mota-Engil and Ictas as preferred bidders for Zambia's 515km section in October 2026, with costs up to $5 billion and financial close targeted for late 2027.
+- **Lobito Corridor:** a 1,600km rail route from the Copperbelt to Angola's Atlantic port. The AFC named Webuild, Mota-Engil and Ictas as preferred bidders for Zambia's 515km section in October 2026, with costs up to $5 billion and financial close targeted for late 2027; Zambia's finance minister dates construction to the fourth quarter of 2027. In the DRC, more than $2.7 billion is pledged to the 1,000km Dilolo–Sakania concession but construction has not started, and the operating line moved about 200,000 tonnes of copper in 2026.
 - **TAZARA:** the 1,860km Zambia-Tanzania line, built by China in the 1970s, is being rehabilitated for about $1.4 billion with CCECC involvement, targeting freight growth from 400,000 to 2.4 million tonnes.
-- **Other routes:** Nacala (about $4.5 billion, with Japanese interest), the North-South Corridor through Zimbabwe and South Africa, and Beira. A proposed Angola-Tanzania railway would link the Atlantic and Indian Ocean corridors.
+- **Other routes:** Nacala (about $4.5 billion, with Japanese interest), the North-South Corridor through Zimbabwe and South Africa, and Beira. Namibia's $2.9 billion plan for the 1,850km Trans-Kalahari Railway from Mmamabula to Walvis Bay would add a third Atlantic outlet, though financing and construction are unresolved. A proposed Angola-Tanzania railway would link the Atlantic and Indian Ocean corridors.
 - **Ports:** Chinese firms operate, finance or hold stakes in roughly a third of Africa's 231 commercial ports, and are embedding port operating software, automation and cybersecurity systems.
+- **Copperbelt power:** Mercuria's $250 million investment in Exergy Group is funding 330kV interconnectors linking Chambishi East, Kasumbalesa, Kansanshi and Fungurume, targeting the electricity shortfall that limits smelting and processing in Zambia and the DRC.
 - **The Lobito paradox:** 80-95% of copper moving on the Lobito line is China-bound, the consortium is about 11% Chinese-owned, and China's influence over contractor Mota-Engil and DRC mine ownership means changing the route does not change the beneficiary.
 
 ## Western and Other Counter-Moves
@@ -56,7 +60,9 @@
 | Indicator | What to watch | Source type |
 |-----------|---------------|-------------|
 | DRC concentrate ban | Waiver decisions and smelter utilisation | Official/industry |
+| Cobalt export regime | Quota levels, suspensions and the four-month review | Official/regulator |
 | Zimbabwe export bans | 2027 ban implementation and sulphate output | Official/company |
+| Export tax design | Sulphate-value conversion rates and local-sourcing rules | Official/budget |
 | Lobito procurement | Contract awards, financial close and construction start | Official/AFC |
 | TAZARA rehabilitation | Freight volumes and CCECC milestones | Official/rail |
 | Chinese ownership shares | New stakes or divestments in DRC, Zambia, Zimbabwe | Company/financial |
@@ -74,7 +80,8 @@
 - **Reuters, Bloomberg and Mining.com:** deal confirmations and company disclosures.
 - **ECDPM, CEDESA and Chatham House:** critical analysis of corridor economics and Western claims.
 - **Africa Center for Strategic Studies and CSIS:** strategic and congressional framing.
-- **Zimbabwean and Zambian outlets (The Herald, News24, Daily News):** local deal and policy detail.
+- **Zimbabwean and Zambian outlets (The Herald, News24, Daily News, Zambia Monitor):** local deal and policy detail.
+- **China-Global South Project and China Development Brief:** field reporting on Chinese projects and comparisons of Chinese policy text with African blueprints.
 - **Business and Human Rights Centre / ADF:** rights and environmental allegations.
 
 ## Common Dedup Pitfalls
@@ -86,6 +93,7 @@
 - Reuters-via-Mining.com lithium earnings stories repeat the same $2.16 billion, 283% and $190 million data points.
 - CRS R49080 is authoritative; media write-ups that only re-cite its figures are not new sources.
 - Rio Times and similar aggregators are AI-assisted; cross-check against primary reporting.
+- Cobalt suspension coverage repeats the same 30 November date and ban-quota-suspension history across MINING.COM, SCMP and wire copy; treat it as one story and prefer the regulator's language on scope.
 
 ## Priority Sources
 
