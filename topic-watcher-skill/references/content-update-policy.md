@@ -95,6 +95,8 @@ Everything else waits for the monthly cycle. A minister's speech or a single pol
 5. **Timeline.** Add only defining events, under the correct month parent. If an event is already in an update but is not defining, it does not enter the timeline.
 6. **Entities.** Update `Current Position` only if the actor's stance or leverage changed. Do not turn `Key Actions` into a news log — a new bullet must be an action that moved the process.
 7. **Concepts.** Update the status section. Add a new section only when a genuinely new mechanism appears (a new corridor, a new legal instrument).
+
+**New pages.** A review may create at most two new pages, counted against the cap. Create an entity page only when the actor has independent leverage over the outcome and at least two actions in the updates that moved the process; otherwise fold it into an existing actor. Create a concept page only when the mechanism is genuinely new and cannot be handled as a section in an existing concept. Catalogue every new page in `index.md` and record it under `Added` in the log and report.
 8. **Current situation.** Read it against the article and the latest updates. Rewrite the 3-5 sentences only if the standing state changed; keep the open question unless the central tension moved. Rebuild the watch table for the next four weeks.
 9. **Domain notes.** Review the search queries, key data points, dedup pitfalls, high-signal source types and the single `Trackable Indicators` table. Fold in what the last month of runs learned. No chronology, no `## Key Recent Developments`. Authoring rules are in `SKILL.md` → Create or Update Domain Notes.
 10. **Overview.** Change only if the central question changed. `tagline`, `region` and `started` require the user's approval.

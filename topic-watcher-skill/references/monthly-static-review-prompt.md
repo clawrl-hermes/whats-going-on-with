@@ -40,6 +40,10 @@ Step 2: Triage every static page. Mark each: no change / wording / structural.
   - Wording means a fact, date, title or number is stale but the structure holds.
   - Cap the work at five pages this cycle. Exception: a single structural event may justify up to eight pages when splitting the edit would leave the affected pages contradicting each other. Name the event and the extra pages in the report. Beyond that, do the pages a reader would consult first and list the rest under "Deferred".
   - Count every static page before you triage: overview, current-situation, the timeline, all entities, all concepts, domain-notes and the index catalog. The report's denominator is that total, not the number of pages you happened to open.
+  - New pages count against the cap. Create at most two per review, and only under these tests:
+    - **Entity:** the actor has independent leverage over the outcome and at least two actions in the updates that moved the process. Otherwise fold it into an existing actor's page.
+    - **Concept:** the mechanism is genuinely new and cannot be handled as a new section in an existing concept page.
+    A new page must follow the standard entity or concept format and be catalogued in `index.md`.
 
 Step 3: Apply the substance rules. The actor-first test decides every edit: does this change how the actor affects the topic?
   - **Entities:** opening paragraph, `Key Actions` (only actions that moved the process), `Current Position`, `Constraints`. Update `Current Position` only if the actor's stance or leverage changed. Do not turn `Key Actions` into a news log. Keep 230-350 words.
@@ -75,6 +79,7 @@ Step 6: Commit and log.
     - Changed: <pages (triaged N of M)>
     - Basis: updates <first> to <last>
     - Reason: <monthly cycle | structural event: what happened>
+    - Added: <new pages, or none>
     - Deferred: <pages, or none>
     - Gaps for the weekly monitor: <one clause per missing fact, or none>
 
@@ -88,6 +93,7 @@ Step 7: Report in this shape:
 | entities/example.md | Current Position rewritten | Actor shifted from X to Y |
 
 Then:
+- **Added** — new pages created and the test each passed (or "None").
 - **Weekly flags** — one line per flag from the weekly log since the last review: page, acted / deferred / rejected, and why. Write "None" if there were no flags. Do not repeat flags you acted on in the table above.
 - **Deferred** — pages that need work but exceeded the cap (or "None"). Only defer a page you have read in full and can name the specific stale claim; do not defer on the strength of its title or a weekly flag alone.
 - **Unconfirmed** — claims left alone pending a second source (or "None").
