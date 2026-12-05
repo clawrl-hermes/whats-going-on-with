@@ -1,9 +1,9 @@
 ---
 title: Current Situation
-last_updated: 2026-12-03
+last_updated: 2026-12-04
 ---
 
-Sri Lanka's recovery is consolidating while its investment relationship with China contracts. Debt restructuring is essentially complete and growth has returned, but Colombo has now walked away from two flagship Chinese projects, the Colombo logistics hub and the Hambantota refinery, on sovereignty grounds it is unlikely to reverse. Beijing has shifted to smaller renminbi credit, grants and trade rather than mega-infrastructure, while India and the West fill the space. The binding constraint is time: the IMF programme expires in March 2027 and reserves are still below target, so replacement capital must arrive before the fiscal buffer runs out.
+Sri Lanka's recovery is consolidating while its investment relationship with China narrows to trade, smaller renminbi credit and grants. Debt restructuring is effectively complete and the IMF completed the final review under the current programme on 2 December, leaving the March 2027 expiry as the only external check on the budget. Two flagship Chinese projects have fallen away — China Merchants withdrew from the Colombo logistics hub in October and a cabinet committee has recommended terminating the Sinopec refinery — and Beijing has answered with an FTA push, party-to-party engagement and provincial trade deals rather than new capital. The binding constraint is the external buffer: gross reserves of $7.1 billion at end-October include about $1.4 billion of conditional Chinese swap that cannot be drawn on demand, ahead of roughly $3 billion of debt service in 2027 and $3.6 billion in 2028.
 
 ## The Open Question
 
@@ -13,7 +13,8 @@ Can Sri Lanka replace the Chinese investment it has given up with Indian, Wester
 
 | Date | What to Watch | Why It Matters |
 |---|---|---|
-| December | Cabinet's formal cancellation of the Sinopec agreement | Converts the committee recommendation into a signed decision and starts the replacement process |
+| December | Cabinet decision on terminating the Sinopec refinery agreement | Converts the committee recommendation into policy and starts the search for a replacement investor |
 | December | SLPA's PPP tender for the Colombo logistics hub | Tests whether replacement capital exists after China Merchants' exit |
-| December | 2027 budget passage | Confirms the fiscal path the IMF board approved |
-| By end-December | Reserves against the $8 billion target | Shows whether the external buffer is rebuilding fast enough for the programme's final year |
+| December | Passage of the 2027 budget | Confirms the fiscal path the IMF board endorsed |
+| By end-December | Reserves against the $8 billion target, net of the China swap | Shows whether the usable buffer is rebuilding before the programme ends |
+| By end-January | The RCEP accession committee's assessment | Tests whether Colombo's trade pivot yields membership or only a review |

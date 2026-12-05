@@ -142,3 +142,11 @@
 - Updated sources.md (93 -> 98), index.md source count (93 -> 98)
 - Updated current-situation.md: yes (2 December IMF Board row removed, decision taken)
 - Static content flags: domain-notes.md Fiscal section gives public debt at 88.8% of GDP for end-June 2026 while the IMF Article IV projects 97.6% for 2026; domain-notes.md says Q2 2026 was the twelfth consecutive quarter of growth while the IMF reports eleven; domain-notes.md Trackable Indicators still treat seventh-review Board approval as pending; current-situation.md assessment describes reserves as below target without noting that about $1.4bn of the stock is a conditional China swap
+
+## 2026-12-04 - Static Content Review
+- Changed: current-situation.md, domain-notes.md, entities/imf.md, entities/dissanayake-administration.md, timeline/china-sri-lanka-timeline.md (triaged 5 of 16)
+- Basis: updates 2026-05-27 to 2026-12-03 (first review; topic started 2026-05-20)
+- Reason: monthly cycle, first static review; seventh EFF review completed and second flagship Chinese project exit
+- Added: none
+- Deferred: concepts/belt-and-road-initiative.md (Current Status still calls Hambantota "the one live expansion" and treats the portfolio as built), entities/hambantota-port.md (Current Position omits the Sinopec refinery termination, which removes the port's planned industrial anchor)
+- Gaps for the weekly monitor: the IMF Article IV 2026 public-debt projection (97.6% of GDP) is not in sources.md and cannot be set against the 88.8% official figure; sources.md carries no IMF growth-quarter count, so the "eleven versus twelve consecutive quarters" flag cannot be adjudicated — the World Bank row says twelve

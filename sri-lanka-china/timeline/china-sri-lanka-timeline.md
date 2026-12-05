@@ -86,4 +86,9 @@
   - Foreign reserves fall to $6.85 billion at end-September.
 - **November:**
   - A Ceylex-Xingneng joint venture wins the AIIB-funded Sampur-Kappalthurai transmission contract.
+  - A cabinet-appointed committee recommends terminating Sinopec's $3.7 billion Hambantota refinery agreement.
+  - The 2027 budget puts a new China free trade agreement and an RCEP accession bid into stated policy.
   - Sri Lanka appoints a committee to expand its free trade agreement with India.
+  - A JVP delegation led by Tilvin Silva meets senior CCP officials in Beijing, opening a party-to-party channel.
+- **December:**
+  - The IMF completes the seventh and final review of the Extended Fund Facility and the 2026 Article IV.
