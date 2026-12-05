@@ -136,3 +136,11 @@
 - Updated sources.md (160 → 170), index.md source count (160 → 170)
 - Updated current-situation.md: yes (court row moved to 3 December, Kulevi sanctions row dated to 14 December, OSCE chairmanship row added)
 - Static content flags: entities/russia.md predates the proposal to hold the next meeting in Moscow or Tbilisi and the gas-volume disclosure; entities/european-union.md predates the 26 November EP resolution and the summoning of the EU ambassador; domain-notes.md has no gas-import baseline (one-third Gazprom); current-situation prose says the channel is "narrow, a special representative rather than diplomatic relations" and does not reflect the venue shift
+
+## 2026-12-04 - Static Content Review
+- Changed: current-situation.md, entities/russia.md, entities/european-union.md, domain-notes.md, timeline/georgia-timeline.md (triaged 5 of 15)
+- Basis: updates 2026-06-11 to 2026-12-03 (first review; no prior entry, basis is the 2026-06-03 start)
+- Reason: first review, monthly cycle
+- Added: none
+- Deferred: entities/iran.md (Key Actions lists the August 2026 OFAC crypto-firm action after the September 2026 ambassador summons); entities/united-states.md (Democratic sweep of both chambers and the MEGOBARI path are absent from Current Position); entities/georgian-opposition.md (11 November courtroom expulsion of Gvaramia and Kopaleishvili and the 24 June 2027 ruling date are absent)
+- Gaps for the weekly monitor: none

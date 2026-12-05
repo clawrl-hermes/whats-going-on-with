@@ -29,14 +29,18 @@
 
 - Georgia's candidate status has been frozen since late 2024. The EU called it a "candidate country in name only" in November 2025 and suspended visa-free travel for diplomatic passports in March 2026.
 - The 2026 enlargement report says accession is "de facto halted"; Georgia was not mentioned in the commissioner's reform vision and was relegated to "Any Other Business" at the October foreign ministers' meeting.
-- All four German political foundations closed their Tbilisi offices in September 2026 after the grants law rejected their funding.
+- Clingendael's 2026 survey of 41 regional specialists ranks Georgia–EU relations last of sixteen partners at 2.57 out of 10, below Georgia–Russia at 3.71.
+- Brussels pairs pressure with conditional reward: Georgia was excluded from the November Enlargement Forum and from Kos's Armenia–Azerbaijan–Turkey transport format, while the 22nd sanctions package proposes delisting Kulevi after the refinery switched to Libyan crude.
+- The European Parliament adopted a prisoner-release resolution on 26 November by 441–47–86; Tbilisi summoned ambassador Pavel Herchinsky and called it a deliberate false narrative.
+- The grants law pushed all four German political foundations out of Tbilisi in September 2026; two later stayed after Friedrich Ebert's Martin Schulz met Kobakhidze, a reversal never officially explained.
 - Hungary's shift away from Orbán removed Georgian Dream's principal EU patron.
 - The EU still matters economically and through the Middle Corridor, but its leverage is declining as it prioritises Armenia and the Western Balkans.
 
 ## Russia
 
 - Russia occupies Abkhazia and South Ossetia — about 20% of Georgia — and has no diplomatic relations with Tbilisi since 2008.
-- Economic leverage is substantial: Russia buys 60-65% of Georgia's wine exports, supplies 97% of wheat and flour, and is the main market for several agricultural products. The October 2026 ban on seven Georgian companies showed the lever is still used.
+- Economic leverage is narrower overall but concentrated: revenue from Russian exports, tourism and remittances fell from 14.4% of GDP in 2022 to 5% in 2025, yet Russia still buys about 64% of wine exports, supplies 97% of wheat and flour, and provides roughly one-third of Georgia's gas — 886 million cubic metres in 2025, up from 397 in 2021, against two-thirds from SOCAR. The October 2026 ban on seven companies, extended to two more producers in November, showed the lever is still used.
+- The special-representative channel was revived in late 2026: Zurabashvili, a serving first deputy foreign minister, met Deputy Foreign Minister Galuzin in Minsk on 19 November, Lavrov endorsed "normalization", and Kobakhidze floated Moscow or Tbilisi for the next round. Volumes, not prices, were discussed on gas.
 - South Ossetia is being absorbed through Russian officials placed in the de facto government, the 2026 Treaty on Deepening Allied Interaction and a staged election that installed former Russian official Marat Kambolov with 85%.
 - Russia's corridor strategy is "choke, don't block": it seeks to keep South Caucasus connectivity dependent on Russian territory rather than to shut it down.
 - Georgia remains a sanctions-evasion route: 100+ weekly flights to Russia, shadow-fleet calls at Kulevi, unregulated crypto and Iranian-linked companies.
@@ -70,6 +74,7 @@
 | EU accession | Enlargement report language, visa suspension decisions | Official/EU |
 | US reset | Ambassadorial appointment, sanctions relief, high-level visits | Official/US |
 | Russian pressure | Trade bans, energy pricing, South Ossetia integration | Official/media |
+| Russia channel | Venue, cadence and agenda of Zurabashvili–Galuzin talks | Official/media |
 | Anaklia | Construction milestones, investor entry, 2029 target | Official/company |
 | Middle Corridor | Cargo volumes, TRIPP and Turkey-Armenia border progress | Official/industry |
 | China ties | FDI data, export growth, Anaklia participation | Official/company |
@@ -95,6 +100,8 @@
 - Russian trade-ban coverage: JAMnews carries the expert analysis, Civil.ge the shorter official version.
 - Venice Commission coverage: Civil.ge has the fullest text and links to the opinion.
 - Rio Times-style aggregation and AI summaries should be cross-checked against primary reporting.
+- Galuzin–Zurabashvili coverage splits by detail: Civil.ge carries the readouts, OC Media the venue and format analysis, JAMnews the wine-ban exchange. Take the version with the unique fact rather than stacking all three.
+- The Clingendael score is a survey of regional specialists reported by bne IntelliNews, not an EU assessment; attribute it to the survey, not to Brussels.
 
 ## Priority Sources
 

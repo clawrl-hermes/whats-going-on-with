@@ -47,5 +47,7 @@
   - Hungary's new government shifts toward mainstream EU positions.
 - **October:**
   - Russia bans imports from seven Georgian companies.
+  - Georgia appoints a serving deputy foreign minister as special representative for Russia.
 - **November:**
+  - Zurabashvili and Galuzin hold the first meeting of the revived Russia channel, in Minsk.
   - The European Commission's enlargement report says Georgia's accession is "de facto halted".
