@@ -163,3 +163,12 @@
 - Basis: updates 2026-11-07 to 2026-11-28 (first static review; no prior entry)
 - Reason: structural event: draft constitution published 23 November and accepted by Baku as free of territorial claims
 - Deferred: none
+
+## 2026-12-05 - Weekly Source Update
+- New sources ingested:
+  - 4 from priority sources
+  - 6 from Tavily
+- Updated sources.md (252 → 262), index.md source count (252 → 262)
+- Updated current-situation.md: yes (3 December and 3–4 December watch rows passed and removed)
+- Static content flags: current-situation prose (three Moscow visits now one held on 2 December; "obstacle has moved from drafting to ratification" and "no further obstacles" premise undercut by Aliyev's 4 December Western Azerbaijan demands and the opposition bloc's refusal of the six votes), domain-notes.md (referendum threshold stated as three-fifths/63 votes against reporting that six more votes on a two-thirds basis are needed; Russian border guard withdrawal now dated 1 January 2029; "three December visits" schedule), concepts/the-constitutional-question (parliamentary route requires six opposition votes, not the lowered threshold alone), concepts/tripp (framework agreement in force 30 November, shareholders' agreement concluded), timeline (30 November TRIPP entry into force, 1 December Section 907 determination, 2 December Moscow meeting), entities/nikol-pashinyan (2 December Moscow outcome, 2029 border handover, merged-referendum offer), entities/vladimir-putin (2 December meeting, 2027 choice framing), entities/ilham-aliyev (1 December Washington charter, 4 December Western Azerbaijan demands)
+- Static gaps: none
