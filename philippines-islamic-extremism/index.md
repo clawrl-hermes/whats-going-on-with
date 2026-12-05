@@ -1,6 +1,6 @@
 # Philippines — Islamic Extremism Wiki Index
 
-> Content catalog. Last updated: 2026-11-28 | Total pages: 12 | Total sources: 102
+> Content catalog. Last updated: 2026-12-05 | Total pages: 12 | Total sources: 106
 
 ## Overview
 - [[overview]] -- Topic framing for the site (title, tagline, region, started)

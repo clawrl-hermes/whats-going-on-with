@@ -144,3 +144,12 @@
 - Reason: monthly cycle (first static review; no prior review entry)
 - Correction: removed the Basilan judge assassination from the timeline; it is news, not a defining event
 - Deferred: concepts/bangsamoro-peace-process.md, concepts/spoiler-dynamics.md, concepts/china-influence.md, entities/milf.md, overview.md
+
+## 2026-12-05 - Weekly Source Update
+- New sources ingested:
+  - 0 from priority sources
+  - 4 from Tavily
+- Updated sources.md (102 → 106), index.md source count (102 → 106)
+- Updated current-situation.md: yes (the FY2027 passage row was overtaken — two December session days guarantee a reenacted budget, so it now records the reenactment falling due on 31 December)
+- Static content flags: current-situation prose still calls a 2027 budget by year-end the immediate legislative test, which the session calendar has now ruled out; timeline has no December entry and none for the 3 November MNLF executive order; concepts/spoiler-dynamics.md carries no private-armed-group figure and OPAPRU now counts 16 dissolved and 37 potential
+- Static gaps: none (the latest Static Content Review entry has no "Gaps for the weekly monitor" line)
