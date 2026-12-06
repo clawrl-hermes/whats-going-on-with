@@ -1,6 +1,6 @@
 # Kazakhstan — Global Competitiveness Wiki Index
 
-> Content catalog. Last updated: 2026-12-04 | Total pages: 13 | Total sources: 165
+> Content catalog. Last updated: 2026-12-05 | Total pages: 14 | Total sources: 165
 
 ## Overview
 - [[overview]] -- Topic framing for the site (title, tagline, region, started)
@@ -15,6 +15,7 @@
 - [[china|China]] -- Largest trading partner and deepest infrastructure investor
 - [[western-powers|Western Powers]] -- EU, US and investors: engagement, conditionality and sanctions risk
 - [[ukraine|Ukraine]] -- The drone campaign against Russian oil infrastructure that hits Kazakhstan's main export route
+- [[samruk-kazyna|Samruk-Kazyna]] -- State holding company owning the oil, uranium, rail and power assets that deliver the diversification programme
 
 ## Concepts
 - [[multi-vector-foreign-policy|Multi-Vector Foreign Policy]] -- Balancing Russia, China, the West and regional partners

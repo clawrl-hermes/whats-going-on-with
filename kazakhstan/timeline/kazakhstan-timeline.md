@@ -51,3 +51,8 @@
 - **October:**
   - Kazakhstan reaffirms its Russian oil supply agreement through 2028 as drone strikes cost about 3.5 million tonnes of CPC output.
   - Tokayev proposes a strategic uranium reserve in his State of the Nation address.
+- **November:**
+  - The KNB's anti-corruption service detains the Samruk-Kazyna and KTZ chiefs; Tokayev replaces the KNB chairman.
+  - A US-backed consortium agrees to buy Lukoil International, changing the ownership of stakes in Tengiz, Karachaganak and the CPC.
+- **December:**
+  - Zhenis Kassymbek is appointed to lead Samruk-Kazyna under a one-month reform deadline.

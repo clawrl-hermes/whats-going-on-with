@@ -14,10 +14,11 @@
 - The first Kurultai election in August gave the pro-presidential Adilet party 71% on 74% turnout. Observers describe a more accountable but still dominant-executive system.
 - Tokayev has removed the remaining Nazarbayev-era structures and revised the Foreign Policy Concept to emphasise citizen protection abroad and countering information influence.
 - The state retains a large economic role through Samruk-Kazyna, Baiterek and KazMunayGas, and uses public capital to crowd in private investment.
+- The delivery vehicle is state-owned: Samruk-Kazyna holds about $96 billion of assets and controls KazMunayGas, Kazatomprom, KTZ, KEGOC and Air Astana. A November 2026 corruption case removed its chief executive and the KTZ chairman and led to the KNB chief's replacement; a new chief executive took over in December with reform proposals due within a month and management assessed by 31 March 2027. Expect personnel, oversight and portfolio decisions rather than privatisation.
 
 ## The Economy
 
-- Nominal GDP is projected at about $360 billion in 2026, with GDP at purchasing-power parity near $1 trillion. GDP per capita exceeds $15,000.
+- Nominal GDP was $306.8 billion in 2025 (BESA, drawing on state think tanks). IMF-based projections for 2026 range from about $360 billion to $397.9 billion, so treat any single 2026 figure as an estimate. GDP per capita exceeds $15,000.
 - The tenge was the best-performing currency in Europe and Asia in 2026, up about 10% against the dollar. Reserves and the sovereign funds cushion shocks.
 - Non-oil diversification is advancing: manufacturing output exceeded mining for the first time in 2026, pharmaceuticals, machinery and chemicals grew fastest, and the Economic Complexity Index rose from 87th to 55th.
 - Oil remains central: crude is about 46.5% of exports, and the sector is roughly 16% of GDP. The 2026 production forecast was cut from 100.5 to 96 million tonnes after CPC disruptions.
@@ -44,6 +45,7 @@
 - Moscow wants Kazakhstan as a sanctions-bypass corridor and arms-manufacturing partner. Astana resists the most visible forms while avoiding a rupture.
 - Tokayev's call in Omsk for a ceasefire in Ukraine was the most direct public break with Moscow since 2022. The Kremlin rejected it.
 - Kazakhstan is expanding routes precisely to reduce this dependence.
+- Druzhba transit to Germany's Schwedt refinery has been suspended since May 2026, after 2.1 million tonnes moved through the route in 2025; the energy ministry asked Moscow in November 2026 to resume shipments.
 
 ## The West
 
@@ -80,6 +82,7 @@
 | Investment | FDI against the $25.5 billion 2026 target | Official |
 | Tenge and reserves | Exchange rate, inflation and National Fund assets | Official/market |
 | Political reform | Kurultai legislation and implementation | Official |
+| State holding company | Samruk-Kazyna leadership, reform proposals, IPO timing and portfolio sales | Official |
 | Critical minerals | Tungsten, rare earths and processing deals | Company/official |
 
 ## High-Signal Source Types

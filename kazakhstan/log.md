@@ -140,3 +140,11 @@
 - Updated current-situation.md: yes (inflation row removed as reported, Samruk-Kazyna appointment row removed as taken, 21 December statistics release added)
 - Static content flags: domain-notes.md still gives 2026 nominal GDP as about $360 billion against $397.92 billion in the IMF-based ranking and still describes Samruk-Kazyna without the December leadership change or the $96 billion asset figure; current-situation prose names the Samruk-Kazyna vacancy as a live question that is now resolved; timeline has no December entries for the Kassymbek appointment, the cabinet reshuffle or the Lukoil International sale; index still has no entity page for Samruk-Kazyna or KTZ
 - Static gaps: none (no Static Content Review entry exists in log.md)
+
+## 2026-12-05 - Static Content Review
+- Changed: current-situation.md, entities/samruk-kazyna.md (new), entities/kassym-jomart-tokayev.md, domain-notes.md, timeline/kazakhstan-timeline.md, index.md catalog (triaged 7 of 15)
+- Basis: updates 2026-06-11 to 2026-12-04 (first review; no prior entry, basis is the 2026-06-04 start)
+- Reason: first review, monthly cycle; structural event: the November Samruk-Kazyna corruption purge and the December leadership change
+- Added: entities/samruk-kazyna.md (independent leverage over the diversification programme; four process-moving actions: the 11 November detentions, the board's 18 November commitments, the KTZ succession and the 1 December appointment under a reform deadline)
+- Deferred: entities/western-powers.md (Current Position presents Western sanctions as uniformly tightening and omits the 16 October EO 14436 waiver and the DFC-backed Lukoil International purchase); concepts/caspian-geopolitics.md (cable described as in service with no note that supplier HMN is on the US Entity List, the operator has no repair vessel or that the Volga-Don is the main access waterway; BTC October volumes and the Caspian Bridge contracts absent)
+- Gaps for the weekly monitor: the 4 December National Bank base-rate decision and its outcome are not in sources.md
