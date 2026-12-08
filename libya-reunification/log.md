@@ -37,3 +37,12 @@
 - Reason: monthly cycle; oil-loss figure restored, Turkey's dual engagement
 - Deferred: entities/khalifa-haftar, entities/russia
 - Gaps for the weekly monitor: outcome of the HCS vote on Abu Khazam; whether December salaries were paid without drawing reserves; a date for the postponed Africa-Turkey summit
+
+## 2026-12-08 - Weekly Source Update
+- New sources ingested:
+  - 8 from priority sources
+  - 3 from Tavily
+- Updated sources.md (58 → 69), index.md source count (58 → 69)
+- Updated current-situation.md: yes (dated the budget vote to 23 December and added the 10 December draft deadline)
+- Static content flags: current-situation.md assessment does not record the 2 December HCS confidence vote or the $13bn/$24bn reserve discrepancy; domain-notes.md Trackable Indicators still gives reserves as ~$13bn and the parallel rate as 10.2-10.3; entities/turkey.md predates the Turkish naval delivery to Haftar's fleet
+- Static gaps: acted (HCS vote outcome, sources 59-61; Africa-Turkey summit date, resolved as postponed indefinitely with early 2027 expected, source 65) / rejected (December payroll and reserve drawdown: no reporting yet, payroll falls late in the month)
