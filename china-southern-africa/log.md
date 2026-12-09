@@ -138,3 +138,12 @@
 - Reason: monthly cycle, plus structural event: the DRC suspended all cobalt exports and reversed its quota
 - Deferred: zambia.md (November rail reform and the Q4 2027 Lobito construction date)
 - Gaps for the weekly monitor: add the 96,600-tonne 2026 cobalt quota to row 106's summary (the article states it); the terms and end date of the DRC's four-month review; a dated vote on Zimbabwe's Mines and Minerals Bill
+
+## 2026-12-09 - Weekly Source Update
+- New sources ingested:
+  - 1 from priority sources (Ecofin Agency)
+  - 5 from Tavily
+- Updated sources.md (120 → 126), index.md source count (120 → 126)
+- Updated current-situation.md: yes (removed the December cobalt-review row; the review is set for late March 2027, outside the four-week horizon)
+- Static content flags: current-situation.md prose (describes miners seeking a July deferral without noting government's refusal); zimbabwe.md (same, plus the Mines and Minerals Bill is still at Second Reading); domain-notes.md (cobalt section gives no review date or quota split; no 2027 manufacturing-investment figures)
+- Static gaps: acted (four-month review terms and end date — row 122 records late March 2027 and the separate-decision requirement) / rejected (dated Mines and Minerals Bill vote — no vote is scheduled; the Bill remains at Second Reading, and Mining.com.au's status report added no fact beyond that) / rejected (96,600-tonne quota in row 106 — the MINING.COM article does not state the figure; recorded instead in new row 121)

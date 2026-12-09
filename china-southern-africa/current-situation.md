@@ -13,7 +13,6 @@ Can Zimbabwe and the DRC finish enough processing capacity to enforce their expo
 
 | Date | What to Watch | Why It Matters |
 |---|---|---|
-| December | DRC's four-month review of the cobalt suspension | Whether the 30 November halt is lifted or extended decides if Chinese quota holders can ship |
 | December | Passage of Zimbabwe's Mines and Minerals Bill | Sets the title, equity and local-content terms Chinese operators work under |
 | December | Zimbabwe lithium sulphate export volumes | Shows whether the 208,000-tonne 2027 projection is on track |
 | January 2027 | Zimbabwe's concentrate ban takes effect, unless deferred to July | The deadline that decides whether the beneficiation strategy is enforceable |
