@@ -127,3 +127,12 @@
 - Basis: updates 2026-07-01 to 2026-10-14 (the 13 updates the first review skipped)
 - Changed: timeline (July fuel-price shock added; October deadline outcome added; May premise and June death toll corrected); entities/rodrigo-paz (July subsidy cut added)
 - Result: no other standing page contradicted the older updates; domain-notes already carried the IMF, reserves, poverty and US security figures
+
+## 2026-12-09 - Weekly Source Update
+- New sources ingested:
+  - 2 from priority sources
+  - 7 from Tavily
+- Updated sources.md (113 → 122), index.md source count (113 → 122)
+- Updated current-situation.md: yes (added the 11 December cabinet decree fixing diesel at Bs 17.90; prose and open question unchanged)
+- Static content flags: domain-notes.md (diesel is now frozen at Bs 17.90 for three months by an amended Decree 5716, superseding the 7-day formula and the Bs18.86 figure; China's export-control pause runs to 10 January 2027, not 10 November 2026; approval series needs the September Ipsos point of 21%); entities/rodrigo-paz (cabinet and approval figures dated — Bascopé resignation and the 21% poll absent); timeline (no entries for the diesel freeze, the IDB loan, the investment bill committee vote or Bascopé's resignation)
+- Static gaps: acted (source added) — China lithium export-control extension; acted (source added) — September Ipsos/AS-COA approval poll

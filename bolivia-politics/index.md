@@ -1,6 +1,6 @@
 # Bolivia's Political Situation Wiki Index
 
-> Content catalog. Last updated: 2026-12-02 | Total pages: 12 | Total sources: 113
+> Content catalog. Last updated: 2026-12-09 | Total pages: 12 | Total sources: 122
 
 ## Overview
 - [[overview]] -- Topic framing for the site (title, tagline, region, started)
