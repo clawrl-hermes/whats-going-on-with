@@ -144,3 +144,12 @@
 - Added: none
 - Deferred: entities/iran.md (Key Actions lists the August 2026 OFAC crypto-firm action after the September 2026 ambassador summons); entities/united-states.md (Democratic sweep of both chambers and the MEGOBARI path are absent from Current Position); entities/georgian-opposition.md (11 November courtroom expulsion of Gvaramia and Kopaleishvili and the 24 June 2027 ruling date are absent)
 - Gaps for the weekly monitor: none
+
+## 2026-12-10 - Weekly Source Update
+- New sources ingested:
+  - 6 from priority sources
+  - 3 from Tavily
+- Updated sources.md (170 → 179), index.md source count (170 → 179)
+- Updated current-situation.md: yes (2027 budget row removed as adopted, court row dated to 15 December, EU sanctions row moved to 14–15 December, visa delegated act row added)
+- Static content flags: current-situation prose still says the budget "will decide" though it was adopted on 8 December; concepts/russian-occupation.md has no reference to EUMM, whose mandate now runs to December 2028; domain-notes.md EU section lacks the visa-restriction timeline (expiry 6 March 2027, adoption deadline 6 January 2027)
+- Static gaps: none
