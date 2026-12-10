@@ -150,3 +150,12 @@
 - Added: none
 - Deferred: concepts/belt-and-road-initiative.md (Current Status still calls Hambantota "the one live expansion" and treats the portfolio as built), entities/hambantota-port.md (Current Position omits the Sinopec refinery termination, which removes the port's planned industrial anchor)
 - Gaps for the weekly monitor: the IMF Article IV 2026 public-debt projection (97.6% of GDP) is not in sources.md and cannot be set against the 88.8% official figure; sources.md carries no IMF growth-quarter count, so the "eleven versus twelve consecutive quarters" flag cannot be adjudicated — the World Bank row says twelve
+
+## 2026-12-10 - Weekly Source Update
+- New sources ingested:
+  - 0 from priority sources (regional specialists' homepages and official sites surfaced no China-specific items this week; the Article IV material reached sources.md through Tavily)
+  - 3 from Tavily
+- Updated sources.md (98 -> 101), index.md source count (98 -> 101)
+- Updated current-situation.md: no (no watch-row date moved or passed; the Sinopec Cabinet decision and the Colombo logistics PPP tender are both still pending)
+- Static content flags: domain-notes.md says Q2 2026 was the "twelfth consecutive quarter" of growth where the IMF Article IV says eleven; domain-notes.md Fiscal section and the "IMF programme" trackable indicator still assume a borrowing successor arrangement, which the government has now ruled out; domain-notes.md Hambantota section and entities/hambantota-port carry container volumes only, not the RoRo milestone and planned berth
+- Static gaps: acted (Article IV public-debt projection of 97.6% for 2026 and the eleven-quarter growth count both sourced to the 2 December Board statement as reproduced by EconomyNext); rejected (none)
