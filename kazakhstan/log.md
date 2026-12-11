@@ -148,3 +148,12 @@
 - Added: entities/samruk-kazyna.md (independent leverage over the diversification programme; four process-moving actions: the 11 November detentions, the board's 18 November commitments, the KTZ succession and the 1 December appointment under a reform deadline)
 - Deferred: entities/western-powers.md (Current Position presents Western sanctions as uniformly tightening and omits the 16 October EO 14436 waiver and the DFC-backed Lukoil International purchase); concepts/caspian-geopolitics.md (cable described as in service with no note that supplier HMN is on the US Entity List, the operator has no repair vessel or that the Volga-Don is the main access waterway; BTC October volumes and the Caspian Bridge contracts absent)
 - Gaps for the weekly monitor: the 4 December National Bank base-rate decision and its outcome are not in sources.md
+
+## 2026-12-11 - Weekly Source Update
+- New sources ingested:
+  - 7 from priority sources
+  - 4 from Tavily
+- Updated sources.md (165 → 176), index.md source count (165 → 176)
+- Updated current-situation.md: no (no watch row moved, passed or entered the four-week window)
+- Static content flags: domain-notes.md still gives 2026 nominal GDP as about $360 billion against $397.92 billion in the IMF-based ranking; domain-notes.md puts crude at 46.5% of exports against 49.3% for January-September 2026 in the ADB outlook; concepts/tech-pivot.md and the domain-notes.md tech section stop at Higgsfield's $5.4 billion round while $15 billion is now the anchor valuation
+- Static gaps: acted (the 4 December base-rate decision is now sourced — Astana Times, held at 15.75%)
