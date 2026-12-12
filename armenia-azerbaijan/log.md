@@ -172,3 +172,12 @@
 - Updated current-situation.md: yes (3 December and 3–4 December watch rows passed and removed)
 - Static content flags: current-situation prose (three Moscow visits now one held on 2 December; "obstacle has moved from drafting to ratification" and "no further obstacles" premise undercut by Aliyev's 4 December Western Azerbaijan demands and the opposition bloc's refusal of the six votes), domain-notes.md (referendum threshold stated as three-fifths/63 votes against reporting that six more votes on a two-thirds basis are needed; Russian border guard withdrawal now dated 1 January 2029; "three December visits" schedule), concepts/the-constitutional-question (parliamentary route requires six opposition votes, not the lowered threshold alone), concepts/tripp (framework agreement in force 30 November, shareholders' agreement concluded), timeline (30 November TRIPP entry into force, 1 December Section 907 determination, 2 December Moscow meeting), entities/nikol-pashinyan (2 December Moscow outcome, 2029 border handover, merged-referendum offer), entities/vladimir-putin (2 December meeting, 2027 choice framing), entities/ilham-aliyev (1 December Washington charter, 4 December Western Azerbaijan demands)
 - Static gaps: none
+
+## 2026-12-12 - Weekly Source Update
+- New sources ingested:
+  - 3 from priority sources
+  - 6 from Tavily
+- Updated sources.md (262 → 271), index.md source count (262 → 271)
+- Updated current-situation.md: yes (11 December row passed and removed; third Moscow visit moved from 22 December to the 21 December St Petersburg summit)
+- Static content flags: current-situation prose ("three Moscow visits" no longer accurate — 2 December held, 10–11 December were prime-ministerial EAEU/CIS meetings with no Putin meeting, 21 December is the next; "obstacle has moved from drafting to ratification" understates both the unresolved referendum vote count and the enclave settlement Pashinyan announced on 10 December), domain-notes.md (referendum now planned for 2027 alongside an EU/EAEU vote, not a standalone constitutional ballot; enclave political agreement; Russian border-guard handover date), concepts/the-constitutional-question (two-referendum plan and 2026 EAEU timetable refusal), concepts/tripp (investor selection stage; Syunik delimitation tied to the route), entities/ilham-aliyev (Iran envoy recall, Karimli sentencing)
+- Static gaps: none
