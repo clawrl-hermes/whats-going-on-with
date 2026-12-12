@@ -153,3 +153,12 @@
 - Updated current-situation.md: yes (the FY2027 passage row was overtaken — two December session days guarantee a reenacted budget, so it now records the reenactment falling due on 31 December)
 - Static content flags: current-situation prose still calls a 2027 budget by year-end the immediate legislative test, which the session calendar has now ruled out; timeline has no December entry and none for the 3 November MNLF executive order; concepts/spoiler-dynamics.md carries no private-armed-group figure and OPAPRU now counts 16 dissolved and 37 potential
 - Static gaps: none (the latest Static Content Review entry has no "Gaps for the weekly monitor" line)
+
+## 2026-12-12 - Weekly Source Update
+- New sources ingested:
+  - 3 from priority sources
+  - 3 from Tavily
+- Updated sources.md (106 → 112), index.md source count (106 → 112)
+- Updated current-situation.md: yes (the two 9-10 December session rows passed and were replaced by the bicameral budget decision and the 5-14 January sittings)
+- Static content flags: current-situation prose still calls a 2027 budget by year-end the immediate test, which the session calendar rules out; timeline has no December entries (the 3 December SALW destruction, the 6 December Tugunan clash, the 10 December first bill, the 11 December Shariff Aguak attack); priority-sources.md lists BenarNews as an active regional specialist although it stopped publishing in April 2026
+- Static gaps: none (the latest Static Content Review entry has no "Gaps for the weekly monitor" line)
