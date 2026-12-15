@@ -51,7 +51,7 @@
 - New sources ingested:
   - 7 from priority sources
   - 2 from Tavily
-- Updated sources.md (69 → 77), index.md source count (69 → 77)
+- Updated sources.md (69 → 78), index.md source count (69 → 78)
 - Updated current-situation.md: yes (removed the lapsed 10 December draft-budget row; added the 15 December Security Council briefing)
 - Static content flags: concepts/four-plus-four-agreement.md Current Status predates the 8 December House statement and 9 December Council reply on legislative authority; current-situation.md assessment does not record that dispute; domain-notes.md Trackable Indicators still gives foreign reserves as ~$13bn, superseded by the 30 November correction
 - Static gaps: acted (reserve discrepancy: Sada reports the $13bn figure was an error and the corrected free reserves are $24bn, source 78) / rejected (December payroll and reserve drawdown, and whether the 10 December draft budget was submitted: no reporting)
