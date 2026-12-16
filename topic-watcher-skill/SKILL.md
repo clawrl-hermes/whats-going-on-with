@@ -228,6 +228,18 @@ Follow `references/monthly-static-review-prompt.md` and `references/content-upda
 - **Rules:** actor-first edits; timeline gets only defining events; current-situation describes the standing state and keeps its open question unless the central tension moved; overview changes only when the central question changes; domain notes stay structural; no single-source "fixes". At most two new entity or concept pages per review, counted against the cap; an entity needs independent leverage and two process-moving actions, a concept needs a mechanism that cannot fit an existing page.
 - **Close:** commit `static review: <slug> <date>`, add the log entry, and report pages changed, weekly-flag dispositions, deferred, unconfirmed, gaps and anything needing approval. A no-op makes no commit.
 
+### Quarterly Article
+
+**Trigger:** The quarterly article job fires, or the user asks for the quarter's article.
+
+Follow `references/quarterly-article-prompt.md`. The writer works only from material already in the wiki — it does not search for sources, add `sources.md` rows, or touch the weekly record or static pages beyond the index catalog.
+
+- **Owns:** `articles/YYYY-qN.md`, the `## Articles` catalog in `index.md`, and its own `log.md` entry.
+- **Basis:** every `updates/` file and `sources.md` row dated within the quarter, plus the static pages for context.
+- **Gate:** fewer than six weekly updates in the quarter means skip, report why, and make no commit.
+- **Rules:** 900-1,200 words, 15-30 footnotes, four to six themes, frontmatter `date` at quarter end, no following-quarter material; spot-check at most five load-bearing sources.
+- **Close:** commit `quarterly article: <slug> YYYY-qN`, add the log entry, and report the file, thesis, basis and any gaps.
+
 ### Rewrite or Maintain the Ingest Log
 
 **Trigger:** User says `log.md` is a mess, asks to simplify it, or asks to change what it records.
