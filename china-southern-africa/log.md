@@ -147,3 +147,12 @@
 - Updated current-situation.md: yes (removed the December cobalt-review row; the review is set for late March 2027, outside the four-week horizon)
 - Static content flags: current-situation.md prose (describes miners seeking a July deferral without noting government's refusal); zimbabwe.md (same, plus the Mines and Minerals Bill is still at Second Reading); domain-notes.md (cobalt section gives no review date or quota split; no 2027 manufacturing-investment figures)
 - Static gaps: acted (four-month review terms and end date — row 122 records late March 2027 and the separate-decision requirement) / rejected (dated Mines and Minerals Bill vote — no vote is scheduled; the Bill remains at Second Reading, and Mining.com.au's status report added no fact beyond that) / rejected (96,600-tonne quota in row 106 — the MINING.COM article does not state the figure; recorded instead in new row 121)
+
+## 2026-12-16 - Weekly Source Update
+- New sources ingested:
+  - 1 from priority sources (The Africa Report)
+  - 7 from Tavily
+- Updated sources.md (126 → 134), index.md source count (126 → 134)
+- Updated current-situation.md: no (no watch-row date moved, passed or entered the next four weeks)
+- Static content flags: domain-notes.md (cobalt section lacks the 10 December Haut-Katanga customs restriction on 45 producers; corridors section lacks the August 2026 AfDB $255m/$10m approval for the Zambia–Lobito link); zambia.md (no CNMC role in the Kapiri Mposhi logistics park, no China-funded substation project in the Lusaka cooperation zone)
+- Static gaps: none (the 2026-12-03 review gaps were closed in the 2026-12-09 entry; no new gaps recorded)
