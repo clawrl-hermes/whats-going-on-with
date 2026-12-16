@@ -136,3 +136,13 @@
 - Updated current-situation.md: yes (added the 11 December cabinet decree fixing diesel at Bs 17.90; prose and open question unchanged)
 - Static content flags: domain-notes.md (diesel is now frozen at Bs 17.90 for three months by an amended Decree 5716, superseding the 7-day formula and the Bs18.86 figure; China's export-control pause runs to 10 January 2027, not 10 November 2026; approval series needs the September Ipsos point of 21%); entities/rodrigo-paz (cabinet and approval figures dated — Bascopé resignation and the 21% poll absent); timeline (no entries for the diesel freeze, the IDB loan, the investment bill committee vote or Bascopé's resignation)
 - Static gaps: acted (source added) — China lithium export-control extension; acted (source added) — September Ipsos/AS-COA approval poll
+
+## 2026-12-16 - Weekly Source Update
+- New sources ingested:
+  - 7 from priority sources
+  - 2 from Tavily
+- Updated sources.md (122 → 131), index.md source count (122 → 131)
+- Updated current-situation.md: yes (removed the two 11 December rows whose dates passed; added the 16 December budget plenary and the 4 January attorney-general interim deadline; last_updated moved to 2026-12-16)
+- Static content flags: current-situation.md prose (says the investment bill and the IDB contracts "need votes the government cannot assemble", but the investment bill passed the lower house with more than two thirds and is now with the Senate); domain-notes.md (diesel is Bs 17.67 under the unamended Decree 5716 and the promised amending decree is unpublished, not a three-month freeze at Bs 17.90); timeline (no entries for the investment bill's passage, the attorney-general selection law, the IDB LPG loan or the Challapata reprisal); entities/rodrigo-paz (cabinet turnover and the Cerimedo tape not reflected); entities/evo-morales (still a news log)
+- Static gaps: none
+- Correction: updates/2026-12-09.md diesel bullet said the Bs 17.90 price would hold three months; El Deber reported on 10 December that the decree would hold it only to the end of December and that the rate stays variable — corrected with a note in that bullet
