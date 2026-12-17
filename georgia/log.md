@@ -153,3 +153,12 @@
 - Updated current-situation.md: yes (2027 budget row removed as adopted, court row dated to 15 December, EU sanctions row moved to 14–15 December, visa delegated act row added)
 - Static content flags: current-situation prose still says the budget "will decide" though it was adopted on 8 December; concepts/russian-occupation.md has no reference to EUMM, whose mandate now runs to December 2028; domain-notes.md EU section lacks the visa-restriction timeline (expiry 6 March 2027, adoption deadline 6 January 2027)
 - Static gaps: none
+
+## 2026-12-17 - Weekly Source Update
+- New sources ingested:
+  - 10 from priority sources
+  - 2 from Tavily
+- Updated sources.md (179 → 191), index.md source count (179 → 191)
+- Updated current-situation.md: yes (court closing-arguments and 22nd sanctions rows removed as held; Grants Agency dissolution row added for 1 January)
+- Static content flags: current-situation prose says Brussels is "proposing to lift the Kulevi sanctions" though the delisting was adopted on 14 December and still says the budget "will decide"; entities/georgian-opposition.md predates the December dissolution of the Opposition Alliance; concepts/russian-occupation.md still has no reference to EUMM
+- Static gaps: none
