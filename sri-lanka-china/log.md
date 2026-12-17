@@ -159,3 +159,12 @@
 - Updated current-situation.md: no (no watch-row date moved or passed; the Sinopec Cabinet decision and the Colombo logistics PPP tender are both still pending)
 - Static content flags: domain-notes.md says Q2 2026 was the "twelfth consecutive quarter" of growth where the IMF Article IV says eleven; domain-notes.md Fiscal section and the "IMF programme" trackable indicator still assume a borrowing successor arrangement, which the government has now ruled out; domain-notes.md Hambantota section and entities/hambantota-port carry container volumes only, not the RoRo milestone and planned berth
 - Static gaps: acted (Article IV public-debt projection of 97.6% for 2026 and the eleven-quarter growth count both sourced to the 2 December Board statement as reproduced by EconomyNext); rejected (none)
+
+## 2026-12-17 - Weekly Source Update
+- New sources ingested:
+  - 4 from priority sources
+  - 2 from Tavily
+- Updated sources.md (101 → 107), index.md source count (101 → 107)
+- Updated current-situation.md: yes (2027 budget passage row removed, decision taken 14 December; added the government's IMF programme decision due by end-December)
+- Static content flags: current-situation.md assessment omits the $2.3bn 2027 external financing gap; domain-notes.md states the Fund has signalled a successor arrangement while the government's position on a new programme is still undecided; timeline has no entry for the 14 December 2027 budget passage, the 1 December Port Access Elevated Highway opening or the January 2027 CPC delegation
+- Static gaps: none (December gaps already sourced on 2026-12-10)
