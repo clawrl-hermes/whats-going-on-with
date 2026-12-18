@@ -157,3 +157,12 @@
 - Updated current-situation.md: no (no watch row moved, passed or entered the four-week window)
 - Static content flags: domain-notes.md still gives 2026 nominal GDP as about $360 billion against $397.92 billion in the IMF-based ranking; domain-notes.md puts crude at 46.5% of exports against 49.3% for January-September 2026 in the ADB outlook; concepts/tech-pivot.md and the domain-notes.md tech section stop at Higgsfield's $5.4 billion round while $15 billion is now the anchor valuation
 - Static gaps: acted (the 4 December base-rate decision is now sourced — Astana Times, held at 15.75%)
+
+## 2026-12-18 - Weekly Source Update
+- New sources ingested:
+  - 7 from priority sources
+  - 2 from Tavily
+- Updated sources.md (176 → 185), index.md source count (176 → 185)
+- Updated current-situation.md: yes (G20 row removed as the summit has passed)
+- Static content flags: domain-notes.md still gives 2026 nominal GDP as about $360 billion against $397.92 billion in the IMF-based ranking and puts crude at 46.5% of exports against 49.3% for January-September 2026; domain-notes.md and concepts/caspian-geopolitics.md describe the Middle Corridor and TRIPP without the 15 December Trump Route expansion declaration or Kazakhstan's $350 million and 11 million ton commitments; entities/western-powers.md does not reflect the US-Kazakh SMR documents or Artemis Accords membership; concepts/tech-pivot.md and the domain-notes.md tech section stop at Higgsfield's $5.4 billion round while $15 billion is the anchor valuation; timeline has no December entry for the TRIPP declaration or the KazSat-3R deal
+- Static gaps: none (the 4 December base-rate gap was sourced on 2026-12-11)
