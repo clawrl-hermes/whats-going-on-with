@@ -162,3 +162,12 @@
 - Updated current-situation.md: yes (the two 9-10 December session rows passed and were replaced by the bicameral budget decision and the 5-14 January sittings)
 - Static content flags: current-situation prose still calls a 2027 budget by year-end the immediate test, which the session calendar rules out; timeline has no December entries (the 3 December SALW destruction, the 6 December Tugunan clash, the 10 December first bill, the 11 December Shariff Aguak attack); priority-sources.md lists BenarNews as an active regional specialist although it stopped publishing in April 2026
 - Static gaps: none (the latest Static Content Review entry has no "Gaps for the weekly monitor" line)
+
+## 2026-12-19 - Weekly Source Update
+- New sources ingested:
+  - 4 from priority sources
+  - 1 from Tavily
+- Updated sources.md (112 → 117), index.md source count (112 → 117)
+- Updated current-situation.md: yes (the bicam row was closed by the 15 December settlement and replaced by the 23 December ratification vote)
+- Static content flags: current-situation prose still calls a 2027 budget by year-end the immediate test, which the session calendar rules out; timeline has no December entries; domain-notes carries the 2025 GTI rank (20th) without the 2026 edition's 23rd; sources.md row 84 dates the Marcos-Murad meeting 5 November while Inquirer and PhilStar date it 4 November; priority-sources.md lists BenarNews as active though it stopped publishing in April 2026
+- Static gaps: none (the latest Static Content Review entry has no "Gaps for the weekly monitor" line)
