@@ -181,3 +181,12 @@
 - Updated current-situation.md: yes (11 December row passed and removed; third Moscow visit moved from 22 December to the 21 December St Petersburg summit)
 - Static content flags: current-situation prose ("three Moscow visits" no longer accurate — 2 December held, 10–11 December were prime-ministerial EAEU/CIS meetings with no Putin meeting, 21 December is the next; "obstacle has moved from drafting to ratification" understates both the unresolved referendum vote count and the enclave settlement Pashinyan announced on 10 December), domain-notes.md (referendum now planned for 2027 alongside an EU/EAEU vote, not a standalone constitutional ballot; enclave political agreement; Russian border-guard handover date), concepts/the-constitutional-question (two-referendum plan and 2026 EAEU timetable refusal), concepts/tripp (investor selection stage; Syunik delimitation tied to the route), entities/ilham-aliyev (Iran envoy recall, Karimli sentencing)
 - Static gaps: none
+
+## 2026-12-19 - Weekly Source Update
+- New sources ingested:
+  - 6 from priority sources
+  - 3 from Tavily
+- Updated sources.md (271 → 280), index.md source count (271 → 280)
+- Updated current-situation.md: no (all three watch rows still ahead: 21 December summit, two end-December deadlines)
+- Static content flags: current-situation prose (the "obstacle has moved from drafting to ratification" framing is now blocked at step one — all 41 opposition MPs have pledged not to vote to call the referendum, and Strong Armenia says it will ratify the treaty but not the constitutional vote; "Turkey still tying its border to signature" sits alongside Pashinyan's framing of the border opening as the next stage of TRIPP), concepts/the-constitutional-question (routes to calling the referendum blocked by the 16 December opposition declaration; Strong Armenia's treaty-yes, referendum-no position), concepts/tripp (six-country TRIPP Accords Declaration of 15 December, nine paragraphs with no funding or timetable, Kazakhstan and Uzbekistan's $350m pledge, DFC capital still uncommitted), entities/armenian-opposition (16 December declaration by all 41 opposition MPs; Strong Armenia's split position), entities/nikol-pashinyan (G20 Miami declaration; "parties of war" and "Second Karabakh movement" language), timeline (15 December Miami declaration missing, 16 December opposition declaration missing), domain-notes.md (TRIPP now a six-country instrument; Turkish Kars-Dilucu completion set at late 2029; IRI November polling on EU and TRIPP positions not recorded)
+- Static gaps: none
