@@ -55,3 +55,12 @@
 - Updated current-situation.md: yes (removed the lapsed 10 December draft-budget row; added the 15 December Security Council briefing)
 - Static content flags: concepts/four-plus-four-agreement.md Current Status predates the 8 December House statement and 9 December Council reply on legislative authority; current-situation.md assessment does not record that dispute; domain-notes.md Trackable Indicators still gives foreign reserves as ~$13bn, superseded by the 30 November correction
 - Static gaps: acted (reserve discrepancy: Sada reports the $13bn figure was an error and the corrected free reserves are $24bn, source 78) / rejected (December payroll and reserve drawdown, and whether the 10 December draft budget was submitted: no reporting)
+
+## 2026-12-22 - Weekly Source Update
+- New sources ingested:
+  - 5 from priority sources
+  - 4 from Tavily
+- Updated sources.md (78 → 87), index.md source count (78 → 87)
+- Updated current-situation.md: yes (removed the lapsed 15 December Security Council row; moved the budget vote to 22 December)
+- Static content flags: current-situation.md assessment gives the dinar at 10.2 and predates the Federal Reserve suspension and the 21 December succession; entities/khalifa-haftar.md still describes Haftar as LNA commander; concepts/boulos-plan.md Current Status predates Boulos's "nearly complete" claim and the $6bn aircraft package; domain-notes.md Trackable Indicators gives the parallel rate as 10.2-10.3 and the LNA as under Khalifa Haftar; timeline lacks the 21 December command change as a defining event
+- Static gaps: acted (15 December Security Council briefing outcome, source 79; whether the draft 2027 budget had been submitted, source 86; IMF mission findings, source 80) / rejected (December payroll and reserve drawdown: no reporting, the central bank's only notice on December salaries is dated 2025)
