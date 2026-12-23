@@ -146,3 +146,12 @@
 - Static content flags: current-situation.md prose (says the investment bill and the IDB contracts "need votes the government cannot assemble", but the investment bill passed the lower house with more than two thirds and is now with the Senate); domain-notes.md (diesel is Bs 17.67 under the unamended Decree 5716 and the promised amending decree is unpublished, not a three-month freeze at Bs 17.90); timeline (no entries for the investment bill's passage, the attorney-general selection law, the IDB LPG loan or the Challapata reprisal); entities/rodrigo-paz (cabinet turnover and the Cerimedo tape not reflected); entities/evo-morales (still a news log)
 - Static gaps: none
 - Correction: updates/2026-12-09.md diesel bullet said the Bs 17.90 price would hold three months; El Deber reported on 10 December that the decree would hold it only to the end of December and that the rate stays variable — corrected with a note in that bullet
+
+## 2026-12-23 - Weekly Source Update
+- New sources ingested:
+  - 4 from priority sources
+  - 6 from Tavily
+- Updated sources.md (131 → 141), index.md source count (131 → 141)
+- Updated current-situation.md: yes (removed the 16 December plenary and 17 December state-of-exception rows and the 4 January interim deadline; added the 1 January budget entry into force, the attorney-general law promulgation, and the January decision on a new state of exception)
+- Static content flags: current-situation.md prose (says the state of exception "lapses on 17 December", the budget is "heading for approval by default", and the investment bill still needs votes — all since resolved: powers lapsed unextended, budget unvoted, Law 1806 promulgated); domain-notes.md (state of exception now lapsed with the decision on a new one deferred to January; diesel is Bs 17.67 under the still-unamended decree; approval series lacks the 25% November reading reported by Reuters); timeline (no entries for the investment law's promulgation, the attorney-general selection law, the budget default, the emergency's lapse or the press-freedom action); entities/rodrigo-paz (cabinet turnover, the Cerimedo tapes and the loss of emergency powers not reflected); entities/evo-morales (still a news log)
+- Static gaps: none
