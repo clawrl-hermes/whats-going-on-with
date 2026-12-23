@@ -156,3 +156,12 @@
 - Updated current-situation.md: no (no watch-row date moved, passed or entered the next four weeks)
 - Static content flags: domain-notes.md (cobalt section lacks the 10 December Haut-Katanga customs restriction on 45 producers; corridors section lacks the August 2026 AfDB $255m/$10m approval for the Zambia–Lobito link); zambia.md (no CNMC role in the Kapiri Mposhi logistics park, no China-funded substation project in the Lusaka cooperation zone)
 - Static gaps: none (the 2026-12-03 review gaps were closed in the 2026-12-09 entry; no new gaps recorded)
+
+## 2026-12-23 - Weekly Source Update
+- New sources ingested:
+  - 2 from priority sources (African Union, Ecofin Agency)
+  - 3 from Tavily
+- Updated sources.md (134 → 139), index.md source count (134 → 139)
+- Updated current-situation.md: yes (moved the January 2027 Zimbabwe ban row's deferral date from July to late 2027)
+- Static content flags: current-situation.md prose (still says miners want the ban moved to July; the request is now nine months to late 2027, with a Cabinet committee assessing readiness while the ban stands); zimbabwe.md (same deferral figure, plus the Sandawana $700m plant and July 2027 Sinomine/Yahya timelines); domain-notes.md (cobalt section lacks the post-suspension price rebound, the 96,600-tonne quota's monthly allocation, and the ARECOMS review date; beneficiation section lacks the AU's Common African Position push from the December Beijing forum); united-states.md and tanzania.md (Tanzania TRAIL Act bill)
+- Static gaps: none (2026-12-03 review gaps closed 2026-12-09; no new gaps in the latest review entry)

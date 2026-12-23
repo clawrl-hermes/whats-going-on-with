@@ -1,6 +1,6 @@
 # Chinese Infrastructure and Minerals in Southern Africa — Wiki Index
 
-> Content catalog. Last updated: 2026-12-16 | Total pages: 20 | Total sources: 134
+> Content catalog. Last updated: 2026-12-23 | Total pages: 20 | Total sources: 139
 
 ## Overview
 - [[overview]] -- Topic framing for the site (title, tagline, region, started)
