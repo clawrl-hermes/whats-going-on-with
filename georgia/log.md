@@ -162,3 +162,12 @@
 - Updated current-situation.md: yes (court closing-arguments and 22nd sanctions rows removed as held; Grants Agency dissolution row added for 1 January)
 - Static content flags: current-situation prose says Brussels is "proposing to lift the Kulevi sanctions" though the delisting was adopted on 14 December and still says the budget "will decide"; entities/georgian-opposition.md predates the December dissolution of the Opposition Alliance; concepts/russian-occupation.md still has no reference to EUMM
 - Static gaps: none
+
+## 2026-12-24 - Weekly Source Update
+- New sources ingested:
+  - 13 from priority sources
+  - 2 from Tavily
+- Updated sources.md (191 → 206), index.md source count (191 → 206)
+- Updated current-situation.md: yes (gas-tariff and Bundestag rows added for late December and January)
+- Static content flags: current-situation prose still says Brussels is "proposing to lift the Kulevi sanctions" (adopted 14 December) and that "the budget will decide" (adopted 8 December); entities/united-states.md predates the December arms sale approved over a congressional hold; entities/russia.md predates the 17 December SOCAR gas agreement and the new Zurabashvili–Galuzin round; entities/european-union.md predates the ninth Visa Suspension Mechanism report and Georgia's blocking of the OSCE chairmanship package; domain-notes.md EU section lacks the ordinary-passport visa proposal; concepts/middle-corridor.md lacks the TRIPP bypass analysis
+- Static gaps: none
