@@ -168,3 +168,12 @@
 - Updated current-situation.md: yes (2027 budget passage row removed, decision taken 14 December; added the government's IMF programme decision due by end-December)
 - Static content flags: current-situation.md assessment omits the $2.3bn 2027 external financing gap; domain-notes.md states the Fund has signalled a successor arrangement while the government's position on a new programme is still undecided; timeline has no entry for the 14 December 2027 budget passage, the 1 December Port Access Elevated Highway opening or the January 2027 CPC delegation
 - Static gaps: none (December gaps already sourced on 2026-12-10)
+
+## 2026-12-24 - Weekly Source Update
+- New sources ingested:
+  - 2 from priority sources
+  - 6 from Tavily
+- Updated sources.md (107 → 115), index.md source count (107 → 115)
+- Updated current-situation.md: yes (Colombo logistics PPP tender row removed, EOIs invited 10 December; Sinopec Cabinet row moved to end-January; added 11 January Hamilton Reserve judgment submissions)
+- Static content flags: domain-notes.md restructuring section says the Hamilton Reserve suit has no ruling date, but summary judgment on liability was granted on 15 December with submissions due 11 January 2027; domain-notes.md Hambantota section gives a 2 million TEU target while HIPG now targets 4 million TEU during 2028 and Sinopec has proposed a fuel storage hub in place of the refinery; domain-notes.md SINOPEC indicator still assumes a binary termination decision; timeline has no entry for the 15 December ruling, the Sapugaskanda PPP pivot or the $300m logistics park EOI; entities/hambantota-port omits the 4 million TEU roadmap
+- Static gaps: none
