@@ -166,3 +166,12 @@
 - Updated current-situation.md: yes (G20 row removed as the summit has passed)
 - Static content flags: domain-notes.md still gives 2026 nominal GDP as about $360 billion against $397.92 billion in the IMF-based ranking and puts crude at 46.5% of exports against 49.3% for January-September 2026; domain-notes.md and concepts/caspian-geopolitics.md describe the Middle Corridor and TRIPP without the 15 December Trump Route expansion declaration or Kazakhstan's $350 million and 11 million ton commitments; entities/western-powers.md does not reflect the US-Kazakh SMR documents or Artemis Accords membership; concepts/tech-pivot.md and the domain-notes.md tech section stop at Higgsfield's $5.4 billion round while $15 billion is the anchor valuation; timeline has no December entry for the TRIPP declaration or the KazSat-3R deal
 - Static gaps: none (the 4 December base-rate gap was sourced on 2026-12-11)
+
+## 2026-12-25 - Weekly Source Update
+- New sources ingested:
+  - 9 from priority sources
+  - 1 from Tavily
+- Updated sources.md (185 → 195), index.md source count (185 → 195)
+- Updated current-situation.md: yes (21 December statistics row removed as passed; EU 7 January transaction-ban row added)
+- Static content flags: domain-notes.md still gives 2026 nominal GDP as about $360 billion against $397.92 billion in the IMF-based ranking and puts crude at 46.5% of exports against 49.3% for January-September 2026; domain-notes.md, concepts/caspian-geopolitics.md, entities/western-powers.md and the timeline still lack the 15 December Trump Route declaration, the December US-Kazakh nuclear documents and Artemis Accords membership; concepts/tech-pivot.md and the domain-notes.md tech section stop at Higgsfield's $5.4 billion round while $15 billion is the anchor valuation; entities/samruk-kazyna.md stops at the 1 December appointment and has no 18 December reform-proposals review; domain-notes.md Samruk-Kazyna line has no 18 December reform content
+- Static gaps: none
