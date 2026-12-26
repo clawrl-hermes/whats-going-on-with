@@ -190,3 +190,12 @@
 - Updated current-situation.md: no (all three watch rows still ahead: 21 December summit, two end-December deadlines)
 - Static content flags: current-situation prose (the "obstacle has moved from drafting to ratification" framing is now blocked at step one — all 41 opposition MPs have pledged not to vote to call the referendum, and Strong Armenia says it will ratify the treaty but not the constitutional vote; "Turkey still tying its border to signature" sits alongside Pashinyan's framing of the border opening as the next stage of TRIPP), concepts/the-constitutional-question (routes to calling the referendum blocked by the 16 December opposition declaration; Strong Armenia's treaty-yes, referendum-no position), concepts/tripp (six-country TRIPP Accords Declaration of 15 December, nine paragraphs with no funding or timetable, Kazakhstan and Uzbekistan's $350m pledge, DFC capital still uncommitted), entities/armenian-opposition (16 December declaration by all 41 opposition MPs; Strong Armenia's split position), entities/nikol-pashinyan (G20 Miami declaration; "parties of war" and "Second Karabakh movement" language), timeline (15 December Miami declaration missing, 16 December opposition declaration missing), domain-notes.md (TRIPP now a six-country instrument; Turkish Kars-Dilucu completion set at late 2029; IRI November polling on EU and TRIPP positions not recorded)
 - Static gaps: none
+
+## 2026-12-26 - Weekly Source Update
+- New sources ingested:
+  - 5 from priority sources
+  - 2 from Tavily
+- Updated sources.md (280 → 287), index.md source count (280 → 287)
+- Updated current-situation.md: yes (21 December summit row passed and removed; mid-January EAEU Court application row added)
+- Static content flags: current-situation prose ("three Moscow visits are booked for December" is now past tense and the 22 December EAEU summit produced a 1 December 2027 referendum deadline; "the binding constraint is the referendum calendar" does not carry the new external deadline), domain-notes.md (referendum timeframe now autumn 2027 against a 1 December 2027 EAEU deadline; Bayramov puts enclaves with the delimitation commission, contradicting Pashinyan's 10 December claim of political-level agreement), concepts/the-constitutional-question (autumn 2027 target; judicial-vetting dispute raised by Civilnet), timeline (21 December CIS summit, 22 December EAEU summit and deadline statement, 24 December Bayramov year-end press conference)
+- Static gaps: none

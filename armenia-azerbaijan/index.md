@@ -1,6 +1,6 @@
 # Armenia-Azerbaijan Relations Wiki Index
 
-> Content catalog. Last updated: 2026-12-19 | Total pages: 18 | Total sources: 280
+> Content catalog. Last updated: 2026-12-26 | Total pages: 18 | Total sources: 287
 
 ## Timelines
 - [[armenia-azerbaijan-timeline]] — Chronological overview of Armenia-Azerbaijan relations
