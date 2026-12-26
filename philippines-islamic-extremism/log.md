@@ -171,3 +171,12 @@
 - Updated current-situation.md: yes (the bicam row was closed by the 15 December settlement and replaced by the 23 December ratification vote)
 - Static content flags: current-situation prose still calls a 2027 budget by year-end the immediate test, which the session calendar rules out; timeline has no December entries; domain-notes carries the 2025 GTI rank (20th) without the 2026 edition's 23rd; sources.md row 84 dates the Marcos-Murad meeting 5 November while Inquirer and PhilStar date it 4 November; priority-sources.md lists BenarNews as active though it stopped publishing in April 2026
 - Static gaps: none (the latest Static Content Review entry has no "Gaps for the weekly monitor" line)
+
+## 2026-12-26 - Weekly Source Update
+- New sources ingested:
+  - 4 from priority sources
+  - 1 from Tavily
+- Updated sources.md (118 → 123), index.md source count (118 → 123)
+- Updated current-situation.md: yes (the 23 December ratification row was closed by the 23 December vote and removed)
+- Static content flags: current-situation prose still calls a 2027 budget by year-end the immediate test, which the session calendar rules out; the prose and open question do not reflect Sara Duterte's 17 December removal or the new vice-president; timeline has no December entries (11 December ambulance shooting, 17 December Duterte conviction, 18-19 December BIFF clashes, 22 December Cotabato bombing, 23 December budget ratification); domain-notes carries the 2025 GTI rank (20th) without the 2026 edition's 23rd; priority-sources.md lists BenarNews as active though it stopped publishing in April 2026
+- Static gaps: none (the latest Static Content Review entry has no "Gaps for the weekly monitor" line)
