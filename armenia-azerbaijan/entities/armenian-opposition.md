@@ -15,7 +15,7 @@ The opposition is the main domestic check on the peace process. It frames the tr
 - **Extra-parliamentary and Church-linked groups:** the Tavush protests against the 2024 border handover and the Armenian Apostolic Church provide street mobilisation.
 
 ## Current Position
-The opposition calls the draft constitution "Aliyev's Constitution" and describes TRIPP as a disguised extraterritorial corridor. In November 2026 the parties announced a "pan-national consolidation" against the amendments, hours after Karapetyan's arrest. With every major leader in pretrial detention, it has little institutional channel left and is increasingly reliant on protests and external sympathy.
+The opposition calls the draft constitution "Aliyev's Constitution" and describes TRIPP as a disguised extraterritorial corridor. On 16 December 2026 all 41 opposition MPs signed a declaration pledging never to vote to submit the draft to a referendum, leaving Civil Contract six votes short of the 70 it needs; Pashinyan called the signatories "parties of war". Strong Armenia splits the two tracks, saying its 29 MPs would ratify a peace agreement but will not authorise the constitutional vote. With every major leader in pretrial detention, the opposition has little institutional channel left and is increasingly reliant on protests and external sympathy.
 
 ## Constraints
 - The June 2026 election gave the opposition a substantial vote but no power, and the Constitutional Court rejected its bid to annul the result.

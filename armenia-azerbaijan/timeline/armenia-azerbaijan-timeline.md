@@ -56,3 +56,10 @@
   - Armenian opposition parties form a "pan-national consolidation" against the draft constitution.
   - Armenia publishes a draft constitution that drops the Karabakh claim and lowers the referendum threshold to three-fifths.
   - TRIPP enters its practical phase at Meghri, with the TRIPP Development Company launched.
+  - The TRIPP framework agreement enters into force and the TRIPP Development Company shareholders' agreement is concluded.
+- **December:**
+  - The US rescinds Section 907 and signs a strategic partnership charter with Azerbaijan.
+  - Pashinyan and Putin agree Armenia takes over the Turkish and Iranian frontiers from Russia's FSB by 1 January 2029.
+  - Six countries sign the Trump Route Accords Declaration in Miami, with Turkey joining the project.
+  - All 41 opposition MPs pledge not to vote to call the constitutional referendum.
+  - Russia, Belarus, Kazakhstan and Kyrgyzstan set a 1 December 2027 deadline for Armenia's EAEU referendum; Pashinyan dates the paired referendums to autumn 2027.

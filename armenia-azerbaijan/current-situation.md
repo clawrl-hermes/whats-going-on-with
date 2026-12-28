@@ -1,9 +1,9 @@
 ---
 title: Current Situation
-last_updated: 2026-12-26
+last_updated: 2026-12-28
 ---
 
-Baku has accepted the draft constitution published on 23 November as free of territorial claims, removing the precondition it had made the treaty's gate. The obstacle has moved from drafting to ratification: the draft cuts the threshold for calling a referendum to three-fifths, which Civil Contract's 64 seats clear, so the vote now turns on whether Pashinyan can win it after staking his premiership on the result. The practical settlement runs ahead of the legal one, with TRIPP entering construction preparation, trade and border work continuing, and Turkey still tying its border to signature. Russia has stopped trying to block the process and is bargaining instead: the CSTO penalty has been applied, and three Moscow visits are booked for December. The binding constraint is the referendum calendar, and whether Baku holds to Bayramov's word that no further obstacles remain.
+Armenia's constitutional change remains the gate to a peace treaty, but the route to a referendum has closed in parliament: all 41 opposition MPs have pledged never to vote to call it, leaving Civil Contract six votes short of the 70 required under the current constitution. Pashinyan's answer is to pair the constitutional vote with an EU-versus-EAEU referendum in autumn 2027, which four EAEU states say they expect before 1 December 2027. Baku has accepted the draft as free of territorial claims and Bayramov says no obstacles to signature remain if the process runs to completion, while Aliyev has revived the Western Azerbaijan return demand and Bayramov has returned the enclave question to the delimitation commission. TRIPP is now binding and, after the 15 December Miami declaration, a six-country accord, with Washington still withholding DFC capital. Russia is bargaining rather than blocking: it has agreed to hand the Turkish and Iranian frontiers to Armenia's border guard service by 1 January 2029 and set the EAEU deadline, while Yerevan is taking its trade restrictions to the EAEU Court.
 
 ## The Open Question
 
@@ -13,6 +13,6 @@ Will a referendum that renounces Armenia's Karabakh claim be enough to bring Bak
 
 | Date | What to Watch | Why It Matters |
 |---|---|---|
-| By end-December | The Constitutional Reform Council's approval of the draft | Starts the parliamentary vote and the referendum clock |
-| By end-December | Margara crossing and any Turkish border opening | Whether Ankara separates its border from the treaty |
+| By 30 December | The Constitutional Reform Council's approval of the draft | Opens a parliamentary vote the opposition has pledged to block |
 | By mid-January | Armenia's application to the EAEU Court over Russian trade restrictions | Whether Yerevan's complaint gets a ruling after being removed from the Commission's agenda |
+| January 2027 | Preparatory work with the EU ahead of the paired referendums | Whether Pashinyan converts the EU track into a vote he can call |

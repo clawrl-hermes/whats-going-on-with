@@ -199,3 +199,11 @@
 - Updated current-situation.md: yes (21 December summit row passed and removed; mid-January EAEU Court application row added)
 - Static content flags: current-situation prose ("three Moscow visits are booked for December" is now past tense and the 22 December EAEU summit produced a 1 December 2027 referendum deadline; "the binding constraint is the referendum calendar" does not carry the new external deadline), domain-notes.md (referendum timeframe now autumn 2027 against a 1 December 2027 EAEU deadline; Bayramov puts enclaves with the delimitation commission, contradicting Pashinyan's 10 December claim of political-level agreement), concepts/the-constitutional-question (autumn 2027 target; judicial-vetting dispute raised by Civilnet), timeline (21 December CIS summit, 22 December EAEU summit and deadline statement, 24 December Bayramov year-end press conference)
 - Static gaps: none
+
+## 2026-12-28 - Static Content Review
+- Changed: current-situation.md, concepts/the-constitutional-question.md, concepts/tripp.md, entities/armenian-opposition.md, entities/nikol-pashinyan.md, entities/jeyhun-bayramov.md, timeline/armenia-azerbaijan-timeline.md, domain-notes.md (triaged 8 of 21)
+- Basis: updates 2026-12-05 to 2026-12-26
+- Reason: structural event: 16 December opposition declaration closed the parliamentary route to a referendum; paired EU/EAEU vote dated to autumn 2027 against a 1 December 2027 EAEU deadline; six-country TRIPP declaration signed in Miami
+- Added: none
+- Deferred: entities/ilham-aliyev.md, entities/vladimir-putin.md, concepts/border-delimitation.md
+- Gaps for the weekly monitor: Civilnet's judicial-vetting dispute (flagged 26 December, no sources.md row); a source clarifying whether the draft's three-fifths threshold applies to the referendum that adopts it
