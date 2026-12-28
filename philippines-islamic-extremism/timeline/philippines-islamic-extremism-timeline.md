@@ -60,3 +60,7 @@
   - Marcos meets Murad in Malacañang and both sides commit to an exit agreement before 2028 and the final decommissioning phase by 2027.
   - The Philippines' ASEAN chairship ends without a Code of Conduct; the file passes to Singapore's 2027 chair.
   - The parliament adopts Standing Orders that create a Government of the Day and a statutory Opposition with 25 per cent of committee seats.
+  - Macacua creates two special offices for transitioning MNLF combatants after no MNLF-allied candidate wins a seat.
+- **December:**
+  - The first elected parliament runs out of December session days with the 2027 GAAB unpassed; BARMM enters 2027 on a reenacted 2026 budget.
+  - Congress ratifies the ₱7.2-trillion 2027 national budget, raising the PNP and DND allocations and setting OPAPRU's funding.

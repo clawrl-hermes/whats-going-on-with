@@ -6,7 +6,7 @@
 
 - The Mindanao conflict is one of the world's longest-running insurgencies. It began with the Moro National Liberation Front in the 1970s, split into the Moro Islamic Liberation Front in 1978, and fragmented again into jihadist groups after 1991.
 - Jihadist violence peaked with the 2017 Marawi siege, when IS-affiliated fighters held the city for five months. More than 1,200 people were killed and 350,000 displaced.
-- The threat has declined sharply since. The Philippines ranked 20th in the 2025 Global Terrorism Index, down from 9th in 2019, and ISEAP lost its status as an ISIS province in 2025-26.
+- The threat has declined sharply since. The Philippines ranked 23rd in the 2026 Global Terrorism Index, down from 9th in 2019, and ISEAP lost its status as an ISIS province in 2025-26. Banlaoi's RSIS assessment puts the combined membership of the ASG, BIFF and DI-Maute remnants at about 50 nationwide by end-2025.
 - Violence has not disappeared; it has diffused. The main security challenge is now politically instrumentalised violence by private armed groups, disaffected MILF and MNLF elements, and clan feuds tied to unfinished normalization.
 
 ## The Bangsamoro Peace Process
@@ -31,7 +31,7 @@
 - **Abu Sayyaf (ASG/ISEAP):** based in Sulu and Basilan, responsible for the 2004 Superferry bombing. Degraded by the 2019 all-out war but regrouping in Basilan in 2026 after the province was declared ASG-free in 2025. An October 2026 clash killed 10 soldiers and an auxiliary, the group's deadliest engagement in years, though it remains geographically confined.
 - **Dawlah Islamiyah (DI):** fragmented into the Maute and Hassan groups in Lanao del Sur and Maguindanao. Leadership has been repeatedly decapitated, but remnants retain bomb-making capability and recruit children and marginalised youth. ACLED notes a shift from improvised bombs to grenades over 2026, a sign that manufacturing capacity is constrained.
 - **BIFF:** the Bangsamoro Islamic Freedom Fighters operate in the SPMS Box marshes of Maguindanao. The Salahuddin faction is being rebuilt through family networks.
-- **Private armed groups and rido:** the most lethal violence is now clan feuding and election intimidation. CCAA recorded 611 incidents and 235 deaths in BARMM from January to late July 2026, and ACLED counted 47 political-violence events in Maguindanao del Sur between January and 30 October, the highest in the region.
+- **Private armed groups and rido:** the most lethal violence is now clan feuding and election intimidation. RSIS counts 72 private armed groups still active in BARMM, while OPAPRU reports 16 dissolved and 37 more identified as potential groups; the two counts are not reconciled, so cite the source. CCAA recorded 611 incidents and 235 deaths in BARMM from January to late July 2026, and ACLED counted 47 political-violence events in Maguindanao del Sur between January and 30 October, the highest in the region.
 - **Youth extremism:** the PNP handled 74 nihilistic violent extremism cases and rescued 42 minors in 2026, a shift toward leaderless online radicalisation without a clear ideological programme.
 
 ## Election Violence and the 2026 Vote
@@ -74,6 +74,7 @@
 | Parliamentary rules and opposition rights | Standing Orders, committee allocations, the 25 per cent Opposition floor, sectoral committee bids | Official/media |
 | ATA prosecutions of political violence | Warrants and charges against officials, mayors and clan members under the Anti-Terrorism Act | Courts/media |
 | Sulu and MNLF | Sulu's post-exit status and MNLF electoral role | Official/media |
+| Private armed groups | PAG counts, dissolution and rido incidents | OPAPRU/RSIS |
 
 ## High-Signal Source Types
 
@@ -97,6 +98,7 @@
 - The 49th ASEAN Summit dates conflict across sources: The Diplomat gives 16-18 November, while CNA and the DFA briefing put it at 15-17 November. Prefer 15-17 and avoid day-level dates in static pages.
 - The chief minister vote produced several conflicting tallies in early wire copy (51-27 with one absent and one abstaining is the figure consistent with the parliamentary record).
 - ACLED's October 2026 "ASG clash that killed 10 soldiers and an auxiliary" is a separate engagement from the October 5 and 8 Basilan ambushes (one soldier killed); do not merge the casualty counts.
+- The 3 December SALW destruction at Camp Siongco is counted at 264 firearms by PhilStar and "more than 240" by PNA; both agree the guns were surrendered by residents, not recovered in combat.
 
 ## Priority Sources
 

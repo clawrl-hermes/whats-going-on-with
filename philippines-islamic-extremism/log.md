@@ -180,3 +180,11 @@
 - Updated current-situation.md: yes (the 23 December ratification row was closed by the 23 December vote and removed)
 - Static content flags: current-situation prose still calls a 2027 budget by year-end the immediate test, which the session calendar rules out; the prose and open question do not reflect Sara Duterte's 17 December removal or the new vice-president; timeline has no December entries (11 December ambulance shooting, 17 December Duterte conviction, 18-19 December BIFF clashes, 22 December Cotabato bombing, 23 December budget ratification); domain-notes carries the 2025 GTI rank (20th) without the 2026 edition's 23rd; priority-sources.md lists BenarNews as active though it stopped publishing in April 2026
 - Static gaps: none (the latest Static Content Review entry has no "Gaps for the weekly monitor" line)
+
+## 2026-12-28 - Static Content Review
+- Changed: current-situation.md, timeline/philippines-islamic-extremism-timeline.md, domain-notes.md, concepts/spoiler-dynamics.md, concepts/bangsamoro-peace-process.md (triaged 5 of 14)
+- Basis: updates 2026-12-05 to 2026-12-26
+- Reason: monthly cycle
+- Added: none
+- Deferred: entities/marcos-jr.md (Constraints still says the Duterte feud weakens executive coordination, superseded by the 17 December impeachment conviction); entities/milf.md (30/31 seat figures stated without the proclamation basis noted in domain-notes)
+- Gaps for the weekly monitor: whether the ratified 2027 national budget included OPAPRU's requested extra ₱4.9 billion for fourth-phase decommissioning; whether the September 2026 Kuala Lumpur stipend agreement has a signed instrument separate from Sarmiento's 9 December briefing

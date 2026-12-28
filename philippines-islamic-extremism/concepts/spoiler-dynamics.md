@@ -15,7 +15,7 @@ Jihadist groups reject the peace agreement outright. The BIFF's Salahuddin facti
 
 ## Limited and Greedy Spoilers
 
-Limited spoilers are actors inside the system who resort to violence when they lose. MILF commanders who lost the BFP-UBJP split, politicians denied nominations, and candidates who hired private armed groups all fit this category. Greedy spoilers are warlords and local strongmen who profit from smuggling, land disputes and the transition's uncertainty. In Maguindanao, rido and electoral rivalry are often the same conflict.
+Limited spoilers are actors inside the system who resort to violence when they lose. MILF commanders who lost the BFP-UBJP split, politicians denied nominations, and candidates who hired private armed groups all fit this category. Greedy spoilers are warlords and local strongmen who profit from smuggling, land disputes and the transition's uncertainty. In Maguindanao, rido and electoral rivalry are often the same conflict. The scale is contested: RSIS counts 72 private armed groups still active in BARMM, while OPAPRU reports 16 dissolved and 37 more identified as potential groups.
 
 ## The MILF as Swing Actor
 
@@ -23,4 +23,4 @@ The MILF is both the peace process's main asset and its main risk. Its commander
 
 ## Current Status
 
-Violence is diffusing rather than disappearing. Jihadist attacks are fewer and more localised, while clan and political violence rises around elections and resource disputes. The new Bangsamoro government is itself a target: attacks on its institutions can be framed as strikes on a man-made system, which raises the political value of violence even at low frequency.
+Violence is diffusing rather than disappearing. Jihadist attacks are fewer and more localised, with the ASG, BIFF and DI-Maute remnants assessed at about 50 fighters nationwide, while clan and political violence rises around elections and land and resource disputes. Private armed groups, not jihadist cells, are the larger organised threat, and BIFF remnants in Maguindanao del Sur can still displace a thousand families in a week of clashes. The new Bangsamoro government is itself a target: attacks on its institutions can be framed as strikes on a man-made system, which raises the political value of violence even at low frequency.

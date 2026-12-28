@@ -19,8 +19,8 @@ The first parliamentary election, held on 14 September 2026, produced 84.34% tur
 
 ## The Normalization Gap
 
-Normalization is behind schedule. Only about 65% of combatants and 64% of weapons had been processed by mid-2026, the 30 October transition deadline could not be met, and decommissioning had been suspended over the government's failure to deliver socioeconomic packages. The exit agreement, now promised before 2028, is meant to close the gap; the fourth and final decommissioning phase is targeted for 2027. Until then, weapons remain in the hands of units whose political loyalties are contested.
+Normalization is behind schedule. By late 2026, 26,145 of 40,000 combatants and 4,625 of 7,200 weapons had been processed; decommissioning was suspended in July 2025 over the government's failure to deliver socioeconomic packages, and the suspended fourth phase covers 14,000 combatants and 2,450 weapons. OPAPRU has replaced lump-sum packages with card-monitored monthly stipends, which the MILF accepted at the September 2026 Kuala Lumpur meeting, and the exit agreement is now targeted for 2027. Until then, weapons remain in the hands of units whose political loyalties are contested.
 
 ## Current Status
 
-The political track is finished and the normalization track is the binding constraint. A fragmented MILF, an underfunded reintegration programme and clan violence in Maguindanao mean the process can still fail after its democratic milestone. The next tests are the 2027 budget, the resumption of decommissioning, and whether the new government can deliver services that make peace pay.
+The political track is finished and the normalization track is the binding constraint. A fragmented MILF, an underfunded reintegration programme and clan violence in Maguindanao mean the process can still fail after its democratic milestone. The next tests are the 2027 Bangsamoro appropriations act, which the first elected parliament cannot pass before January, the resumption of decommissioning under the new stipend mechanism, and whether the new government can deliver services that make peace pay.
