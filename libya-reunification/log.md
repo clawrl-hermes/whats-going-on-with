@@ -64,3 +64,12 @@
 - Updated current-situation.md: yes (removed the lapsed 15 December Security Council row; moved the budget vote to 22 December)
 - Static content flags: current-situation.md assessment gives the dinar at 10.2 and predates the Federal Reserve suspension and the 21 December succession; entities/khalifa-haftar.md still describes Haftar as LNA commander; concepts/boulos-plan.md Current Status predates Boulos's "nearly complete" claim and the $6bn aircraft package; domain-notes.md Trackable Indicators gives the parallel rate as 10.2-10.3 and the LNA as under Khalifa Haftar; timeline lacks the 21 December command change as a defining event
 - Static gaps: acted (15 December Security Council briefing outcome, source 79; whether the draft 2027 budget had been submitted, source 86; IMF mission findings, source 80) / rejected (December payroll and reserve drawdown: no reporting, the central bank's only notice on December salaries is dated 2025)
+
+## 2026-12-29 - Weekly Source Update
+- New sources ingested:
+  - 6 from priority sources
+  - 7 from Tavily
+- Updated sources.md (87 → 100), index.md source count (87 → 100)
+- Updated current-situation.md: yes (moved the lapsed 22 December budget-vote row to "By 31 December")
+- Static content flags: current-situation.md assessment has Dbeibah still backing the US track, the dinar at 10.2 and a 15,000 b/d pipeline closure; entities/khalifa-haftar.md still names him LNA commander; concepts/boulos-plan.md Current Status predates Dbeibah's 26 December rejection and the Guardian report; domain-notes.md Trackable Indicators still give the parallel rate as 10.2-10.3, the Hamada loss as 15,000 b/d and the LNA as under Khalifa Haftar; timeline lacks the 21-28 December command handover as a defining event
+- Static gaps: acted (none needed: the 2 December gaps on the HCS confidence vote and the summit date are already sourced) / rejected (December payroll and reserve drawdown: still no reporting)
