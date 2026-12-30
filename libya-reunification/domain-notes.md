@@ -13,7 +13,7 @@
 - **West:** Government of National Unity (GNU) under Abdulhamid Dbeibah, based in Tripoli. Recognised by the UN and most states; controls the Central Bank, the official exchange rate and the diplomatic apparatus.
 - **East:** Government of National Stability (GNS) under Osama Hamad, based in Benghazi. Appointed by the House of Representatives in 2022, backed by the Libyan National Army (LNA) and Khalifa Haftar; administers the east and most southern cities.
 - **Legislatures:** the House of Representatives (HoR) in the east, elected in 2014, and the High Council of State (HCS) in Tripoli, an appointed consultative body created by the 2015 Skhirat agreement.
-- **Military:** the LNA under Haftar, and a coalition of western armed groups nominally under the GNU. Neither is a unified national army.
+- **Military:** the LNA under Saddam Haftar, who replaced his father Khalifa Haftar as commander-in-chief in December 2026, and a coalition of western armed groups nominally under the GNU. Neither is a unified national army.
 
 ## The 4+4 Mechanism
 
@@ -33,10 +33,10 @@
 
 - Hydrocarbons account for more than 60% of GDP and about 90% of exports and government revenue, according to the World Bank. Oil output averaged about 1.3 million barrels a day in 2025, with 1.35 million projected for 2026.
 - GDP was $48.1 billion in 2025.
-- The Central Bank of Libya holds oil revenue and sets the official exchange rate (6.48 dinars to the dollar). The parallel rate traded around 10.2-10.3 at the end of November 2026, a gap the bank's board moved to narrow on 29 November without setting a date.
+- The Central Bank of Libya holds oil revenue and sets the official exchange rate (6.48 dinars to the dollar). The parallel rate fell to almost 12 to the dollar by mid-December 2026, from 9 in October, after the Federal Reserve suspended the bank's dollar transfers; the board had moved to narrow the gap on 29 November without setting a date.
 - The Libyan Investment Authority holds assets above $80 billion, much of it frozen abroad.
 - The April 2026 unified budget framework was the first shared financial arrangement in 13 years. Public debt is estimated above 300 billion dinars ($46.5 billion).
-- The Central Bank succession dispute — Fawzi Abokhzam's appointment and a US Federal Reserve pause on interactions — is the most acute financial risk.
+- The Central Bank succession dispute — Fawzi Abu Khazam's appointment, endorsed by the High Council of State on 2 December but contested by its coordination committee — and the Federal Reserve's restrictions on the bank's dollar transfers are the most acute financial risk.
 
 ## Security and Foreign Patrons
 
@@ -60,12 +60,13 @@
 
 | Indicator | Latest | Source | Why it matters |
 |---|---|---|---|
-| Oil output | ~1.3m b/d; 15k b/d at risk from the Hamada line | NOC via The Libya Observer, 23 Nov 2026 | Revenue is the only thing both governments share |
-| Parallel exchange rate | 10.2-10.3/USD (official 6.48) | Daily News Egypt, 30 Nov 2026 | Measures confidence in the Central Bank and the political process |
-| Foreign reserves | ~$13bn, down from $34bn (per the House speaker) | Libya Herald, 30 Nov 2026 | Sets how long the House's disbursement freeze can hold |
+| Oil output | ~1.38m b/d (November 2026); Hamada–Zawiya line reopened 23 Dec after closure since 31 Oct | The Sudan Times, 23 Dec 2026 | Revenue is the only thing both governments share |
+| Parallel exchange rate | Near 12/USD (official 6.48) | Reuters, 18 Dec 2026 | Measures confidence in the Central Bank and the political process |
+| Foreign reserves | $24bn free ($36bn incl. short-term deposits; $84bn total) | Sada, 30 Nov 2026 | Sets how long the House's disbursement freeze can hold |
 | Public debt | Above 300bn dinars ($46.5bn) | Atlantic Council, 18 Nov 2026 | Constrains any unity government's budget |
 | UNSMIL mandate | Until 31 Oct 2027 | UNSCR 2835, 30 Oct 2026 | Sets the international planning horizon |
 | Election timetable | Within 24 months of 30 Aug 2026 | 4+4 agreement | The only dated commitment in the process |
+| LNA commander | Saddam Haftar, sworn in 28 Dec 2026 | Asharq Al-Awsat, 28 Dec 2026 | Controls the east's army and the succession question |
 
 ## File Update Checklist
 
@@ -85,6 +86,8 @@
 - Libya High Council of State House of Representatives negotiations
 - Libya Dbeibah Haftar reunification
 - Libya Central Bank dinar crisis
+- Libya central bank Federal Reserve dollar transfers
+- Libya Saddam Haftar commander-in-chief
 - Libya National Oil Corporation production disruption
 - UNSMIL Libya political roadmap
 - Libya Turkey maritime agreement

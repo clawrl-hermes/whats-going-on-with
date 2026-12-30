@@ -73,3 +73,11 @@
 - Updated current-situation.md: yes (moved the lapsed 22 December budget-vote row to "By 31 December")
 - Static content flags: current-situation.md assessment has Dbeibah still backing the US track, the dinar at 10.2 and a 15,000 b/d pipeline closure; entities/khalifa-haftar.md still names him LNA commander; concepts/boulos-plan.md Current Status predates Dbeibah's 26 December rejection and the Guardian report; domain-notes.md Trackable Indicators still give the parallel rate as 10.2-10.3, the Hamada loss as 15,000 b/d and the LNA as under Khalifa Haftar; timeline lacks the 21-28 December command handover as a defining event
 - Static gaps: acted (none needed: the 2 December gaps on the HCS confidence vote and the summit date are already sourced) / rejected (December payroll and reserve drawdown: still no reporting)
+
+## 2026-12-30 - Static Content Review
+- Changed: current-situation, timeline, entities/khalifa-haftar, concepts/boulos-plan, entities/abdulhamid-dbeibah, domain-notes (triaged 17 of 17)
+- Basis: updates 2026-12-08 to 2026-12-29
+- Reason: monthly cycle; structural event: Saddam Haftar's succession to LNA command (21-28 Dec) and Dbeibah's rejection of power-sharing (26 Dec)
+- Added: none
+- Deferred: entities/turkey, concepts/four-plus-four-agreement, entities/united-states
+- Gaps for the weekly monitor: outcome of the House vote on the LD 204.5bn unified 2027 budget and import budget; whether the December payroll was paid under the reserve freeze; date of the rescheduled Turkey-Africa summit

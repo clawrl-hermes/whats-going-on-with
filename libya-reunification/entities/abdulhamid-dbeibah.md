@@ -1,6 +1,6 @@
 ---
 title: Abdulhamid Dbeibah
-summary: Prime minister of the Tripoli-based Government of National Unity and the West's preferred survivor of any power-sharing deal.
+summary: Prime minister of the Tripoli-based Government of National Unity, who rejected the US power-sharing plan and now demands elections first.
 role: Prime Minister of the Government of National Unity
 ---
 
@@ -15,10 +15,11 @@ Dbeibah leads the internationally recognised Government of National Unity, the e
 - **April 2026:** Signed the unified budget framework with eastern authorities, the first shared financial arrangement in 13 years.
 - **November 2026:** Held talks with US envoy Massad Boulos on the reunification plan, which would leave him as prime minister of a merged executive.
 - **19 November 2026:** Signed energy, refining and fisheries agreements with Egypt in Cairo, bypassing the eastern administration.
+- **26 December 2026:** Rejected power-sharing between the conflict parties, saying he would step down only with guarantees of a direct path to elections, eight days after backing the Boulos initiative.
 
 ## Current Position
 
-Dbeibah is the weakest of the two camp leaders militarily but the strongest institutionally. He controls the capital, the internationally recognised ministries and, through the Central Bank, the revenue account that pays salaries across both halves of the country. The US plan makes him the continuity candidate, which has turned him from a transitional figure into the main obstacle to a clean reset.
+Dbeibah is the weakest of the two camp leaders militarily but the strongest institutionally. He controls the capital, the internationally recognised ministries and, through the Central Bank, the revenue account that pays salaries across both halves of the country. He backed the US plan on 20 December but rejected power-sharing without elections on 26 December, a reversal that removed his consent from the Boulos plan's premise and aligned him with the elections-first camp.
 
 ## Constraints
 

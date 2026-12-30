@@ -1,6 +1,9 @@
 # Timeline: Libya's Reunification
 
 ## 2026
+- **December:**
+  - House of Representatives appoints Saddam Haftar commander-in-chief of the Libyan National Army, replacing his father Khalifa Haftar, who hands over command.
+  - Federal Reserve suspends the Central Bank of Libya's dollar transactions through SWIFT, cutting it off from accounts holding about two-thirds of its accessible reserves.
 - **November:**
   - Rival chiefs of staff meet in Paris on military unification and border control.
   - US envoy Massad Boulos pushes a plan keeping Dbeibah as prime minister and making Saddam Haftar head of the Presidential Council.
