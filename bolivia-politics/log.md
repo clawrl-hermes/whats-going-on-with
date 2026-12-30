@@ -155,3 +155,12 @@
 - Updated current-situation.md: yes (removed the 16 December plenary and 17 December state-of-exception rows and the 4 January interim deadline; added the 1 January budget entry into force, the attorney-general law promulgation, and the January decision on a new state of exception)
 - Static content flags: current-situation.md prose (says the state of exception "lapses on 17 December", the budget is "heading for approval by default", and the investment bill still needs votes — all since resolved: powers lapsed unextended, budget unvoted, Law 1806 promulgated); domain-notes.md (state of exception now lapsed with the decision on a new one deferred to January; diesel is Bs 17.67 under the still-unamended decree; approval series lacks the 25% November reading reported by Reuters); timeline (no entries for the investment law's promulgation, the attorney-general selection law, the budget default, the emergency's lapse or the press-freedom action); entities/rodrigo-paz (cabinet turnover, the Cerimedo tapes and the loss of emergency powers not reflected); entities/evo-morales (still a news log)
 - Static gaps: none
+
+## 2026-12-30 - Weekly Source Update
+- New sources ingested:
+  - 4 from priority sources
+  - 3 from Tavily
+- Updated sources.md (141 → 148), index.md source count (141 → 148)
+- Updated current-situation.md: yes (removed the 29 December budget window, the IDB and Interpol December rows and the 4 January interim deadline; moved the IDB credits to January; added the 4 January attorney-general selection, the 7 January Santa Cruz security council and the 12 January gasoline-subsidy date; last_updated moved to 2026-12-30)
+- Static content flags: current-situation.md prose (says the state of exception "lapses on 17 December", the budget is "heading for approval by default", and the investment bill still needs votes — all resolved: powers lapsed unextended, budget in force unvoted, Law 1806 promulgated; also treats the gasoline subsidy as ending on the programme schedule, which the government has publicly denied); domain-notes.md (state of exception lapsed; diesel is Bs17.67 under the unamended decree; approval series lacks the 25% November reading); timeline (no entries for Laws 1806 and 1816, the budget default, the narco-violence surge, the hydrocarbons draft or the Mar-a-Lago dinner); entities/rodrigo-paz (attorney-general process, budget default and US alignment not reflected); entities/evo-morales (still a news log)
+- Static gaps: none
