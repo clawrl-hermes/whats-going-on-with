@@ -165,3 +165,12 @@
 - Updated current-situation.md: yes (moved the January 2027 Zimbabwe ban row's deferral date from July to late 2027)
 - Static content flags: current-situation.md prose (still says miners want the ban moved to July; the request is now nine months to late 2027, with a Cabinet committee assessing readiness while the ban stands); zimbabwe.md (same deferral figure, plus the Sandawana $700m plant and July 2027 Sinomine/Yahya timelines); domain-notes.md (cobalt section lacks the post-suspension price rebound, the 96,600-tonne quota's monthly allocation, and the ARECOMS review date; beneficiation section lacks the AU's Common African Position push from the December Beijing forum); united-states.md and tanzania.md (Tanzania TRAIL Act bill)
 - Static gaps: none (2026-12-03 review gaps closed 2026-12-09; no new gaps in the latest review entry)
+
+## 2026-12-30 - Weekly Source Update
+- New sources ingested:
+  - 3 from priority sources (Ecofin Agency ×2, DFC)
+  - 2 from Tavily
+- Updated sources.md (139 → 144), index.md source count (139 → 144)
+- Updated current-situation.md: yes (moved the Mines and Minerals Bill row from December to 16 February 2027 and added the 21 January Huayou offer deadline)
+- Static content flags: domain-notes.md (Namibia line lacks the Huayou bid for Andrada/Uis; corridors section lacks the Lobito–New Orleans bulk copper shipment of 9 December and the 21 December ERB approval of three 330kV lines; governance section lacks the ARSP subcontracting orders against TFM and Kamoa); namibia.md (Uis takeover); zimbabwe.md and current-situation.md prose (the deferral flag from 2026-12-23 still stands; the Mines and Minerals Bill now cannot pass before 16 February 2027 and the critical-minerals clauses were struck from the Finance Bill on 9 December)
+- Static gaps: none (no gaps recorded in the latest static review entry)
