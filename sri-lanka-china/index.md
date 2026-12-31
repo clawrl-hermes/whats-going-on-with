@@ -1,7 +1,7 @@
 # Wiki Index
 
 > Content catalog. Every wiki page listed under its type with a one-line summary.
-> Last updated: 2026-12-24 | Total pages: 14 | Total sources: 115
+> Last updated: 2026-12-31 | Total pages: 14 | Total sources: 118
 
 ## Overview
 

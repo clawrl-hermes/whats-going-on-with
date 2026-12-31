@@ -177,3 +177,12 @@
 - Updated current-situation.md: yes (Colombo logistics PPP tender row removed, EOIs invited 10 December; Sinopec Cabinet row moved to end-January; added 11 January Hamilton Reserve judgment submissions)
 - Static content flags: domain-notes.md restructuring section says the Hamilton Reserve suit has no ruling date, but summary judgment on liability was granted on 15 December with submissions due 11 January 2027; domain-notes.md Hambantota section gives a 2 million TEU target while HIPG now targets 4 million TEU during 2028 and Sinopec has proposed a fuel storage hub in place of the refinery; domain-notes.md SINOPEC indicator still assumes a binary termination decision; timeline has no entry for the 15 December ruling, the Sapugaskanda PPP pivot or the $300m logistics park EOI; entities/hambantota-port omits the 4 million TEU roadmap
 - Static gaps: none
+
+## 2026-12-31 - Weekly Source Update
+- New sources ingested:
+  - 2 from priority sources
+  - 1 from Tavily
+- Updated sources.md (115 → 118), index.md source count (115 → 118)
+- Updated current-situation.md: no (both end-December rows still live on the run date; no decision taken and no date moved)
+- Static content flags: domain-notes.md India Factor records only the March 2026 Shi Yan 6 refusal and the pause on naval visits, without the 2024 moratorium, the SOP still being drafted under Foreign Minister Herath, or the 15 December maritime cooperation dialogue; timeline has no entry for the 15 December dialogue or the 21 December Indian parliamentary panel report
+- Static gaps: none
