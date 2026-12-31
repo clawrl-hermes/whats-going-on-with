@@ -1,6 +1,6 @@
 # Georgia — Geopolitical Positioning Wiki Index
 
-> Content catalog. Last updated: 2026-12-24 | Total pages: 12 | Total sources: 206
+> Content catalog. Last updated: 2026-12-31 | Total pages: 12 | Total sources: 213
 
 ## Overview
 - [[overview]] -- Topic framing for the site (title, tagline, region, started)

@@ -171,3 +171,12 @@
 - Updated current-situation.md: yes (gas-tariff and Bundestag rows added for late December and January)
 - Static content flags: current-situation prose still says Brussels is "proposing to lift the Kulevi sanctions" (adopted 14 December) and that "the budget will decide" (adopted 8 December); entities/united-states.md predates the December arms sale approved over a congressional hold; entities/russia.md predates the 17 December SOCAR gas agreement and the new Zurabashvili–Galuzin round; entities/european-union.md predates the ninth Visa Suspension Mechanism report and Georgia's blocking of the OSCE chairmanship package; domain-notes.md EU section lacks the ordinary-passport visa proposal; concepts/middle-corridor.md lacks the TRIPP bypass analysis
 - Static gaps: none
+
+## 2026-12-31 - Weekly Source Update
+- New sources ingested:
+  - 6 from priority sources
+  - 1 from Tavily
+- Updated sources.md (206 → 213), index.md source count (206 → 213)
+- Updated current-situation.md: yes (GNERC and transfers rows removed as held, tariff effective date and January Russia-round rows added)
+- Static content flags: current-situation prose still says Brussels is "proposing to lift the Kulevi sanctions" (adopted 14 December) and that "the budget will decide" (adopted 8 December), and it predates the 25 December tariff decision and the OSCE chairmanship settlement; entities/european-union.md predates Georgia's reversal on the OSCE package; entities/russia.md predates Galuzin's 29 December statement that the next round could be in Moscow or Tbilisi; entities/georgian-opposition.md has no reference to the OSCE veto episode or the 25 December utility protests; domain-notes.md lacks the 20-year SOCAR contract and the tiered household tariff taking effect on 1 January
+- Static gaps: none
