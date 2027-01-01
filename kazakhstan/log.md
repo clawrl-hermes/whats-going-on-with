@@ -175,3 +175,12 @@
 - Updated current-situation.md: yes (21 December statistics row removed as passed; EU 7 January transaction-ban row added)
 - Static content flags: domain-notes.md still gives 2026 nominal GDP as about $360 billion against $397.92 billion in the IMF-based ranking and puts crude at 46.5% of exports against 49.3% for January-September 2026; domain-notes.md, concepts/caspian-geopolitics.md, entities/western-powers.md and the timeline still lack the 15 December Trump Route declaration, the December US-Kazakh nuclear documents and Artemis Accords membership; concepts/tech-pivot.md and the domain-notes.md tech section stop at Higgsfield's $5.4 billion round while $15 billion is the anchor valuation; entities/samruk-kazyna.md stops at the 1 December appointment and has no 18 December reform-proposals review; domain-notes.md Samruk-Kazyna line has no 18 December reform content
 - Static gaps: none
+
+## 2027-01-01 - Weekly Source Update
+- New sources ingested:
+  - 4 from priority sources
+  - 3 from Tavily
+- Updated sources.md (195 → 202), index.md source count (195 → 202)
+- Updated current-situation.md: yes (QR and Samruk-Kazyna rows removed as passed and taken; 2027 construction programme row added)
+- Static content flags: domain-notes.md says manufacturing overtook mining for the first time in 2026 where the 2026 data show a third consecutive year, and still gives 2026 nominal GDP as about $360 billion and crude at 46.5% of exports; domain-notes.md keeps the 96 million ton 2026 oil forecast where the energy ministry now puts output near 95 million tons; domain-notes.md, concepts/caspian-geopolitics.md and entities/western-powers.md lack the Baku–Supsa working group, the 5 million ton loss figure and the 6→10 million ton Middle Corridor capacity target; concepts/tech-pivot.md and the domain-notes.md tech section stop at Higgsfield's $5.4 billion round and have no strategic mining scheme feeding the crypto reserve; entities/samruk-kazyna.md stops at the 1 December appointment with no 18 December reform-proposal review; current-situation.md prose puts non-oil growth above 5% against 4.7% real GDP for January–November; timeline has no December entry for the S&P upgrade to BBB
+- Static gaps: none
