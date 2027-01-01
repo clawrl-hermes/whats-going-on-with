@@ -174,3 +174,11 @@
 - Updated current-situation.md: yes (moved the Mines and Minerals Bill row from December to 16 February 2027 and added the 21 January Huayou offer deadline)
 - Static content flags: domain-notes.md (Namibia line lacks the Huayou bid for Andrada/Uis; corridors section lacks the Lobito–New Orleans bulk copper shipment of 9 December and the 21 December ERB approval of three 330kV lines; governance section lacks the ARSP subcontracting orders against TFM and Kamoa); namibia.md (Uis takeover); zimbabwe.md and current-situation.md prose (the deferral flag from 2026-12-23 still stands; the Mines and Minerals Bill now cannot pass before 16 February 2027 and the critical-minerals clauses were struck from the Finance Bill on 9 December)
 - Static gaps: none (no gaps recorded in the latest static review entry)
+
+## 2027-01-01 - Static Content Review
+- Changed: current-situation, entities/zimbabwe, entities/zambia, entities/namibia, domain-notes (triaged 22 of 22)
+- Basis: updates 2026-12-09 to 2026-12-30
+- Reason: monthly cycle
+- Added: none
+- Deferred: entities/drc.md (Current Position omits the four-month review due around 30 March 2027 and the price rebound that followed the suspension); entities/tanzania.md and entities/united-states.md (Tanzania TRAIL Act)
+- Gaps for the weekly monitor: the 96,600-tonne cobalt quota's monthly allocation (rows 121 and 132 give only the annual ceiling and the 87,000/9,600 split); the August 2026 AfDB $255m/$10m approval for the Zambia–Lobito link
