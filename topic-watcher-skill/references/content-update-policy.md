@@ -90,7 +90,7 @@ Everything else waits for the monthly cycle. A minister's speech or a single pol
 
 1. **Gather.** The last four to six `updates/`, the current `current-situation.md`, the timeline, and `git log --stat` since the last `Static Content Review` entry. Note what changed in `sources.md` but is not yet reflected anywhere.
 2. **Triage each page.** Mark it: *no change* / *wording* / *structural*. Only structural changes should alter the page's argument or section order.
-3. **Cap the blast radius.** At most five pages per monthly cycle unless a structural event justifies more. Prefer the pages a reader would consult first.
+3. **Cap the blast radius.** At most five pages per monthly cycle unless a structural event justifies more. Up to three pages deferred by the previous review may be cleared outside that cap, before new work. Prefer the pages a reader would consult first.
 4. **Apply the substance rules.** Use `content-substance.md` per file type. Keep the actor-first test: does this change how the actor affects the topic?
 5. **Timeline.** Add only defining events, under the correct month parent. If an event is already in an update but is not defining, it does not enter the timeline.
 6. **Entities.** Update `Current Position` only if the actor's stance or leverage changed. Do not turn `Key Actions` into a news log — a new bullet must be an action that moved the process.

@@ -39,6 +39,7 @@ Step 2: Triage every static page. Mark each: no change / wording / structural.
   - Structural means the page's argument, section order or actor set is now wrong.
   - Wording means a fact, date, title or number is stale but the structure holds.
   - Cap the work at five pages this cycle. Exception: a single structural event may justify up to eight pages when splitting the edit would leave the affected pages contradicting each other. Name the event and the extra pages in the report. Beyond that, do the pages a reader would consult first and list the rest under "Deferred".
+  - Clear up to three pages listed under `Deferred` in the previous review **outside** the cap, before new work. Three is the maximum per cycle; if more are outstanding, clear the three a reader would consult first and carry the rest forward. Count them in the report's total but not against the cap.
   - Count every static page before you triage: overview, current-situation, the timeline, all entities, all concepts, domain-notes and the index catalog. The report's denominator is that total, not the number of pages you happened to open.
   - New pages count against the cap. Create at most two per review, and only under these tests:
     - **Entity:** the actor has independent leverage over the outcome and at least two actions in the updates that moved the process. Otherwise fold it into an existing actor's page.
