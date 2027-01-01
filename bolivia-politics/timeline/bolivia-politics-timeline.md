@@ -50,4 +50,9 @@
   - A national transport strike begins on 30 November.
 - **December:**
   - The government cuts diesel to Bs18.86 and shortens the pricing formula to a seven-day average.
-  - Vice-President Lara and bloc leaders agree to let the state of exception lapse on 17 December.
+  - The government and the drivers' confederation agree on Bs17.90 a litre, ending the national transport strike; the promised amending decree is never published and the price falls to Bs17.67 under the existing formula.
+  - Congress passes the investment law and Paz promulgates it as Law 1806, leaving its tax incentives to supreme decrees.
+  - The Senate sanctions Law 1816, the attorney-general selection law; the process opens on 4 January with José Armando Urioste still interim.
+  - Vice-President Lara and bloc leaders agree to let the state of exception lapse on 17 December; it expires without extension.
+  - The Chamber of Deputies returns the 2027 budget to committee unvoted; the budget enters into force on 1 January by legal mandate.
+  - The IMF completes the first review of the $1.9 billion programme and releases $214 million; liquid reserves reach $1.23 billion.

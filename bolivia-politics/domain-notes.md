@@ -12,24 +12,24 @@
 ## The Paz Government
 
 - Paz is the son of former president Jaime Paz Zamora and grandson of Víctor Paz Estenssoro, with a background in the "caviar left" and US finance. CSIS described him as an "accidental president" whose intellectual style has slowed decision-making.
-- Approval fell from 65% in November 2025 to 32% at Paz's first anniversary in November 2026, with disapproval at 55%. CSIS and local analysts have floated the possibility that he could resign before the end of 2026.
+- Approval fell from 65% in November 2025 to 21% in September 2026 on an Ipsos poll, the lowest of his term, and stood at 32% at his first anniversary in November 2026. CSIS and local analysts have floated the possibility that he could resign before the end of 2026.
 - Vice-President Edmand Lara has become an internal political adversary rather than a governing partner.
 - Only 6 of the original 15 ministers remained by August 2026. The National Unity party left the coalition over Paz's reliance on decrees, and Economy Minister José Gabriel Espinoza was censured by Congress.
 - The government's external anchor is Washington: Rubio and Hegseth have publicly backed Paz, the US signed a $20 million security assistance agreement, the DEA returned to La Paz, and Bolivia joined the Shield of the Americas. The US has also imposed visa restrictions on Bolivian officials.
 
 ## The Economic Crisis
 
-- **Fuel:** Bolivia imports about 90% of its diesel and 55% of its gasoline. Fuel subsidies cost roughly $55 million a week. The diesel subsidy was ended by Supreme Decree 5716 on 19 September 2026, lifting the price 83% to Bs17.95 a litre; the price is now set by an import-parity formula, reaching Bs18.86 in December, and gasoline remains subsidised at Bs6.96 with a phase-out planned for January 2027.
+- **Fuel:** Bolivia imports about 90% of its diesel and 55% of its gasoline. Fuel subsidies cost roughly $55 million a week. The diesel subsidy was ended by Supreme Decree 5716 on 19 September 2026, lifting the price 83% to Bs17.95 a litre; the price now follows an import-parity formula with a seven-day reference window, peaked at Bs20.57 on 24 November and stood at Bs17.67 on 15 December. Gasoline remains subsidised at Bs6.96 a litre; the IMF memorandum schedules its phase-out during 2027, which the government denies is on its agenda.
 - **Currency:** The 15-year peg of 6.96 bolivianos per dollar ended in June 2026. The rate moved to 9.73, then 11.93 by late August, 12.26 by September and 11.88 in late October. The parallel rate has traded wider.
-- **Inflation:** 2025 inflation was 20.4%, the highest in 36 years. June 2026 alone ran at 5.2%, and the central bank projects 9.2% for 2026, below the 10.7% the 2027 budget assumes.
-- **Reserves:** Gross reserves fell from about $15 billion to $4.5 billion, of which $3.6 billion was gold. Liquid reserves fell as low as $73 million before recovering.
+- **Inflation:** 2025 inflation was 20.4%, the highest in 36 years. June 2026 alone ran at 5.2%, and the central bank projects 9.2% for 2026, below the 10.7% the 2027 budget assumes; the accumulated rate to November 2026 was 7.20%.
+- **Reserves:** Gross reserves fell from about $15 billion to $4.5 billion, of which $3.6 billion was gold. Liquid reserves fell as low as $73 million before recovering to $1,232.3 million on 21 December 2026, against $52 million in November 2025, with total reserves including gold at $4,126.1 million.
 - **Growth:** The central bank projected a 3.6% contraction for 2026 and the IMF projects -3.0%, making Bolivia the only South American economy expected to shrink through 2027. ECLAC's October estimate of +0.2% is a 3.2-point outlier.
 - **Gas and exports:** Gas production fell from 60.8 million cubic metres a day in 2014 to 28.6 million by mid-2025. Argentina stopped buying, and Wood Mackenzie projects Brazilian purchases ending by 2030 without new drilling.
 - **Social cost:** Poverty rose to 44.7% in 2025 and extreme poverty to 16.7%. About 52% of Bolivians face food insecurity, 53.7% of young children are anaemic, and informal labour accounts for 84% of the workforce.
 
 ## The IMF Programme
 
-- A $1.9 billion, 36-month Extended Fund Facility — Bolivia's first multi-year IMF arrangement since 2006 — was agreed at staff level on 29 July 2026, approved by Congress on 18 September and by the IMF Board on 2 October. It released $214 million immediately.
+- A $1.9 billion, 36-month Extended Fund Facility — Bolivia's first multi-year IMF arrangement since 2006 — was agreed at staff level on 29 July 2026, approved by Congress on 18 September and by the IMF Board on 2 October. It released $214 million immediately; the first review was completed on 17 December 2026, releasing a further $214 million for total disbursements of about $428 million.
 - Conditions include ending all fuel subsidies by 2027, fiscal consolidation of about 8.5% of GDP over 2026–29, and no new net central bank financing of the public sector.
 - The programme is expected to unlock roughly $4–5 billion from the World Bank, IDB, CAF and other lenders. Moody's upgraded Bolivia to Caa2 and country risk fell to about 485 basis points.
 
@@ -42,7 +42,7 @@
 ## Protest and Security
 
 - The 2026 blockade wave ran 53 days, from early May to 23 June. Official figures record 22 deaths, 88 injuries, 583 arrests at the height of the crisis, 114 criminal cases, 335 people under investigation and 26 in pretrial detention.
-- A state of exception was declared on 20 June, extended for 90 days on 17 September and due to lapse on 17 December 2026 after Vice-President Lara and the chamber bloc leaders refused a further extension, with the armed forces authorised to clear blockades.
+- A state of exception was declared on 20 June, extended for 90 days on 17 September and lapsed on 17 December 2026 after Vice-President Lara and the chamber bloc leaders refused a further extension; the armed forces had been authorised to clear blockades, and any new declaration now needs prior legislative approval.
 - The security response is closely tied to Washington: a $20 million train-and-equip agreement, the DEA's return, US-funded OAS police advisory planning (RedPolOEA), and the Shield of the Americas.
 - Protest capacity is fragmented. The COB and teachers' unions mobilise on wages and prices but refuse to align with the evista campaign, while Santa Cruz civic groups press regional demands on fuel and revenue.
 
@@ -50,7 +50,7 @@
 
 - Bolivia holds roughly 23 million tonnes of lithium reserves, about 20% of the global total, but produces less than 1% of world supply. YLB produced about 2,000 tonnes in 2024 against 15,000 tonnes of nameplate capacity.
 - Chinese (CBC/CATL) and Russian (Uranium One) direct-extraction contracts remain unratified. Paz has ordered reviews and offered Western investors a three-year profit-tax holiday and fast-tracked approvals; a US critical minerals memorandum was signed in April 2026.
-- China took 19.18% of Bolivia's exports and 24.03% of its imports in 2025, but lithium carbonate sales to China were only $20.4 million, 1.1% of the total. China's export controls on lithium-refining technology activate on 10 November 2026.
+- China took 19.18% of Bolivia's exports and 24.03% of its imports in 2025, but lithium carbonate sales to China were only $20.4 million, 1.1% of the total. China's export controls on lithium-refining technology are suspended, with the pause on the October 2025 controls extended to 10 January 2027.
 - Supreme Decree 5675 abolished the Ministry of Development Planning and Environment, a signal of the government's extractive priority.
 
 ## The Regional Context

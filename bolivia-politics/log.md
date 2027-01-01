@@ -164,3 +164,11 @@
 - Updated current-situation.md: yes (removed the 29 December budget window, the IDB and Interpol December rows and the 4 January interim deadline; moved the IDB credits to January; added the 4 January attorney-general selection, the 7 January Santa Cruz security council and the 12 January gasoline-subsidy date; last_updated moved to 2026-12-30)
 - Static content flags: current-situation.md prose (says the state of exception "lapses on 17 December", the budget is "heading for approval by default", and the investment bill still needs votes — all resolved: powers lapsed unextended, budget in force unvoted, Law 1806 promulgated; also treats the gasoline subsidy as ending on the programme schedule, which the government has publicly denied); domain-notes.md (state of exception lapsed; diesel is Bs17.67 under the unamended decree; approval series lacks the 25% November reading); timeline (no entries for Laws 1806 and 1816, the budget default, the narco-violence surge, the hydrocarbons draft or the Mar-a-Lago dinner); entities/rodrigo-paz (attorney-general process, budget default and US alignment not reflected); entities/evo-morales (still a news log)
 - Static gaps: none
+
+## 2027-01-01 - Static Content Review
+- Changed: current-situation.md (prose rewritten), timeline (December outcomes), domain-notes.md (fuel price, reserves, IMF first review, lapse of the state of exception, approval series, China export controls), entities/rodrigo-paz (Key Actions, Current Position, Constraints), concepts/bolivia-lithium-geopolitics (Current Status) — triaged 14 of 14
+- Basis: updates 2026-12-09 to 2026-12-30
+- Reason: monthly cycle
+- Added: none
+- Deferred: entities/evo-morales (chronological Key Actions, no actor-first rewrite; no new actions in the updates since November), entities/united-states (Key Actions and Current Position stop at November; the December Mar-a-Lago dinner and the drug-offensive toll are absent)
+- Gaps for the weekly monitor: a source row for the Reuters-reported 25% November 2026 approval reading if the approval series is to carry it

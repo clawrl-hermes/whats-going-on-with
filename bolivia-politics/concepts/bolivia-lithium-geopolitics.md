@@ -23,4 +23,4 @@ China and Russia signed the first contracts, through CBC/CATL and Uranium One, a
 
 ## Current Status
 
-The contracts are still in limbo, Chinese refining-technology export controls took effect in November 2026, and Chile's Codelco-SQM ramp-up is locking in Western offtake next door. The most likely outcome is a two-speed Lithium Triangle in which Chile and Argentina supply the world while Bolivia remains a resource-rich spectator. That changes only if a government can ratify or replace the contracts and pass a lithium law.
+The contracts are still in limbo, China has suspended its refining-technology export controls and extended the pause to 10 January 2027, and Chile's Codelco-SQM ramp-up is locking in Western offtake next door. The most likely outcome is a two-speed Lithium Triangle in which Chile and Argentina supply the world while Bolivia remains a resource-rich spectator. That changes only if a government can ratify or replace the contracts and pass a lithium law.

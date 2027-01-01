@@ -1,9 +1,9 @@
 ---
 title: Current Situation
-last_updated: 2026-12-30
+last_updated: 2027-01-01
 ---
 
-Paz has stabilised the economy without building the coalition needed to sustain it. The IMF programme and the float ended the immediate currency crisis, and the Chamber of Deputies formed its committees in November, but the government has since lost both instruments it was governing with: the PDC was stripped of its legal registration and the state of exception lapses on 17 December. The 2027 budget is heading for approval by default, carrying a deficit above the IMF ceiling and the gasoline subsidy the programme requires to end, while a national transport strike has already forced the diesel price back down. The binding constraint is legislative: the investment bill, the IDB contracts and the subsidy phase-out all need votes the government cannot assemble.
+Paz has stabilised the economy without rebuilding the political authority to sustain the adjustment. The IMF's first review cleared $214 million in December and liquid reserves have recovered past $1.2 billion, but the instruments of 2026 are gone: the state of exception lapsed on 17 December, the PDC has lost its legal registration, and the 2027 budget enters force on 1 January without a legislative vote. The investment law is promulgated, though its tax incentives wait on decrees due by June, and the IDB credits still need an Assembly vote the government cannot assemble on its own. The binding constraint is now political rather than macroeconomic: a decree-based government must carry a year of subsidy phase-out through an Assembly whose two-thirds votes it needs for the attorney-general selection and for the international financing the budget depends on.
 
 ## The Open Question
 
