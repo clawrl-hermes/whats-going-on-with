@@ -22,6 +22,8 @@ Step 3: Read the record.
   - `overview.md`, `current-situation.md`, the timeline, entities, concepts and `domain-notes.md` for context and argument. These pages are not citable sources; cite the underlying `sources.md` rows.
   - The article for the immediately preceding quarter, if it exists, for voice and continuity. Do not repeat its thesis.
   - Do not read or use material dated after the quarter end.
+  - **Precedence:** plan the argument from `updates/` and `sources.md` first. Static pages orient you but are not evidence; if a page conflicts with an update, the update wins and you note the conflict in the report rather than repeating the page's claim.
+  - Read the latest `## YYYY-MM-DD - Static Content Review` entry's `Deferred` line. A deferred page is known-stale: do not take its `Current Position` or `Constraints` as fact; verify the claim against the quarter's updates and sources, or leave it out.
 
 Step 4: Plan the argument.
   - State the quarter's central tension in one sentence.
