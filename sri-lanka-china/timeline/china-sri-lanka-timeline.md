@@ -69,13 +69,10 @@
   - AidData reports that China Exim Bank is pushing yuan-denominated loans, with Sri Lanka among the borrowers.
   - Dissanayake meets CHEC chairman Bai Yinzhan and reaffirms Port City as a government priority.
 - **July:**
-  - The World Bank reclassifies Sri Lanka as an upper-middle-income economy.
   - MSC enters talks to acquire a stake in Hambantota and begins switching transshipment calls from Colombo.
-  - Ambassador Qi Zhenhong ends his tenure and renews the call for a free trade agreement.
 - **August:**
   - The Treasury reports 94% of public external debt restructuring implemented, with reserves at $6.5 billion.
   - China grants RMB79 million to rebuild 14 cyclone-damaged bridges.
-  - Wei Huaxiang arrives as Chinese ambassador.
 - **September:**
   - Cabinet approves a $500 million yuan-denominated Exim Bank loan for Central Expressway Section I.
   - CMPort studies expanding Hambantota capacity as volumes surge; MSC stake talks remain unresolved.
@@ -85,10 +82,13 @@
   - CMPort withdraws from the $392 million Colombo logistics hub.
   - Foreign reserves fall to $6.85 billion at end-September.
 - **November:**
-  - A Ceylex-Xingneng joint venture wins the AIIB-funded Sampur-Kappalthurai transmission contract.
   - A cabinet-appointed committee recommends terminating Sinopec's $3.7 billion Hambantota refinery agreement.
   - The 2027 budget puts a new China free trade agreement and an RCEP accession bid into stated policy.
-  - Sri Lanka appoints a committee to expand its free trade agreement with India.
   - A JVP delegation led by Tilvin Silva meets senior CCP officials in Beijing, opening a party-to-party channel.
 - **December:**
   - The IMF completes the seventh and final review of the Extended Fund Facility and the 2026 Article IV.
+  - Parliament passes the 2027 budget with a 99-vote majority.
+  - The government says it will not seek a new borrowing programme when the EFF expires, putting the 2027 external financing gap at $2.3 billion.
+  - A New York court grants Hamilton Reserve Bank summary judgment on liability over its bond claim and sets a timetable for the monetary award.
+  - Sri Lanka and China hold the inaugural Dialogue on Maritime Cooperation in Colombo, with China pressing to resume joint research using Chinese vessels.
+  - Sinopec proposes a fuel storage hub at Hambantota in place of the refinery, and the government moves to fast-track a PPP expansion of the Sapugaskanda refinery.

@@ -186,3 +186,11 @@
 - Updated current-situation.md: no (both end-December rows still live on the run date; no decision taken and no date moved)
 - Static content flags: domain-notes.md India Factor records only the March 2026 Shi Yan 6 refusal and the pause on naval visits, without the 2024 moratorium, the SOP still being drafted under Foreign Minister Herath, or the 15 December maritime cooperation dialogue; timeline has no entry for the 15 December dialogue or the 21 December Indian parliamentary panel report
 - Static gaps: none
+
+## 2027-01-02 - Static Content Review
+- Changed: current-situation.md, domain-notes.md, timeline/china-sri-lanka-timeline.md, entities/imf.md, entities/dissanayake-administration.md, concepts/belt-and-road-initiative.md, entities/hambantota-port.md (triaged 7 of 16; last two were the 2026-12-04 deferrals, cleared outside the cap)
+- Basis: updates 2026-12-10 to 2026-12-31
+- Reason: monthly cycle; the government ruling out a successor borrowing programme and the Hamilton Reserve liability ruling
+- Added: none
+- Deferred: concepts/imf-geopolitics.md (says a successor arrangement is under discussion, against the government no-borrowing position); entities/india.md (omits the 2024 research-vessel moratorium, the SOP and the 21 December panel endorsement)
+- Gaps for the weekly monitor: outcome of the government decision on whether to request a new IMF programme (due within two weeks of 14 December) is not in sources.md; end-December reserves and 2026 debt data are not yet in sources.md
