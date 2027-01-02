@@ -188,3 +188,12 @@
 - Added: none
 - Deferred: entities/marcos-jr.md (Constraints still says the Duterte feud weakens executive coordination, superseded by the 17 December impeachment conviction); entities/milf.md (30/31 seat figures stated without the proclamation basis noted in domain-notes)
 - Gaps for the weekly monitor: whether the ratified 2027 national budget included OPAPRU's requested extra ₱4.9 billion for fourth-phase decommissioning; whether the September 2026 Kuala Lumpur stipend agreement has a signed instrument separate from Sarmiento's 9 December briefing
+
+## 2027-01-02 - Weekly Source Update
+- New sources ingested:
+  - 4 from priority sources
+  - 3 from Tavily
+- Updated sources.md (123 → 130), index.md source count (123 → 130)
+- Updated current-situation.md: yes (the 31 December budget-signature row moved to the 4 January signing date; the 1 January reenacted-budget row was removed as its date passed)
+- Static content flags: current-situation prose still says the 2027 appropriations act cannot pass before the year ends and that the region runs on a reenacted budget, which is now the standing state rather than a coming deadline; timeline has no December or January entry; domain-notes gives the Code of Conduct at about 80 per cent agreed without Marcos's 85-90 per cent figure and the three unresolved milestone issues; domain-notes has no trackable indicator for the fourth-phase combatant list; priority-sources.md lists BenarNews as active though it stopped publishing in April 2026
+- Static gaps: budget top-up — rejected (no published account of the ratified bill states whether OPAPRU's extra ₱4.9 billion was included; signing is set for 4 January); stipend instrument — rejected (no separate signed instrument found; the September 25 addendum on the socioeconomic development program, already source 74, is the only signed text, and Sarmiento's 9 December account is the only source for the card mechanism)
