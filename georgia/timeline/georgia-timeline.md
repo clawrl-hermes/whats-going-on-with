@@ -51,3 +51,11 @@
 - **November:**
   - Zurabashvili and Galuzin hold the first meeting of the revived Russia channel, in Minsk.
   - The European Commission's enlargement report says Georgia's accession is "de facto halted".
+- **December:**
+  - Parliament adopts the 2027 budget.
+  - The EU's 22nd sanctions package delists the Kulevi refinery; the Council extends EUMM's mandate to December 2028.
+  - The Opposition Alliance dissolves.
+  - The Constitutional Court closes the hearings on banning five opposition parties, with a ruling due by 24 June 2027.
+  - GOGC signs a 20-year gas contract with SOCAR; household gas and water tariffs rise from 1 January.
+  - Georgia drops its veto of the OSCE chairmanship package, leaving it without a chair through 2030.
+  - The European Court of Human Rights orders Russia to pay over the 2008 war and the occupation.

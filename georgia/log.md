@@ -180,3 +180,11 @@
 - Updated current-situation.md: yes (GNERC and transfers rows removed as held, tariff effective date and January Russia-round rows added)
 - Static content flags: current-situation prose still says Brussels is "proposing to lift the Kulevi sanctions" (adopted 14 December) and that "the budget will decide" (adopted 8 December), and it predates the 25 December tariff decision and the OSCE chairmanship settlement; entities/european-union.md predates Georgia's reversal on the OSCE package; entities/russia.md predates Galuzin's 29 December statement that the next round could be in Moscow or Tbilisi; entities/georgian-opposition.md has no reference to the OSCE veto episode or the 25 December utility protests; domain-notes.md lacks the 20-year SOCAR contract and the tiered household tariff taking effect on 1 January
 - Static gaps: none
+
+## 2027-01-02 - Static Content Review
+- Changed: current-situation.md, entities/european-union.md, entities/georgian-opposition.md, entities/united-states.md, entities/iran.md, concepts/russian-occupation.md, domain-notes.md, timeline/georgia-timeline.md (triaged 8 of 15; three of them previous-review deferrals cleared outside the cap)
+- Basis: updates 2026-12-10 to 2026-12-31
+- Reason: monthly cycle
+- Added: none
+- Deferred: entities/russia.md (Current Position and Key Actions stop at the Minsk round and the venue signal; no reference to Galuzin's 29 December statement on preparing the next round, USD 2.6 billion trade figure or the 70% CIS export share), concepts/middle-corridor.md (Current Status lacks the TRIPP bypass analysis, Caucasus Watch 22 December)
+- Gaps for the weekly monitor: whether the "25 December utility protests" flagged on 31 December are documented in a source row (no sources.md row records a protest; left out of the opposition page); date and venue of the Georgian-Russian foreign ministers' meeting Galuzin says is being prepared; whether the Cabinet/Parliament has a scheduled date for ratifying the World AI Cooperation Organization agreement

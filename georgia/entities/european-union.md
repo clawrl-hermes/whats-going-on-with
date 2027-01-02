@@ -14,12 +14,12 @@ The EU is Georgia's largest market and was the anchor of its post-Soviet foreign
 - **November 2024** — Georgia suspends accession talks; the EU freezes a €30 million payment.
 - **2025–2026** — Declares Georgia a "candidate country in name only" and suspends visa-free travel for diplomatic passports.
 - **August–October 2026** — An enlargement vision omits Georgia; the Venice Commission rejects its foreign-funding restrictions.
-- **November 2026** — The enlargement report says accession is "de facto halted", Georgia is left out of the Enlargement Forum and of Kos's Armenia–Azerbaijan–Turkey transport format, and the Commission proposes delisting the Kulevi refinery in its 22nd sanctions package.
-- **26 November 2026** — The European Parliament adopts a prisoner-release resolution 441–47; Tbilisi summons ambassador Pavel Herchinsky in protest.
+- **November 2026** — The enlargement report says accession is "de facto halted"; Georgia is left out of the Enlargement Forum and of Kos's Armenia–Azerbaijan–Turkey transport format. The Parliament adopts a prisoner-release resolution 441–47 and Tbilisi summons ambassador Pavel Herchinsky.
+- **December 2026** — The 22nd sanctions package delists the Kulevi refinery and lists Sergey Kiriyenko, the official overseeing the occupied territories; the Council extends EUMM's mandate to 14 December 2028; the Commission opens a 24-month visa-restriction extension.
 
 ## Current Position
 
-Brussels runs two tracks that point in opposite directions. One is pressure: the Parliament's resolution, Georgia's exclusion from the enlargement showcase and from the new transport format, and a Clingendael survey that now ranks Georgia–EU relations last of sixteen partners, below Georgia–Russia. The other is conditional reward: the Commission proposes lifting the Kulevi sanctions because the refinery changed its crude sourcing, and cites the threat of sanctions as what worked. Neither track carries a membership offer, so EU leverage now runs through sanctions relief and market access rather than accession, and its influence over Tbilisi's domestic course is close to nil.
+Brussels now runs reward and pressure together. The 22nd package, endorsed on 14 December, delisted Kulevi after the refinery stopped processing Russian crude while listing Kiriyenko and extending the sanctions cycle to three years. Pressure has hardened separately: the Parliament's resolution, and a ninth Visa Suspension Mechanism report extending the restrictions on diplomatic, service and official passports to March 2029 and threatening visa-free travel for all Georgians. Neither track carries a membership offer, so leverage runs through sanctions relief and visa policy rather than accession, and a Clingendael survey still ranks Georgia–EU ties last of sixteen partners.
 
 ## Constraints
 
